@@ -1,0 +1,314 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import { CalendarDays, Search, Filter, Zap, TrendingUp, Clock } from 'lucide-react';
+import { fetchMeta, fetchDay } from '../lib/api.js';
+import { addDaysKey, dateLabelSr, weekdayLongSr, todayKeyInBelgrade, formatPct } from '../lib/format.js';
+import FixtureCard from '../components/FixtureCard.jsx';
+import EmptyState from '../components/EmptyState.jsx';
+import TeamLogo from '../components/TeamLogo.jsx';
+
+const FILTERS = [
+  { key: 'sve', label: 'Sve' },
+  { key: 'srbija', label: 'Srbija' },
+  { key: 'top', label: 'Top lige' },
+  { key: 'ostalo', label: 'Ostalo' },
+];
+
+export default function CalendarPage({ route, go, meta: metaProp }) {
+  const initialDate = route.params?.date || todayKeyInBelgrade();
+  const [selectedDate, setSelectedDate] = useState(initialDate);
+  const [meta, setMeta] = useState(metaProp || null);
+  const [day, setDay] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [filter, setFilter] = useState('sve');
+  const [onlyAnalyzed, setOnlyAnalyzed] = useState(false);
+  const [query, setQuery] = useState('');
+
+  useEffect(() => {
+    if (route.params?.date && route.params.date !== selectedDate) setSelectedDate(route.params.date);
+  }, [route.params?.date]);
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoading(true);
+    (metaProp ? Promise.resolve(metaProp) : fetchMeta()).then((m) => {
+      if (cancelled) return;
+      setMeta(m);
+      return fetchDay(selectedDate);
+    }).then((d) => {
+      if (cancelled) return;
+      setDay(d);
+      setLoading(false);
+    }).catch(() => {
+      if (cancelled) return;
+      setLoading(false);
+    });
+    return () => { cancelled = true; };
+  }, [selectedDate, metaProp]);
+
+  useEffect(() => {
+    if (selectedDate) window.location.hash = selectedDate === todayKeyInBelgrade() ? '#/' : `#/dan/${selectedDate}`;
+  }, [selectedDate]);
+
+  const availableDates = useMemo(() => {
+    const dates = meta?.availableDates?.length ? [...meta.availableDates].sort() : [];
+    if (!dates.includes(selectedDate)) dates.push(selectedDate);
+    return [...new Set(dates)].sort();
+  }, [meta, selectedDate]);
+
+  const fixtures = day?.fixtures || [];
+  const analysesById = useMemo(() => {
+    const map = new Map();
+    (day?.analyses || []).forEach((a) => map.set(a.fixtureId, a));
+    return map;
+  }, [day]);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return fixtures.filter((f) => {
+      if (filter !== 'sve') {
+        const g = f.group || 'ostalo';
+        if (filter === 'srbija' && g !== 'srbija') return false;
+        if (filter === 'top' && g !== 'top') return false;
+        if (filter === 'ostalo' && g !== 'ostalo') return false;
+      }
+      if (onlyAnalyzed && f.analysisStatus !== 'ready') return false;
+      if (q) {
+        const hay = `${f.teams?.home?.name || ''} ${f.teams?.away?.name || ''} ${f.league?.name || ''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }, [fixtures, filter, onlyAnalyzed, query]);
+
+  const groupedCounts = useMemo(() => {
+    const counts = { sve: fixtures.length, srbija: 0, top: 0, ostalo: 0 };
+    fixtures.forEach((f) => {
+      const g = f.group || 'ostalo';
+      if (g === 'srbija') counts.srbija += 1;
+      else if (g === 'top') counts.top += 1;
+      else counts.ostalo += 1;
+    });
+    return counts;
+  }, [fixtures]);
+
+  const topSignals = useMemo(() => {
+    return fixtures
+      .filter((f) => f.analysisStatus === 'ready')
+      .map((f) => ({ fixture: f, analysis: analysesById.get(f.id) }))
+      .filter((x) => x.analysis?.probabilities?.over3 !== undefined)
+      .sort((a, b) => (b.analysis.probabilities.over3 || 0) - (a.analysis.probabilities.over3 || 0))
+      .slice(0, 3);
+  }, [fixtures, analysesById]);
+
+  const analyzedCount = fixtures.filter((f) => f.analysisStatus === 'ready').length;
+  const isToday = selectedDate === todayKeyInBelgrade();
+
+  return (
+    <div className="page page--calendar">
+      <section className="hero-card">
+        <div className="hero-card__content">
+          <div className="hero-eyebrow">
+            <span className="live-dot" aria-hidden="true" />
+            <span>{meta?.configured ? 'Sistem aktivan' : 'Prvo ažuriranje se priprema'}</span>
+            <span className="free-pill free-pill--soft">Besplatno</span>
+          </div>
+          <h1 className="hero-title">
+            <span className="hero-title__accent">AI</span> FOOTBALL ANALYST
+          </h1>
+          <p className="hero-subtitle">
+            Automatska analiza utakmica iz stvarnih podataka. Kalendar, formula za 3+, predlozi tipova i praćenje uspešnosti — bez ručnog unosa.
+          </p>
+          <div className="hero-stats">
+            <div className="hero-stat">
+              <span className="hero-stat__value">{loading ? '—' : fixtures.length}</span>
+              <span className="hero-stat__label">Utakmica</span>
+            </div>
+            <div className="hero-stat">
+              <span className="hero-stat__value">{loading ? '—' : analyzedCount}</span>
+              <span className="hero-stat__label">Analiza spremno</span>
+            </div>
+            <div className="hero-stat">
+              <span className="hero-stat__value">{meta?.analysisDailyCap ? `${meta.analyzedToday || 0}/${meta.analysisDailyCap}` : '—'}</span>
+              <span className="hero-stat__label">Dnevni limit</span>
+            </div>
+            <div className="hero-stat">
+              <span className="hero-stat__value">{meta?.updatedAt ? new Date(meta.updatedAt).toLocaleTimeString('sr-Latn-RS', { timeZone: BELGRADE_TZ, hour: '2-digit', minute: '2-digit' }) : '—'}</span>
+              <span className="hero-stat__label">Ažurirano</span>
+            </div>
+          </div>
+          <div className="hero-budget">
+            <div className="hero-budget__bar">
+              <div style={{ width: `${Math.min(100, ((meta?.apiUsedToday || 0) / (meta?.apiDailyBudget || 96)) * 100)}%` }} />
+            </div>
+            <span>Dnevni budžet poziva: {meta?.apiUsedToday || 0}/{meta?.apiDailyBudget || 96}</span>
+          </div>
+        </div>
+        <div className="hero-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 220" width="220" height="220">
+            <defs>
+              <linearGradient id="pitchGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stopColor="#c8f560" stopOpacity="0.9" />
+                <stop offset="1" stopColor="#2dd4bf" stopOpacity="0.2" />
+              </linearGradient>
+            </defs>
+            <circle cx="110" cy="110" r="100" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="1" />
+            <circle cx="110" cy="110" r="42" fill="none" stroke="rgba(200,245,96,0.25)" strokeWidth="1.5" />
+            <line x1="10" y1="110" x2="210" y2="110" stroke="rgba(200,245,96,0.18)" strokeWidth="1.5" />
+            <rect x="20" y="60" width="40" height="100" fill="none" stroke="rgba(200,245,96,0.18)" strokeWidth="1.5" rx="4" />
+            <rect x="160" y="60" width="40" height="100" fill="none" stroke="rgba(200,245,96,0.18)" strokeWidth="1.5" rx="4" />
+            <circle cx="110" cy="110" r="4" fill="url(#pitchGrad)" />
+            <circle cx="55" cy="80" r="3" fill="#2dd4bf" opacity="0.7" />
+            <circle cx="165" cy="140" r="3" fill="#c8f560" opacity="0.7" />
+            <circle cx="90" cy="150" r="2.5" fill="#ffb545" opacity="0.8" />
+          </svg>
+        </div>
+      </section>
+
+      <section className="date-strip-wrap">
+        <div className="date-strip" role="tablist" aria-label="Izbor datuma">
+          {availableDates.map((d) => (
+            <button
+              key={d}
+              role="tab"
+              aria-selected={d === selectedDate}
+              className={d === selectedDate ? 'date-chip is-active' : 'date-chip'}
+              onClick={() => setSelectedDate(d)}
+            >
+              <span className="date-chip__day">{dateLabelSr(d, 'relative')}</span>
+              <span className="date-chip__date">{new Date(`${d}T12:00:00Z`).toLocaleDateString('sr-Latn-RS', { day: '2-digit', month: 'short' })}</span>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="toolbar">
+        <div className="toolbar__left">
+          <div className="filter-chips">
+            {FILTERS.map((f) => (
+              <button
+                key={f.key}
+                className={filter === f.key ? 'filter-chip is-active' : 'filter-chip'}
+                onClick={() => setFilter(f.key)}
+              >
+                {f.label}
+                <span className="filter-chip__count">{groupedCounts[f.key]}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="toolbar__right">
+          <label className="toggle">
+            <input type="checkbox" checked={onlyAnalyzed} onChange={(e) => setOnlyAnalyzed(e.target.checked)} />
+            <span>Samo analize</span>
+          </label>
+          <div className="search-box">
+            <Search size={16} />
+            <input
+              type="search"
+              placeholder="Pretraži tim ili ligu..."
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              aria-label="Pretraga utakmica"
+            />
+          </div>
+        </div>
+      </section>
+
+      {topSignals.length > 0 && (
+        <section className="signal-strip">
+          <div className="section-heading">
+            <div>
+              <h2>Najjači 3+ signali</h2>
+              <p>Utakmice sa najvećom verovatnoćom za 3+ gola po „Mojoj formuli za 3+“.</p>
+            </div>
+          </div>
+          <div className="signal-strip__list">
+            {topSignals.map(({ fixture, analysis }) => (
+              <a key={fixture.id} className="signal-card" href={`#/utakmica/${selectedDate}/${fixture.id}`}>
+                <div className="signal-card__teams">
+                  <TeamLogo src={fixture.teams?.home?.logo} name={fixture.teams?.home?.name} size={26} />
+                  <span>{fixture.teams?.home?.name}</span>
+                  <span className="vs">vs</span>
+                  <span>{fixture.teams?.away?.name}</span>
+                  <TeamLogo src={fixture.teams?.away?.logo} name={fixture.teams?.away?.name} size={26} />
+                </div>
+                <div className="signal-card__meter">
+                  <div className="signal-ring" style={{ '--value': (analysis.probabilities.over3 * 100).toFixed(0) }}>
+                    <span>{formatPct(analysis.probabilities.over3, 0)}</span>
+                  </div>
+                  <div>
+                    <strong>{fixture.league?.name}</strong>
+                    <small>{analysis.prediction?.flow?.favoriteLabel || 'Formula za 3+'}</small>
+                  </div>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="match-list-section">
+        <div className="section-heading">
+          <div>
+            <h2>{weekdayLongSr(selectedDate)}</h2>
+            <p>
+              {loading ? 'Učitavanje utakmica...' : `${filtered.length} od ${fixtures.length} utakmica u izboru`}
+              {isToday && ' · danas'}
+            </p>
+          </div>
+          <div className="section-heading__meta">
+            <span className="analysis-badge analysis-badge--ready"><Zap size={13} /> {analyzedCount} analiza</span>
+          </div>
+        </div>
+
+        {loading && (
+          <div className="skeleton-list">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <div key={i} className="skeleton-card" />
+            ))}
+          </div>
+        )}
+
+        {!loading && filtered.length === 0 && (
+          <EmptyState
+            icon={<CalendarDays size={42} />}
+            title={fixtures.length === 0 ? 'Nema utakmica za ovaj dan' : 'Nema utakmica za ovaj filter'}
+            text={
+              fixtures.length === 0
+                ? 'Još nema podataka za izabrani dan. Utakmice se pojavljuju nakon prvog automatskog ažuriranja.'
+                : 'Promenite filter ili pretragu da biste videli više utakmica.'
+            }
+          />
+        )}
+
+        {!loading && filtered.length > 0 && (
+          <div className="fixture-grid">
+            {filtered.map((fixture) => (
+              <FixtureCard
+                key={fixture.id}
+                fixture={fixture}
+                dateKey={selectedDate}
+                analysis={analysesById.get(fixture.id)}
+              />
+            ))}
+          </div>
+        )}
+      </section>
+
+      <section className="info-strip">
+        <div className="info-card">
+          <h3>Kako radi</h3>
+          <p>API-Football daje rezultate i statistiku. Sistem bira prioritete, računa formu i verovatnoće, a zatim automatski prati uspešnost.</p>
+        </div>
+        <div className="info-card">
+          <h3>Formula za 3+</h3>
+          <p>Domaćin kod kuće + gost u gostu → λH i λA → Poasonova procena za 3+ i GG. Bez nagađanja, sve je vidljivo u metodologiji.</p>
+        </div>
+        <div className="info-card">
+          <h3>Limiti besplatne verzije</h3>
+          <p>Besplatan plan dozvoljava oko 100 poziva dnevno, dovoljno za oko 10 kompletnih analiza. Ostale utakmice ostaju klikabilne.</p>
+        </div>
+      </section>
+    </div>
+  );
+}
