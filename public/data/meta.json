@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "configured": false,
+  "source": "API-Football",
+  "sourceUrl": "https://www.api-football.com/",
+  "updatedAt": null,
+  "apiDate": null,
+  "apiUsedToday": 0,
+  "apiDailyBudget": 96,
+  "apiLimit": 100,
+  "analysisDailyCap": 10,
+  "analyzedToday": 0,
+  "processedToday": 0,
+  "availableDates": [],
+  "timezone": "Europe/Belgrade"
+}

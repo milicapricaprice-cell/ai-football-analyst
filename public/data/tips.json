@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "tips": [],
+  "summary": {
+    "total": 0,
+    "settled": 0,
+    "won": 0,
+    "lost": 0,
+    "void": 0,
+    "pending": 0,
+    "hitRate": null,
+    "byMarket": {}
+  }
+}
