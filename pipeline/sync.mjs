@@ -14,6 +14,7 @@ const STATE_FILE = path.join(DATA_DIR, 'state.json');
 const STANDINGS_CACHE_DIR = path.join(ROOT, 'pipeline', 'cache', 'standings');
 const SYNC_NOW = process.env.SYNC_NOW ? new Date(process.env.SYNC_NOW) : new Date();
 const API_KEY = process.env.API_FOOTBALL_KEY || '';
+const API_KEY_VALID = API_KEY.length > 0 && !/[^A-Za-z0-9]/.test(API_KEY);
 const DAILY_API_BUDGET = Number(process.env.API_DAILY_BUDGET || 96);
 const DAILY_ANALYSIS_CAP = Number(process.env.ANALYSIS_DAILY_CAP || 10);
 const MIN_INTERVAL_MS = Number(process.env.API_MIN_INTERVAL_MS || 6500);
@@ -161,6 +162,13 @@ async function main() {
 
   if (!API_KEY) {
     log('API_FOOTBALL_KEY nije podešen. Preskačem ažuriranje podataka.');
+    await finalizeMeta(state, api, analysisIndex);
+    await writeState(state);
+    return;
+  }
+
+  if (!API_KEY_VALID) {
+    log('API_FOOTBALL_KEY nije ispravan. Ključ sme da sadrži samo engleska slova (A-Z, a-z) i brojeve (0-9), bez razmaka i naših slova (š, đ, č, ć, ž). Preskačem ažuriranje podataka.');
     await finalizeMeta(state, api, analysisIndex);
     await writeState(state);
     return;
@@ -672,7 +680,7 @@ async function finalizeMeta(state, api, analysisIndex, dayFiles = {}) {
 
   const meta = {
     schemaVersion: 1,
-    configured: Boolean(API_KEY),
+    configured: API_KEY_VALID,
     source: 'API-Football',
     sourceUrl: 'https://www.api-football.com/',
     updatedAt: SYNC_NOW.toISOString(),
