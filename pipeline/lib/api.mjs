@@ -5,6 +5,7 @@ export class BudgetExceededError extends Error {}
 export class FootballApi {
   constructor(options) {
     this.apiKey = options.apiKey;
+    this.headers = options.headers || (options.apiKey ? { 'x-apisports-key': options.apiKey } : {});
     this.baseUrl = (options.baseUrl || 'https://v3.football.api-sports.io').replace(/\/+$/, '');
     this.dailyBudget = options.dailyBudget ?? 96;
     this.minIntervalMs = options.minIntervalMs ?? 6500;
@@ -37,7 +38,7 @@ export class FootballApi {
     let response;
     try {
       response = await this.fetchImpl(url.toString(), {
-        headers: { 'x-apisports-key': this.apiKey, Accept: 'application/json' },
+        headers: { ...this.headers, Accept: 'application/json' },
       });
     } catch (error) {
       this.usedToday += 1;
