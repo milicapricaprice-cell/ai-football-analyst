@@ -17,7 +17,7 @@ const FREE_TIER = new Set([
 const TOP_LEAGUES = new Set([2021, 2002, 2019, 2014, 2015, 2003, 2017, 2013, 2001]);
 
 export function leaguePriority(fixture) {
-  const id = fixture?.league?.id;
+  const id = fixture?.league?.id ?? fixture?.competition?.id;
   if (!FREE_TIER.has(id)) return null;
   if (id === 2021) return 0; // Premier League highest
   if (TOP_LEAGUES.has(id)) return 1;
@@ -25,12 +25,13 @@ export function leaguePriority(fixture) {
 }
 
 export function groupForFixture(fixture) {
-  const id = fixture?.league?.id;
+  const id = fixture?.league?.id ?? fixture?.competition?.id;
   if (id === 2021) return 'top';
   if (TOP_LEAGUES.has(id)) return 'top';
   return 'ostalo';
 }
 
 export function isPriorityFixture(fixture) {
-  return FREE_TIER.has(fixture?.league?.id);
+  const id = fixture?.league?.id ?? fixture?.competition?.id;
+  return FREE_TIER.has(id);
 }
