@@ -1,5 +1,5 @@
 // Football-Data.org free-tier competition ids
-const FREE_TIER = new Set([
+export const FREE_TIER = new Set([
   2001, // Champions League
   2021, // Premier League
   2016, // Championship
