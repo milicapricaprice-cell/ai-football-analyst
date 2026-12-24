@@ -3,14 +3,18 @@
   "configured": true,
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
-  "updatedAt": "2026-12-24T09:26:23.876Z",
+  "updatedAt": "2026-12-24T09:59:17.934Z",
   "apiDate": "2026-12-24",
-  "apiUsedToday": 5,
+  "apiUsedToday": 10,
   "apiDailyBudget": 96,
   "apiLimit": 100,
   "analysisDailyCap": 10,
   "analyzedToday": 0,
   "processedToday": 0,
-  "availableDates": [],
+  "availableDates": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
+  ],
   "timezone": "Europe/Belgrade"
 }

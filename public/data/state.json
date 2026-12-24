@@ -1,11 +1,15 @@
 {
   "apiDate": "2026-12-24",
-  "apiUsedToday": 5,
+  "apiUsedToday": 10,
   "analysisDate": "2026-12-24",
   "processedToday": 0,
   "analyzedToday": 0,
-  "lastRunAt": "2026-12-24T09:26:23.876Z",
+  "lastRunAt": "2026-12-24T09:59:17.934Z",
   "availableDates": [],
-  "lastCalendarFetch": {},
+  "lastCalendarFetch": {
+    "2026-12-24": "2026-12-24T09:59:17.934Z",
+    "2026-12-23": "2026-12-24T09:59:17.934Z",
+    "2026-12-25": "2026-12-24T09:59:17.934Z"
+  },
   "standingsCache": {}
 }

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-24T09:59:17.934Z",
+  "fixtures": [
+    {
+      "id": 1593376,
+      "date": "2026-12-23T19:00:00+01:00",
+      "timestamp": 1798048800,
+      "timezone": "Europe/Belgrade",
+      "status": {
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
+        "extra": null
+      },
+      "league": {
+        "id": 197,
+        "name": "Super League 1",
+        "country": "Greece",
+        "logo": "https://media.api-sports.io/football/leagues/197.png",
+        "flag": "https://media.api-sports.io/flags/gr.svg",
+        "round": "Regular Season - 13",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": 553,
+          "name": "Olympiakos Piraeus",
+          "logo": "https://media.api-sports.io/football/teams/553.png",
+          "winner": null
+        },
+        "away": {
+          "id": 575,
+          "name": "AEK Athens FC",
+          "logo": "https://media.api-sports.io/football/teams/575.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 775,
+        "name": "Karaiskakis Stadium",
+        "city": "Piraeus"
+      },
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    }
+  ],
+  "analyses": []
+}
