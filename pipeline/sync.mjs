@@ -369,7 +369,7 @@ async function main() {
       if (!f?.id) continue;
       if (analysisIndex.has(String(f.id))) continue;
       const status = f.status?.short;
-      if (status !== 'NS' && status !== 'TBD') continue;
+      if (status !== 'NS' && status !== 'TBD' && status !== 'SCHEDULED' && status !== 'TIMED') continue;
       const kickoff = new Date(f.date).getTime();
       if (!Number.isFinite(kickoff) || kickoff <= SYNC_NOW.getTime() + 10 * 60 * 1000) continue;
       const horizon = SYNC_NOW.getTime() + HORIZON_DAYS * 24 * 60 * 60 * 1000;
@@ -582,7 +582,7 @@ async function main() {
       } else {
         const kickoff = new Date(f.date).getTime();
         const dayOffset = Math.round((new Date(`${date}T12:00:00Z`).getTime() - new Date(`${todayKey}T12:00:00Z`).getTime()) / 86400000);
-        if (f.status?.short === 'NS' || f.status?.short === 'TBD') {
+        if (f.status?.short === 'NS' || f.status?.short === 'TBD' || f.status?.short === 'SCHEDULED' || f.status?.short === 'TIMED') {
           if (dayOffset > 1) f.analysisStatus = 'upcoming';
           else f.analysisStatus = 'limit';
         } else {
