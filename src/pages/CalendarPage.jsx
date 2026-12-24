@@ -49,8 +49,11 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
     if (selectedDate) window.location.hash = selectedDate === todayKeyInBelgrade() ? '#/' : `#/dan/${selectedDate}`;
   }, [selectedDate]);
 
+  const planUnavailableDates = meta?.unavailableDates || [];
+  const isPlanUnavailable = planUnavailableDates.includes(selectedDate);
+
   const availableDates = useMemo(() => {
-    const dates = meta?.availableDates?.length ? [...meta.availableDates].sort() : [];
+    const dates = [...(meta?.availableDates || []), ...(meta?.unavailableDates || [])].sort();
     if (!dates.includes(selectedDate)) dates.push(selectedDate);
     return [...new Set(dates)].sort();
   }, [meta, selectedDate]);
@@ -190,6 +193,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
         </div>
       </section>
 
+      {!isPlanUnavailable && (
       <section className="toolbar">
         <div className="toolbar__left">
           <div className="filter-chips">
@@ -222,6 +226,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
           </div>
         </div>
       </section>
+      )}
 
       {topSignals.length > 0 && (
         <section className="signal-strip">
@@ -278,7 +283,15 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
           </div>
         )}
 
-        {!loading && filtered.length === 0 && (
+        {!loading && isPlanUnavailable && (
+          <section className="message-card message-card--limit" role="status">
+            <div className="message-card__icon"><CalendarDays size={34} /></div>
+            <h2>Nije dostupno na besplatnom planu</h2>
+            <p>Besplatan plan API-Footballa ne pokriva ovaj datum. Podaci za ovaj dan nisu dostupni.</p>
+          </section>
+        )}
+
+        {!loading && !isPlanUnavailable && filtered.length === 0 && (
           <EmptyState
             icon={<CalendarDays size={42} />}
             title={fixtures.length === 0 ? 'Nema utakmica za ovaj dan' : 'Nema utakmica za ovaj filter'}
