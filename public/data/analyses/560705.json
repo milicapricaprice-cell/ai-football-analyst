@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560705,
+  "generatedAt": "2026-12-24T16:40:14.438Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560705,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 17,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 62,
+        "name": "Everton FC",
+        "logo": "https://crests.football-data.org/62.png",
+        "winner": null
+      },
+      "away": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "logo": "https://crests.football-data.org/71.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.4,
+    "lambdaAway": 0.8999999999999999,
+    "lambdaTotal": 2.3,
+    "homeGoalsFor": 1.4,
+    "homeGoalsAgainst": 1.2,
+    "awayGoalsFor": 0.6,
+    "awayGoalsAgainst": 1.4,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.4858994518163502,
+    "draw": 0.27241032512392943,
+    "awayWin": 0.24168993675649567,
+    "gg": 0.44709222004059807,
+    "noGoal": 0.552907779959402,
+    "over3": 0.40396117406793175,
+    "under3": 0.5960388259320683,
+    "over2": 0.6691458157147476,
+    "under2": 0.3308541842852524,
+    "home1Plus": 0.7534030360583935,
+    "home2Plus": 0.40816728654014445,
+    "homeUnder2": 0.5918327134598556,
+    "away1Plus": 0.5934303402594008,
+    "away2Plus": 0.22751764649286166,
+    "awayUnder2": 0.7724823535071383,
+    "htHome": 0.3679576782449031,
+    "htDraw": 0.42451231365962877,
+    "htAway": 0.20753000783177303,
+    "htOver1": 0.6833632306209467,
+    "htUnder1": 0.3166367693790533
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.14036238121192526
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.14036238121192526
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.12632614309073273
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "prob": 0.10025884372280375
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.4,
+      "away": 0.8999999999999999,
+      "total": 2.3
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Everton FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.4858994518163502,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560705:1x2",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.552907779959402,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "560705:gg",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.5960388259320683,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "560705:3plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.6691458157147476,
+      "confidence": "medium",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "560705:2plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Everton FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.40.",
+      "id": "560705:home_1plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Everton FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5918327134598556,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560705:home_2plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Sunderland AFC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4065696597405992,
+      "confidence": "low",
+      "reason": "λ gosta = 0.90.",
+      "id": "560705:away_1plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Sunderland AFC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7724823535071383,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560705:away_2plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.42451231365962877,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560705:ht_1x2",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6833632306209467,
+      "confidence": "medium",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560705:ht_1plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Everton FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.33903440165072035,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560705:combo_1x_gg",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Everton FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.3063277077999868,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560705:combo_1x_3plus",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Sunderland AFC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.2298502274075721,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560705:combo_x2_gg",
+      "fixtureId": 560705,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 62,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560681,
+          "date": "2026-12-06T14:00:00Z",
+          "timestamp": 1796565600,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560656,
+          "date": "2026-11-29T12:00:00Z",
+          "timestamp": 1795953600,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560634,
+          "date": "2026-11-06T20:00:00Z",
+          "timestamp": 1793995200,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "logo": "https://crests.football-data.org/1076.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560603,
+          "date": "2026-10-17T11:30:00Z",
+          "timestamp": 1792236600,
+          "leagueName": "Premier League",
+          "round": 7,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "logo": "https://crests.football-data.org/61.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560584,
+          "date": "2026-09-19T14:00:00Z",
+          "timestamp": 1789826400,
+          "leagueName": "Premier League",
+          "round": 5,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "logo": "https://crests.football-data.org/349.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 1.6
+      }
+    },
+    "away": {
+      "teamId": 71,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560675,
+          "date": "2026-12-06T14:00:00Z",
+          "timestamp": 1796565600,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560663,
+          "date": "2026-12-02T19:30:00Z",
+          "timestamp": 1796239800,
+          "leagueName": "Premier League",
+          "round": 13,
+          "home": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560644,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Premier League",
+          "round": 11,
+          "home": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "logo": "https://crests.football-data.org/58.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560625,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Premier League",
+          "round": 9,
+          "home": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "logo": "https://crests.football-data.org/1076.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 560604,
+          "date": "2026-10-18T13:00:00Z",
+          "timestamp": 1792328400,
+          "leagueName": "Premier League",
+          "round": 7,
+          "home": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.6,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 0.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 14,
+      "points": 18,
+      "played": 16,
+      "win": 4,
+      "draw": 6,
+      "lose": 6,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
+      "goalsDiff": -5,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 16,
+      "points": 14,
+      "played": 16,
+      "win": 3,
+      "draw": 5,
+      "lose": 8,
+      "goalsFor": 14,
+      "goalsAgainst": 25,
+      "goalsDiff": -11,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

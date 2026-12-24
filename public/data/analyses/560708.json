@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560708,
+  "generatedAt": "2026-12-24T16:40:14.438Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560708,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 17,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 63,
+        "name": "Fulham FC",
+        "logo": "https://crests.football-data.org/63.png",
+        "winner": null
+      },
+      "away": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "logo": "https://crests.football-data.org/397.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 0.8,
+    "lambdaAway": 0.7,
+    "lambdaTotal": 1.5,
+    "homeGoalsFor": 0.8,
+    "homeGoalsAgainst": 1.2,
+    "awayGoalsFor": 0.2,
+    "awayGoalsAgainst": 0.8,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.3459553490653208,
+    "draw": 0.36670389643536533,
+    "awayWin": 0.28734075320255514,
+    "gg": 0.27721589223979876,
+    "noGoal": 0.7227841077602013,
+    "over3": 0.19115316946194194,
+    "under3": 0.8088468305380581,
+    "over2": 0.44217459962892547,
+    "under2": 0.5578254003710745,
+    "home1Plus": 0.5506710358827784,
+    "home2Plus": 0.1912078645890012,
+    "homeUnder2": 0.8087921354109988,
+    "away1Plus": 0.5034146962085905,
+    "away2Plus": 0.15580498355460382,
+    "awayUnder2": 0.8441950164453962,
+    "htHome": 0.24784881101319509,
+    "htDraw": 0.5408487878749064,
+    "htAway": 0.21130240111099458,
+    "htOver1": 0.5276334472589853,
+    "htUnder1": 0.4723665527410147
+  },
+  "prediction": {
+    "score": {
+      "home": 0,
+      "away": 0,
+      "prob": 0.22313016014842982
+    },
+    "topScores": [
+      {
+        "home": 0,
+        "away": 0,
+        "prob": 0.22313016014842982
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.17850412811874386
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.15619111210390088
+      }
+    ],
+    "expectedGoals": {
+      "home": 0.8,
+      "away": 0.7,
+      "total": 1.5
+    },
+    "flow": {
+      "headline": "Nema jasnog favorita",
+      "detail": "Zatvorenija utakmica; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Nema jasnog favorita"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Nerešeno (X)",
+      "selectionCode": "X",
+      "probability": 0.36670389643536533,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560708:1x2",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.7227841077602013,
+      "confidence": "high",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "560708:gg",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.8088468305380581,
+      "confidence": "high",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "560708:3plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "Manje od 2 gola (0-1)",
+      "selectionCode": "0-1",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Procena ukupnog broja golova je ispod 2.",
+      "id": "560708:2plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Fulham FC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.44932896411722156,
+      "confidence": "low",
+      "reason": "λ domaćina = 0.80.",
+      "id": "560708:home_1plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Fulham FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.8087921354109988,
+      "confidence": "high",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560708:home_2plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Brighton & Hove Albion FC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4965853037914095,
+      "confidence": "low",
+      "reason": "λ gosta = 0.70.",
+      "id": "560708:away_1plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Brighton & Hove Albion FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.8441950164453962,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560708:away_2plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.5408487878749064,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560708:ht_1x2",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4723665527410147,
+      "confidence": "low",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560708:ht_1plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Fulham FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.1975604686044145,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560708:combo_1x_gg",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Brighton & Hove Albion FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.1813115711140427,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560708:combo_x2_gg",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Fulham FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.13622707352381236,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560708:combo_1x_3plus",
+      "fixtureId": 560708,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 63,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560691,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Premier League",
+          "round": 15,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "away": {
+            "id": 402,
+            "name": "Brentford FC",
+            "logo": "https://crests.football-data.org/402.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560657,
+          "date": "2026-11-29T14:05:00Z",
+          "timestamp": 1795961100,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560633,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "away": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560602,
+          "date": "2026-10-17T14:00:00Z",
+          "timestamp": 1792245600,
+          "leagueName": "Premier League",
+          "round": 7,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "away": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560583,
+          "date": "2026-09-20T15:30:00Z",
+          "timestamp": 1789918200,
+          "leagueName": "Premier League",
+          "round": 5,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "away": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 1
+      }
+    },
+    "away": {
+      "teamId": 397,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560680,
+          "date": "2026-12-05T17:30:00Z",
+          "timestamp": 1796491800,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "away": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560671,
+          "date": "2026-12-02T20:15:00Z",
+          "timestamp": 1796242500,
+          "leagueName": "Premier League",
+          "round": 13,
+          "home": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "away": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560646,
+          "date": "2026-11-22T14:00:00Z",
+          "timestamp": 1795356000,
+          "leagueName": "Premier League",
+          "round": 11,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560623,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Premier League",
+          "round": 9,
+          "home": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "away": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560612,
+          "date": "2026-10-25T14:00:00Z",
+          "timestamp": 1792936800,
+          "leagueName": "Premier League",
+          "round": 8,
+          "home": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "away": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.2,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 17,
+      "points": 13,
+      "played": 16,
+      "win": 2,
+      "draw": 7,
+      "lose": 7,
+      "goalsFor": 15,
+      "goalsAgainst": 23,
+      "goalsDiff": -8,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 3,
+      "points": 30,
+      "played": 16,
+      "win": 9,
+      "draw": 3,
+      "lose": 4,
+      "goalsFor": 32,
+      "goalsAgainst": 11,
+      "goalsDiff": 21,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

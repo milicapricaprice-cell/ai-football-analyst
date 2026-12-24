@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560707,
+  "generatedAt": "2026-12-24T16:40:14.438Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560707,
+    "date": "2026-12-26T20:00:00Z",
+    "timestamp": 1798315200,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 17,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "logo": "https://crests.football-data.org/67.png",
+        "winner": null
+      },
+      "away": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "logo": "https://crests.football-data.org/65.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.4,
+    "lambdaAway": 1.4,
+    "lambdaTotal": 2.8,
+    "homeGoalsFor": 0.8,
+    "homeGoalsAgainst": 1.2,
+    "awayGoalsFor": 1.6,
+    "awayGoalsAgainst": 2,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.373596950299814,
+    "draw": 0.2528055337014962,
+    "awayWin": 0.37359695029981393,
+    "gg": 0.567616134742005,
+    "noGoal": 0.432383865257995,
+    "over3": 0.5305463165333173,
+    "under3": 0.4694536834666827,
+    "over2": 0.7689217620241717,
+    "under2": 0.23107823797582827,
+    "home1Plus": 0.7534030360583935,
+    "home2Plus": 0.40816728654014445,
+    "homeUnder2": 0.5918327134598556,
+    "away1Plus": 0.7534030360583935,
+    "away2Plus": 0.40816728654014445,
+    "awayUnder2": 0.5918327134598556,
+    "htHome": 0.30846874204110436,
+    "htDraw": 0.38306251539548697,
+    "htAway": 0.3084687420411043,
+    "htOver1": 0.7534030360583935,
+    "htUnder1": 0.24659696394160646
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.11918772274542723
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11918772274542723
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.08513408767530516
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.08513408767530516
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.4,
+      "away": 1.4,
+      "total": 2.8
+    },
+    "flow": {
+      "headline": "Domaćin blagi favorit",
+      "detail": "Umereno otvorena; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin blagi favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Newcastle United FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.373596950299814,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560707:1x2",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.567616134742005,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "560707:gg",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5305463165333173,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "560707:3plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7689217620241717,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "560707:2plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Newcastle United FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.40.",
+      "id": "560707:home_1plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Newcastle United FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5918327134598556,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560707:home_2plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Manchester City FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "λ gosta = 1.40.",
+      "id": "560707:away_1plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Manchester City FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5918327134598556,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560707:away_2plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.38306251539548697,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560707:ht_1x2",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560707:ht_1plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Newcastle United FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.35555615676161434,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560707:combo_1x_gg",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Manchester City FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.35555615676161434,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560707:combo_x2_gg",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Newcastle United FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.3323355305542154,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560707:combo_1x_3plus",
+      "fixtureId": 560707,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 67,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560675,
+          "date": "2026-12-06T14:00:00Z",
+          "timestamp": 1796565600,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560670,
+          "date": "2026-12-02T20:15:00Z",
+          "timestamp": 1796242500,
+          "leagueName": "Premier League",
+          "round": 13,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560651,
+          "date": "2026-11-21T17:30:00Z",
+          "timestamp": 1795282200,
+          "leagueName": "Premier League",
+          "round": 11,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "logo": "https://crests.football-data.org/57.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560622,
+          "date": "2026-11-02T20:00:00Z",
+          "timestamp": 1793649600,
+          "leagueName": "Premier League",
+          "round": 9,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560607,
+          "date": "2026-10-17T16:30:00Z",
+          "timestamp": 1792254600,
+          "leagueName": "Premier League",
+          "round": 7,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "logo": "https://crests.football-data.org/58.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 0.8
+      }
+    },
+    "away": {
+      "teamId": 65,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 575415,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "UEFA Champions League",
+          "round": 6,
+          "home": {
+            "id": 81,
+            "name": "FC Barcelona",
+            "logo": "https://crests.football-data.org/81.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560677,
+          "date": "2026-12-05T20:00:00Z",
+          "timestamp": 1796500800,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 402,
+            "name": "Brentford FC",
+            "logo": "https://crests.football-data.org/402.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560654,
+          "date": "2026-11-29T16:30:00Z",
+          "timestamp": 1795969800,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "logo": "https://crests.football-data.org/57.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560641,
+          "date": "2026-11-07T17:30:00Z",
+          "timestamp": 1794072600,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 575388,
+          "date": "2026-11-04T20:00:00Z",
+          "timestamp": 1793822400,
+          "leagueName": "UEFA Champions League",
+          "round": 4,
+          "home": {
+            "id": 721,
+            "name": "RB Leipzig",
+            "logo": "https://crests.football-data.org/721.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.6,
+        "goalsAgainst": 2,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 8,
+      "points": 25,
+      "played": 16,
+      "win": 7,
+      "draw": 4,
+      "lose": 5,
+      "goalsFor": 25,
+      "goalsAgainst": 21,
+      "goalsDiff": 4,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 2,
+      "points": 31,
+      "played": 16,
+      "win": 9,
+      "draw": 4,
+      "lose": 3,
+      "goalsFor": 32,
+      "goalsAgainst": 21,
+      "goalsDiff": 11,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

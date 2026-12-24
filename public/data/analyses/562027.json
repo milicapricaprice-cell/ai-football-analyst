@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562027,
+  "generatedAt": "2026-12-24T16:40:14.438Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562027,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 325,
+        "name": "Portsmouth FC",
+        "logo": "https://crests.football-data.org/325.png",
+        "winner": null
+      },
+      "away": {
+        "id": 346,
+        "name": "Watford FC",
+        "logo": "https://crests.football-data.org/346.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.8,
+    "lambdaAway": 1.2999999999999998,
+    "lambdaTotal": 3.0999999999999996,
+    "homeGoalsFor": 1,
+    "homeGoalsAgainst": 1.2,
+    "awayGoalsFor": 1.4,
+    "awayGoalsAgainst": 2.6,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.49194819378502824,
+    "draw": 0.23074520904916335,
+    "awayWin": 0.27730333612694263,
+    "gg": 0.6072185211379586,
+    "noGoal": 0.3927814788620414,
+    "over3": 0.5988368526853677,
+    "under3": 0.4011631473146323,
+    "over2": 0.8152982701864129,
+    "under2": 0.18470172981358712,
+    "home1Plus": 0.8347011117784134,
+    "home2Plus": 0.5371631129795577,
+    "homeUnder2": 0.46283688702044234,
+    "away1Plus": 0.7274682069659874,
+    "away2Plus": 0.37317687602177096,
+    "awayUnder2": 0.626823123978229,
+    "htHome": 0.3942641724980407,
+    "htDraw": 0.3557967061712493,
+    "htAway": 0.2499391177559919,
+    "htOver1": 0.7877520261732569,
+    "htUnder1": 0.2122479738267431
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.10541513360092528
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.10541513360092528
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.09487362024083275
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.08108856430840407
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.8,
+      "away": 1.2999999999999998,
+      "total": 3.0999999999999996
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Portsmouth FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.49194819378502824,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562027:1x2",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.6072185211379586,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "562027:gg",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5988368526853677,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562027:3plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8152982701864129,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562027:2plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Portsmouth FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8347011117784134,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.80.",
+      "id": "562027:home_1plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Portsmouth FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5371631129795577,
+      "confidence": "low",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562027:home_2plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Watford FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7274682069659874,
+      "confidence": "high",
+      "reason": "λ gosta = 1.30.",
+      "id": "562027:away_1plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Watford FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.626823123978229,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562027:away_2plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Portsmouth FC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.3942641724980407,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562027:ht_1x2",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7877520261732569,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562027:ht_1plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Portsmouth FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4388328193051368,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562027:combo_1x_gg",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Portsmouth FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.43277544280970587,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562027:combo_1x_3plus",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Watford FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3084964862681264,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "562027:combo_x2_gg",
+      "fixtureId": 562027,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 325,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562009,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "logo": "https://crests.football-data.org/332.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561985,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561955,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561938,
+          "date": "2026-11-07T12:30:00Z",
+          "timestamp": 1794054600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561918,
+          "date": "2026-11-03T19:45:00Z",
+          "timestamp": 1793735100,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 1,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 1.2
+      }
+    },
+    "away": {
+      "teamId": 346,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562004,
+          "date": "2026-12-12T12:30:00Z",
+          "timestamp": 1797078600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 561996,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "logo": "https://crests.football-data.org/332.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 561971,
+          "date": "2026-11-28T15:00:00Z",
+          "timestamp": 1795878000,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 342,
+            "name": "Derby County FC",
+            "logo": "https://crests.football-data.org/342.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561941,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 561910,
+          "date": "2026-10-31T12:30:00Z",
+          "timestamp": 1793449800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 2.6,
+        "pointsPerGame": 0.4
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 14,
+      "points": 29,
+      "played": 22,
+      "win": 8,
+      "draw": 5,
+      "lose": 9,
+      "goalsFor": 23,
+      "goalsAgainst": 24,
+      "goalsDiff": -1,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 20,
+      "points": 20,
+      "played": 22,
+      "win": 5,
+      "draw": 5,
+      "lose": 12,
+      "goalsFor": 22,
+      "goalsAgainst": 38,
+      "goalsDiff": -16,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

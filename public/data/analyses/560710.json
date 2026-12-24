@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560710,
+  "generatedAt": "2026-12-24T16:40:14.438Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560710,
+    "date": "2026-12-26T17:30:00Z",
+    "timestamp": 1798306200,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 17,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "logo": "https://crests.football-data.org/322.png",
+        "winner": null
+      },
+      "away": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "logo": "https://crests.football-data.org/64.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.6,
+    "lambdaAway": 1.3,
+    "lambdaTotal": 2.9000000000000004,
+    "homeGoalsFor": 1.6,
+    "homeGoalsAgainst": 0.8,
+    "awayGoalsFor": 1.8,
+    "awayGoalsAgainst": 1.6,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.44439713045193807,
+    "draw": 0.24468455027956684,
+    "awayWin": 0.31091715728357266,
+    "gg": 0.5805949090277394,
+    "noGoal": 0.41940509097226064,
+    "over3": 0.5540368014428195,
+    "under3": 0.4459631985571805,
+    "over2": 0.7854094417800119,
+    "under2": 0.21459055821998807,
+    "home1Plus": 0.7981034820053446,
+    "home2Plus": 0.47506905321389603,
+    "homeUnder2": 0.524930946786104,
+    "away1Plus": 0.7274682069659875,
+    "away2Plus": 0.3731768760217711,
+    "awayUnder2": 0.6268231239782289,
+    "htHome": 0.3578104047697709,
+    "htDraw": 0.37335037300636337,
+    "htAway": 0.2688392210672889,
+    "htOver1": 0.7654297119062023,
+    "htUnder1": 0.23457028809379765
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.11444829771732702
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11444829771732702
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.09155863817386162
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.08803715209025155
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.6,
+      "away": 1.3,
+      "total": 2.9000000000000004
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Hull City AFC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.44439713045193807,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560710:1x2",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5805949090277394,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "560710:gg",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5540368014428195,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "560710:3plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7854094417800119,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "560710:2plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Hull City AFC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7981034820053446,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.60.",
+      "id": "560710:home_1plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Hull City AFC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.524930946786104,
+      "confidence": "low",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560710:home_2plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Liverpool FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7274682069659875,
+      "confidence": "high",
+      "reason": "λ gosta = 1.30.",
+      "id": "560710:away_1plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Liverpool FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.6268231239782289,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560710:away_2plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.37335037300636337,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560710:ht_1x2",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7654297119062023,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560710:ht_1plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Hull City AFC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4000773157369898,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560710:combo_1x_gg",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Hull City AFC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.38177661032532517,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560710:combo_1x_3plus",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Liverpool FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3225795228582776,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560710:combo_x2_gg",
+      "fixtureId": 560710,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 322,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560684,
+          "date": "2026-12-14T20:00:00Z",
+          "timestamp": 1797278400,
+          "leagueName": "Premier League",
+          "round": 15,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC",
+            "logo": "https://crests.football-data.org/73.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560664,
+          "date": "2026-12-02T19:30:00Z",
+          "timestamp": 1796239800,
+          "leagueName": "Premier League",
+          "round": 13,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560646,
+          "date": "2026-11-22T14:00:00Z",
+          "timestamp": 1795356000,
+          "leagueName": "Premier League",
+          "round": 11,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560629,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Premier League",
+          "round": 9,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "logo": "https://crests.football-data.org/349.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560619,
+          "date": "2026-10-25T14:00:00Z",
+          "timestamp": 1792936800,
+          "leagueName": "Premier League",
+          "round": 8,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 402,
+            "name": "Brentford FC",
+            "logo": "https://crests.football-data.org/402.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.6,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 1.8
+      }
+    },
+    "away": {
+      "teamId": 64,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560676,
+          "date": "2026-12-05T12:30:00Z",
+          "timestamp": 1796473800,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "logo": "https://crests.football-data.org/61.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 560656,
+          "date": "2026-11-29T12:00:00Z",
+          "timestamp": 1795953600,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 575409,
+          "date": "2026-11-25T20:00:00Z",
+          "timestamp": 1795636800,
+          "leagueName": "UEFA Champions League",
+          "round": 5,
+          "home": {
+            "id": 851,
+            "name": "Club Brugge KV",
+            "logo": "https://crests.football-data.org/851.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 560635,
+          "date": "2026-11-08T14:00:00Z",
+          "timestamp": 1794146400,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 575387,
+          "date": "2026-11-04T17:45:00Z",
+          "timestamp": 1793814300,
+          "leagueName": "UEFA Champions League",
+          "round": 4,
+          "home": {
+            "id": 613,
+            "name": "Fenerbahçe SK",
+            "logo": "https://crests.football-data.org/613.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.8,
+        "goalsAgainst": 1.6,
+        "pointsPerGame": 1.4
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 9,
+      "points": 24,
+      "played": 16,
+      "win": 6,
+      "draw": 6,
+      "lose": 4,
+      "goalsFor": 22,
+      "goalsAgainst": 16,
+      "goalsDiff": 6,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 4,
+      "points": 29,
+      "played": 16,
+      "win": 8,
+      "draw": 5,
+      "lose": 3,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalsDiff": 7,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

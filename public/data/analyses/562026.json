@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562026,
+  "generatedAt": "2026-12-24T16:40:14.438Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562026,
+    "date": "2026-12-26T12:30:00Z",
+    "timestamp": 1798288200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 356,
+        "name": "Sheffield United FC",
+        "logo": "https://crests.football-data.org/356.png",
+        "winner": null
+      },
+      "away": {
+        "id": 343,
+        "name": "Middlesbrough FC",
+        "logo": "https://crests.football-data.org/343.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.5,
+    "lambdaAway": 0.7,
+    "lambdaTotal": 2.2,
+    "homeGoalsFor": 2,
+    "homeGoalsAgainst": 0.4,
+    "awayGoalsFor": 1,
+    "awayGoalsAgainst": 1,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.5647010494183525,
+    "draw": 0.2614935452555502,
+    "awayWin": 0.17380485331170925,
+    "gg": 0.3910876944224945,
+    "noGoal": 0.6089123055775054,
+    "over3": 0.37728625000368354,
+    "under3": 0.6227137499963165,
+    "over2": 0.6454298932405316,
+    "under2": 0.35457010675946843,
+    "home1Plus": 0.7768698398515702,
+    "home2Plus": 0.44217459962892547,
+    "homeUnder2": 0.5578254003710745,
+    "away1Plus": 0.5034146962085905,
+    "away2Plus": 0.15580498355460382,
+    "awayUnder2": 0.8441950164453962,
+    "htHome": 0.4163597932852266,
+    "htDraw": 0.42615398885034955,
+    "htAway": 0.15748621733130538,
+    "htOver1": 0.6671289163019205,
+    "htUnder1": 0.3328710836980795
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.16620473754350082
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.16620473754350082
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.12465355315762561
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11634331628045058
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.5,
+      "away": 0.7,
+      "total": 2.2
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Sheffield United FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.5647010494183525,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562026:1x2",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.6089123055775054,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "562026:gg",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.6227137499963165,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "562026:3plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.6454298932405316,
+      "confidence": "medium",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562026:2plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Sheffield United FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.50.",
+      "id": "562026:home_1plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Sheffield United FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562026:home_2plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Middlesbrough FC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4965853037914095,
+      "confidence": "low",
+      "reason": "λ gosta = 0.70.",
+      "id": "562026:away_1plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Middlesbrough FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.8441950164453962,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562026:away_2plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.42615398885034955,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562026:ht_1x2",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6671289163019205,
+      "confidence": "medium",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562026:ht_1plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Sheffield United FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.32311453917534394,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562026:combo_1x_gg",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Sheffield United FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.31171186039783005,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562026:combo_1x_3plus",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Sheffield United FC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.22084763145498662,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562026:combo_home_gg",
+      "fixtureId": 562026,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 356,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562010,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 328,
+            "name": "Burnley FC",
+            "logo": "https://crests.football-data.org/328.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561979,
+          "date": "2026-12-04T20:00:00Z",
+          "timestamp": 1796414400,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561956,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561941,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561916,
+          "date": "2026-10-30T20:00:00Z",
+          "timestamp": 1793390400,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 2,
+        "goalsAgainst": 0.4,
+        "pointsPerGame": 2.2
+      }
+    },
+    "away": {
+      "teamId": 343,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562003,
+          "date": "2026-12-12T12:30:00Z",
+          "timestamp": 1797078600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561989,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561968,
+          "date": "2026-11-27T20:00:00Z",
+          "timestamp": 1795809600,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561934,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561927,
+          "date": "2026-11-04T19:45:00Z",
+          "timestamp": 1793821500,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "pointsPerGame": 1.4
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 10,
+      "points": 32,
+      "played": 22,
+      "win": 8,
+      "draw": 8,
+      "lose": 6,
+      "goalsFor": 33,
+      "goalsAgainst": 26,
+      "goalsDiff": 7,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 1,
+      "points": 45,
+      "played": 22,
+      "win": 13,
+      "draw": 6,
+      "lose": 3,
+      "goalsFor": 41,
+      "goalsAgainst": 24,
+      "goalsDiff": 17,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}
