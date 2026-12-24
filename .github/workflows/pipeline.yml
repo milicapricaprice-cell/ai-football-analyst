@@ -81,7 +81,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     needs: build
-    if: ${{ needs.build.result == 'success' }}
+    if: ${{ always() && needs.build.result == 'success' }}
     permissions:
       pages: write
       id-token: write
