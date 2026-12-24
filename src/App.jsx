@@ -107,6 +107,7 @@ export default function App() {
             <span className="live-dot" aria-hidden="true" />
             <span>{updatedAtLabel}</span>
             <span className="free-pill">Besplatno</span>
+            <a className="partner-link" href="https://milicapricaprice-cell.github.io/milica-geluk-tips/" target="_blank" rel="noopener noreferrer">Partner: MILICA GELUK</a>
           </div>
           <button className="mobile-menu-btn" onClick={() => setMobileNavOpen((v) => !v)} aria-label={mobileNavOpen ? 'Zatvori meni' : 'Otvori meni'}>
             {mobileNavOpen ? <X size={22} /> : <Menu size={22} />}
@@ -130,7 +131,8 @@ export default function App() {
 
       <footer className="site-footer">
         <div className="site-footer__inner">
-          <p><strong>AI FOOTBALL ANALYST</strong> je besplatan, automatizovan sistem. Podaci: API-Football. Verovatnoće su statističke procene, ne garancija ishoda.</p>
+          <p><strong>AI FOOTBALL ANALYST</strong> je besplatan, automatizovan sistem. Podaci: Football-Data.org. Verovatnoće su statističke procene, ne garancija ishoda.</p>
+          <p>Partner sajt: <a href="https://milicapricaprice-cell.github.io/milica-geluk-tips/" target="_blank" rel="noopener noreferrer">MILICA GELUK | Football Tips</a> — VIP tipovi i članstvo.</p>
           <p>Igraj odgovorno. 18+. Ovaj sajt nije kladionica i ne prihvata uplate.</p>
         </div>
       </footer>
