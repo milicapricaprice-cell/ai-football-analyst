@@ -63,6 +63,7 @@ async function readState() {
     analyzedToday: 0,
     lastRunAt: null,
     availableDates: [],
+    planUnavailableDates: [],
     lastCalendarFetch: {},
     standingsCache: {},
   });
@@ -124,8 +125,14 @@ function hasAnalysisFile(analysis) {
   return !!analysis;
 }
 
+function isFreePlanDateError(error) {
+  const message = String(error?.message || error || '');
+  return /free plan/i.test(message) && /access to this date/i.test(message);
+}
+
 async function main() {
   const state = await readState();
+  if (!Array.isArray(state.planUnavailableDates)) state.planUnavailableDates = [];
   const todayKey = belgradeDateKey(SYNC_NOW);
   const apiDate = apiDateKey(SYNC_NOW);
 
@@ -241,9 +248,15 @@ async function main() {
       dayFiles[date] = dayData;
       allFixturesByDate[date] = normalized;
       lastFetch[date] = SYNC_NOW.toISOString();
+      state.planUnavailableDates = state.planUnavailableDates.filter((d) => d !== date);
       await store.writeJson(store.dayFilePath(DATA_DIR, date), dayData);
     } catch (error) {
       log(`Greška za ${date}: ${error?.message || error}`);
+      if (isFreePlanDateError(error)) {
+        if (!state.planUnavailableDates.includes(date)) state.planUnavailableDates.push(date);
+        state.planUnavailableDates.sort();
+        log(`Datum ${date} nije dostupan na besplatnom planu.`);
+      }
       if (existing) {
         dayFiles[date] = existing;
         allFixturesByDate[date] = existing.fixtures || [];
@@ -678,6 +691,10 @@ async function finalizeMeta(state, api, analysisIndex, dayFiles = {}) {
     .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
     .sort();
 
+  const unavailableDates = (state.planUnavailableDates || [])
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !availableDates.includes(d))
+    .sort();
+
   const meta = {
     schemaVersion: 1,
     configured: API_KEY_VALID,
@@ -692,6 +709,7 @@ async function finalizeMeta(state, api, analysisIndex, dayFiles = {}) {
     analyzedToday: state.analyzedToday,
     processedToday: state.processedToday,
     availableDates,
+    unavailableDates,
     timezone: BELGRADE_TZ,
   };
   await store.writeJson(store.metaFilePath(DATA_DIR), meta);
