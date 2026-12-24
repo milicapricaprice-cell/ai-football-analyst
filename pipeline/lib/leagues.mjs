@@ -1,27 +1,36 @@
-const TIER_0 = new Set([286]); // Serbian Super Liga
-const TIER_1 = new Set([2, 3, 848, 39, 140, 135, 78, 61]); // UCL, UEL, UECL, top 5
-const TIER_2 = new Set([
-  287, 94, 88, 40, 45, 143, 137, 81, 66, 144, 203, 179, 210, 197, 207,
-  218, 119, 103, 113, 106, 345, 71, 11, 13, 253, 262, 1, 4, 5, 9,
+// Football-Data.org free-tier competition ids
+const FREE_TIER = new Set([
+  2001, // Champions League
+  2021, // Premier League
+  2016, // Championship
+  2002, // Bundesliga
+  2019, // Serie A
+  2014, // La Liga
+  2015, // Ligue 1
+  2003, // Eredivisie
+  2017, // Primeira Liga
+  2013, // Serie A (Brazil)
+  2000, // World Cup
+  2018, // European Championship
 ]);
+
+const TOP_LEAGUES = new Set([2021, 2002, 2019, 2014, 2015, 2003, 2017, 2013, 2001]);
 
 export function leaguePriority(fixture) {
   const id = fixture?.league?.id;
-  if (TIER_0.has(id)) return 0;
-  if (TIER_1.has(id)) return 1;
-  if (TIER_2.has(id)) return 2;
-  if (fixture?.league?.country === 'Serbia') return 2;
-  return null;
+  if (!FREE_TIER.has(id)) return null;
+  if (id === 2021) return 0; // Premier League highest
+  if (TOP_LEAGUES.has(id)) return 1;
+  return 2;
 }
 
 export function groupForFixture(fixture) {
-  if (fixture?.league?.country === 'Serbia') return 'srbija';
   const id = fixture?.league?.id;
-  if (TIER_1.has(id)) return 'top';
-  if (TIER_0.has(id)) return 'srbija';
+  if (id === 2021) return 'top';
+  if (TOP_LEAGUES.has(id)) return 'top';
   return 'ostalo';
 }
 
 export function isPriorityFixture(fixture) {
-  return leaguePriority(fixture) !== null;
+  return FREE_TIER.has(fixture?.league?.id);
 }
