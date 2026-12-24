@@ -1,110 +1,60 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, Clock, Zap, BarChart3, Target, Shield, Activity, Info, CheckCircle2, XCircle, MinusCircle, TrendingUp } from 'lucide-react';
-import { fetchDay, fetchAnalysis } from '../lib/api.js';
-import {
-  dateLabelSr,
-  weekdayLongSr,
-  timeSr,
-  formatPct,
-  formatNumber,
-  confidenceLabel,
-  confidenceClass,
-  statusLabel,
-  statusClass,
-  sanitizeText,
-} from '../lib/format.js';
+import { ArrowLeft, Zap, Target, Activity, ShieldAlert, CheckCircle2, XCircle, Clock, CircleDot, KeyRound } from 'lucide-react';
+import { fetchAnalysis, fetchDay, fetchTips } from '../lib/api.js';
+import { timeSr, dateTimeSr, formatPct, formatNumber, statusLabel, statusClass, confidenceLabel, confidenceClass } from '../lib/format.js';
 import TeamLogo from '../components/TeamLogo.jsx';
 import ProbabilityBar from '../components/ProbabilityBar.jsx';
 import ConfidenceBadge from '../components/ConfidenceBadge.jsx';
 import EmptyState from '../components/EmptyState.jsx';
 
-function Section({ title, icon, children, aside }) {
-  return (
-    <section className="detail-section">
-      <div className="detail-section__head">
-        <div className="detail-section__title">
-          {icon}
-          <h2>{title}</h2>
-        </div>
-        {aside}
-      </div>
-      {children}
-    </section>
-  );
-}
-
-function kv(label, value, note) {
-  return (
-    <div className="kv-row">
-      <span className="kv-label">{label}</span>
-      <span className="kv-value">{value}</span>
-      {note && <span className="kv-note">{note}</span>}
-    </div>
-  );
+function outcomeChip(status) {
+  if (status === 'won') return <span className="outcome-chip outcome-won"><CheckCircle2 size={13} /> Pogodak</span>;
+  if (status === 'lost') return <span className="outcome-chip outcome-lost"><XCircle size={13} /> Promašaj</span>;
+  if (status === 'void') return <span className="outcome-chip outcome-void"><CircleDot size={13} /> Nevažeće</span>;
+  return <span className="outcome-chip outcome-pending"><Clock size={13} /> Čeka</span>;
 }
 
 export default function MatchPage({ route, go, meta }) {
-  const { date, id } = route.params || {};
-  const fixtureId = Number(id);
-  const dateKey = date || '';
-  const [day, setDay] = useState(null);
+  const dateKey = route.params?.date;
+  const fixtureId = route.params?.id;
   const [analysis, setAnalysis] = useState(null);
+  const [day, setDay] = useState(null);
+  const [tipsData, setTipsData] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
-    setDay(null);
-    setAnalysis(null);
-    Promise.all([dateKey ? fetchDay(dateKey) : Promise.resolve(null), fetchAnalysis(fixtureId)])
-      .then(([d, a]) => {
-        if (cancelled) return;
-        setDay(d);
-        setAnalysis(a);
-        setLoading(false);
-      })
-      .catch(() => {
-        if (cancelled) return;
-        setLoading(false);
-      });
+    Promise.all([fetchAnalysis(fixtureId), fetchDay(dateKey), fetchTips()]).then(([a, d, t]) => {
+      if (cancelled) return;
+      setAnalysis(a);
+      setDay(d);
+      setTipsData(t);
+      setLoading(false);
+    });
     return () => { cancelled = true; };
-  }, [dateKey, fixtureId]);
+  }, [fixtureId, dateKey]);
 
-  const fixture = useMemo(() => (day?.fixtures || []).find((f) => Number(f.id) === fixtureId) || null, [day, fixtureId]);
-  const home = fixture?.teams?.home || {};
-  const away = fixture?.teams?.away || {};
-  const league = fixture?.league || {};
-  const status = fixture?.status?.short || 'NS';
-  const isFinished = ['FT', 'AET', 'PEN', 'AWD', 'WO'].includes(status);
-  const isLive = ['1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'].includes(status);
+  const fixture = useMemo(() => {
+    const fromDay = day?.fixtures?.find((f) => String(f.id) === String(fixtureId));
+    return fromDay || analysis?.fixture || null;
+  }, [day, analysis, fixtureId]);
 
-  const probabilities = analysis?.probabilities || {};
-  const prediction = analysis?.prediction || {};
-  const deep = analysis?.deep || {};
-  const formula = analysis?.formula || {};
-  const inputs = analysis?.inputs || {};
-  const tips = analysis?.tips || [];
-
-  const homeForm = inputs.homeForm || null;
-  const awayForm = inputs.awayForm || null;
-  const h2h = inputs.h2h || null;
-  const odds = inputs.odds || null;
-  const injuries = inputs.injuries || null;
-  const availability = inputs.availability || null;
-
-  const scoreDisplay = isLive || isFinished
-    ? `${fixture?.goals?.home ?? 0} : ${fixture?.goals?.away ?? 0}`
-    : timeSr(fixture?.date);
+  const tipStatusMap = useMemo(() => {
+    const map = new Map();
+    (tipsData?.tips || []).forEach((tip) => {
+      if (tip.fixtureId && tip.key) map.set(`${tip.fixtureId}:${tip.key}`, tip.status);
+    });
+    return map;
+  }, [tipsData]);
 
   if (loading) {
     return (
       <div className="page page--match">
-        <button className="back-btn" onClick={() => go('calendar', { date: dateKey })}><ArrowLeft size={18} /> Nazad</button>
-        <div className="skeleton-list">
-          <div className="skeleton-card" />
-          <div className="skeleton-card" />
-          <div className="skeleton-card" />
-        </div>
+        <button className="back-link" onClick={() => go('calendar', { date: dateKey })}><ArrowLeft size={18} /> Nazad na kalendar</button>
+        <div className="skeleton-card skeleton-card--tall" />
+        <div className="skeleton-card" />
+        <div className="skeleton-card" />
       </div>
     );
   }
@@ -112,389 +62,448 @@ export default function MatchPage({ route, go, meta }) {
   if (!fixture) {
     return (
       <div className="page page--match">
-        <button className="back-btn" onClick={() => go('calendar', { date: dateKey })}><ArrowLeft size={18} /> Nazad</button>
+        <button className="back-link" onClick={() => go('calendar', { date: dateKey })}><ArrowLeft size={18} /> Nazad na kalendar</button>
         <EmptyState
           icon={<Zap size={42} />}
           title="Utakmica nije pronađena"
-          text="Podaci za ovu utakmicu još nisu dostupni ili je ID neispravan. Pokušajte ponovo nakon ažuriranja."
+          text={meta && meta.configured === false
+            ? 'API ključ nije podešen, pa podaci još nisu dostupni. Vratite se posle prvog automatskog ažuriranja.'
+            : 'Ova utakmica možda više nije u dnevnom pregledu ili link nije ispravan.'}
         />
       </div>
     );
   }
 
+  const home = fixture.teams?.home || {};
+  const away = fixture.teams?.away || {};
+  const league = fixture.league || {};
+  const status = fixture.status?.short || 'NS';
+  const isLive = ['1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'].includes(status);
+  const isFinished = ['FT', 'AET', 'PEN', 'AWD', 'WO'].includes(status);
+  const score = fixture.goals || {};
+  const analysisStatus = analysis?.status || fixture.analysisStatus || (analysis ? 'ready' : 'not_eligible');
+  const updated = analysis?.generatedAt ? dateTimeSr(analysis.generatedAt) : null;
+
   return (
     <div className="page page--match">
-      <button className="back-btn" onClick={() => go('calendar', { date: dateKey })}>
-        <ArrowLeft size={18} /> Nazad na kalendar
-      </button>
+      <button className="back-link" onClick={() => go('calendar', { date: dateKey })}><ArrowLeft size={18} /> Nazad na kalendar</button>
+
+      {meta && meta.configured === false && (
+        <section className="message-card message-card--limit" role="status">
+          <div className="message-card__icon"><KeyRound size={34} /></div>
+          <h2>API ključ nije podešen</h2>
+          <p>Automatski podaci još ne stižu. Sistem čeka ključ API-Footballa u tajni <code>API_FOOTBALL_KEY</code> na GitHubu.</p>
+        </section>
+      )}
 
       <section className="match-hero">
         <div className="match-hero__league">
           {league.logo && <img src={league.logo} alt="" loading="lazy" referrerPolicy="no-referrer" />}
-          <span>{sanitizeText(league.name)}</span>
-          {league.country && <small>{sanitizeText(league.country)}</small>}
-          {league.round && <small>· {sanitizeText(league.round)}</small>}
+          <span>{league.name}</span>
+          {league.round && <small>{league.round}</small>}
         </div>
         <div className="match-hero__teams">
-          <div className="match-team">
+          <div className="match-hero__side">
             <TeamLogo src={home.logo} name={home.name} size={62} />
-            <h1>{sanitizeText(home.name)}</h1>
-            <span className="match-team__meta">Domaćin</span>
+            <h2>{home.name}</h2>
           </div>
-          <div className="match-score-block">
-            <span className="match-score">{scoreDisplay}</span>
-            <span className={`status-pill ${statusClass(status)}`}>{statusLabel(status)}</span>
-            <span className="match-kickoff">{weekdayLongSr(dateKey)} · {timeSr(fixture.date)}</span>
+          <div className="match-hero__center">
+            {isLive || isFinished ? (
+              <div className="match-hero__score">{score.home ?? 0}<span>:</span>{score.away ?? 0}</div>
+            ) : (
+              <div className="match-hero__time">{timeSr(fixture.date)}</div>
+            )}
+            <span className={`status-pill ${statusClass(status)}`}>{statusLabel(status)}{isLive && fixture.status?.elapsed ? ` ${fixture.status.elapsed}'` : ''}</span>
+            <small>{dateTimeSr(fixture.date)}</small>
           </div>
-          <div className="match-team match-team--away">
+          <div className="match-hero__side match-hero__side--away">
             <TeamLogo src={away.logo} name={away.name} size={62} />
-            <h1>{sanitizeText(away.name)}</h1>
-            <span className="match-team__meta">Gost</span>
+            <h2>{away.name}</h2>
           </div>
         </div>
-        {isFinished && fixture.score?.fulltime?.home !== null && (
-          <div className="match-ht">Poluvreme: {fixture.score?.halftime?.home ?? '—'}:{fixture.score?.halftime?.away ?? '—'}</div>
+        {isFinished && fixture.score?.halftime?.home !== null && (
+          <div className="match-hero__ht">Poluvreme: {fixture.score.halftime.home} : {fixture.score.halftime.away}</div>
         )}
+        {updated && <div className="match-hero__updated">Analiza napravljena: {updated}</div>}
       </section>
 
-      {/* Analysis status banner */}
-      {!analysis && (
-        <div className="info-banner">
-          <Info size={18} />
-          <div>
-            <strong>Analiza nije dostupna</strong>
-            <p>
-              {fixture.analysisStatus === 'limit'
-                ? 'Dnevni limit analiza je iscrpljen. Utakmica ostaje klikabilna, ali bez automatske analize.'
-                : fixture.analysisStatus === 'upcoming'
-                ? 'Analiza se pokreće na dan utakmice.'
-                : fixture.analysisStatus === 'insufficient'
-                ? 'Nedovoljno stvarnih podataka za pouzdanu analizu.'
-                : 'Ova utakmica nije uključena u automatsku analizu.'}
-            </p>
+      {analysisStatus === 'limit' && (
+        <section className="message-card message-card--limit">
+          <div className="message-card__icon"><LockIcon /></div>
+          <h2>Analiza nije dostupna zbog dnevnog limita</h2>
+          <p>Besplatan plan dozvoljava oko 100 poziva dnevno, dovoljno za oko 10 kompletnih analiza. Ova utakmica nije ušla u današnji izbor, ali ostaje klikabilna i možete pogledati ostale analize.</p>
+          <p className="message-card__note">Prioritet imaju srpska Super Liga, pa Lige petice i Liga šampiona, pa ostale utakmice.</p>
+          <div className="message-card__actions">
+            <button className="btn btn--primary" onClick={() => go('calendar', { date: dateKey })}>Nazad na kalendar</button>
+            <button className="btn btn--ghost" onClick={() => go('performance')}>Uspešnost sistema</button>
           </div>
-        </div>
+        </section>
       )}
 
-      {analysis && (
+      {analysisStatus === 'upcoming' && (
+        <section className="message-card message-card--upcoming">
+          <div className="message-card__icon"><Clock size={34} /></div>
+          <h2>Analiza se priprema na dan utakmice</h2>
+          <p>Besplatan plan priprema analize na dan utakmice i dan ranije, po prioritetu. Ova utakmica je još daleko, pa detaljna analiza još nije napravljena.</p>
+          <div className="message-card__actions">
+            <button className="btn btn--primary" onClick={() => go('calendar', { date: dateKey })}>Nazad na kalendar</button>
+          </div>
+        </section>
+      )}
+
+      {analysisStatus === 'insufficient' && (
+        <section className="message-card message-card--limit">
+          <div className="message-card__icon"><CircleDot size={34} /></div>
+          <h2>Nedovoljno podataka za pouzdanu analizu</h2>
+          <p>{analysis?.reason || 'Nema dovoljno ligaških utakmica za ovu ekipu u tekućoj sezoni.'}</p>
+          <p className="message-card__note">Potrebno je najmanje 3 od poslednjih 5 ligaških utakmica kod kuće za domaćina i u gostu za gosta.</p>
+          <div className="message-card__actions">
+            <button className="btn btn--primary" onClick={() => go('calendar', { date: dateKey })}>Nazad na kalendar</button>
+          </div>
+        </section>
+      )}
+
+      {analysisStatus === 'ready' && analysis && (
         <>
-          <Section title="Verovatnoće“ i očekivani golovi" icon={<Target size={18} />}>
-            <div className="prob-grid">
-              <div className="prob-card">
-                <div className="prob-card__label">λ Domaćin</div>
-                <div className="prob-card__value">{formatNumber(formula.lambdaHome, 3)}</div>
-                <div className="prob-card__note">Dati golovi domaćina kod kuće + primljeni gosta u gostu</div>
-              </div>
-              <div className="prob-card">
-                <div className="prob-card__label">λ Gost</div>
-                <div className="prob-card__value">{formatNumber(formula.lambdaAway, 3)}</div>
-                <div className="prob-card__note">Dati golovi gosta u gostu + primljeni domaćina kod kuće</div>
-              </div>
-              <div className="prob-card">
-                <div className="prob-card__label">λ Ukupno</div>
-                <div className="prob-card__value">{formatNumber(formula.lambdaTotal, 3)}</div>
-                <div className="prob-card__note">λH + λA</div>
-              </div>
-            </div>
-            <div className="prob-bars">
-              <ProbabilityBar value={probabilities.homeWin} label="Pobeda domaćina (1)" tone="home" />
-              <ProbabilityBar value={probabilities.draw} label="Nerešeno (X)" tone="neutral" />
-              <ProbabilityBar value={probabilities.awayWin} label="Pobeda gosta (2)" tone="away" />
-              <ProbabilityBar value={probabilities.over25} label="Preko 2.5 gola" tone="accent" />
-              <ProbabilityBar value={probabilities.over3} label="Preko 3.5 gola (3+)" tone="accent" />
-              <ProbabilityBar value={probabilities.gg} label="GG (oba daju gol)" tone="accent" />
-              <ProbabilityBar value={probabilities.under25} label="Ispod 2.5 gola" tone="muted" />
-            </div>
-            <div className="prob-extras">
-              <div className="prob-extra">
-                <span className="prob-extra__label">P(0-1 gol)</span>
-                <span className="prob-extra__value">{formatPct(probabilities.under15, 1)}</span>
-              </div>
-              <div className="prob-extra">
-                <span className="prob-extra__label">P(2-3 gola)</span>
-                <span className="prob-extra__value">{formatPct(probabilities.twoToThree, 1)}</span>
-              </div>
-              <div className="prob-extra">
-                <span className="prob-extra__label">P(4+ gola)</span>
-                <span className="prob-extra__value">{formatPct(probabilities.over35, 1)}</span>
-              </div>
-            </div>
-          </Section>
-
-          <Section title="Moja formula za 3+" icon={<Zap size={18} />} aside={<ConfidenceBadge level={prediction.confidence} />}>
-            <div className="formula-box">
-              <div className="formula-box__headline">
-                <span className="formula-box__score">{formatPct(probabilities.over3, 1)}</span>
-                <span className="formula-box__label">verovatnoća za 3+ gola</span>
-              </div>
-              <p className="formula-box__text">
-                {prediction?.summary || 'Verovatnoća se računa iz λH i λA Poasonovom raspodelom.'}
-              </p>
-              <div className="formula-box__inputs">
-                {kv('λH (domaćin)', formatNumber(formula.lambdaHome, 3))}
-                {kv('λA (gost)', formatNumber(formula.lambdaAway, 3))}
-                {kv('P(3+)', formatPct(probabilities.over3, 2))}
-                {kv('P(GG)', formatPct(probabilities.gg, 2))}
-                {kv('P(1)', formatPct(probabilities.homeWin, 2))}
-                {kv('P(X)', formatPct(probabilities.draw, 2))}
-                {kv('P(2)', formatPct(probabilities.awayWin, 2))}
-              </div>
-            </div>
-            {prediction?.reasons?.length > 0 && (
-              <div className="reasons-list">
-                <h3>Razlozi</h3>
-                <ul>
-                  {prediction.reasons.map((r, i) => (
-                    <li key={i}>{sanitizeText(r)}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
-            {prediction?.warnings?.length > 0 && (
-              <div className="warnings-list">
-                <h3>Upozorenja</h3>
-                <ul>
-                  {prediction.warnings.map((w, i) => (
-                    <li key={i}>{sanitizeText(w)}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
-          </Section>
-
-          {tips.length > 0 && (
-            <Section title="Predlozi tipova" icon={<Zap size={18} />}>
-              <div className="tips-list">
-                {tips.map((tip, i) => (
-                  <div key={i} className="tip-card">
-                    <div className="tip-card__head">
-                      <span className="tip-card__market">{sanitizeText(tip.market)}</span>
-                      <span className="tip-card__selection">{sanitizeText(tip.selection)}</span>
-                      <span className={`tip-card__confidence ${confidenceClass(tip.confidence)}`}>{confidenceLabel(tip.confidence)}</span>
-                    </div>
-                    <div className="tip-card__body">
-                      <div className="tip-card__prob">
-                        <span>Verovatnoća</span>
-                        <strong>{formatPct(tip.probability, 1)}</strong>
-                      </div>
-                      {tip.odds !== null && tip.odds !== undefined && (
-                        <div className="tip-card__prob">
-                          <span>Kvota</span>
-                          <strong>{formatNumber(tip.odds, 2)}</strong>
-                        </div>
-                      )}
-                      {tip.value !== null && tip.value !== undefined && (
-                        <div className="tip-card__prob">
-                          <span>Value</span>
-                          <strong>{formatNumber(tip.value, 3)}</strong>
-                        </div>
-                      )}
-                    </div>
-                    {tip.reason && <p className="tip-card__reason">{sanitizeText(tip.reason)}</p>}
-                  </div>
-                ))}
-              </div>
-            </Section>
-          )}
-
-          <Section title="Forma (poslednjih 5)" icon={<Activity size={18} />}>
-            <div className="form-grid">
-              <div className="form-card">
-                <div className="form-card__head">
-                  <TeamLogo src={home.logo} name={home.name} size={28} />
-                  <strong>{sanitizeText(home.name)}</strong>
-                  <span className="form-card__venue">Kod kuće</span>
-                </div>
-                {homeForm ? (
-                  <>
-                    <div className="form-strip">
-                      {(homeForm.last5 || []).map((r, i) => (
-                        <span key={i} className={`form-dot form-dot--${r.result || r}`}>{r.result || r}</span>
-                      ))}
-                      {(!homeForm.last5 || homeForm.last5.length === 0) && <span className="muted">Nema podataka</span>}
-                    </div>
-                    <div className="form-stats">
-                      {kv('Golova dati', homeForm.goalsFor ?? 'nije dostupno')}
-                      {kv('Golova primljeni', homeForm.goalsAgainst ?? 'nije dostupno')}
-                      {kv('Prosek dati', formatNumber(homeForm.avgFor, 2))}
-                      {kv('Prosek primljeni', formatNumber(homeForm.avgAgainst, 2))}
-                      {kv('Čisti računi', homeForm.cleanSheets ?? 'nije dostupno')}
-                      {kv('BTTS %', formatPct(homeForm.bttsPct, 0))}
-                      {kv('Over 2.5 %', formatPct(homeForm.over25Pct, 0))}
-                      {kv('Over 3.5 %', formatPct(homeForm.over35Pct, 0))}
-                    </div>
-                  </>
-                ) : (
-                  <p className="muted">Forma nije dostupna.</p>
-                )}
-              </div>
-              <div className="form-card">
-                <div className="form-card__head">
-                  <TeamLogo src={away.logo} name={away.name} size={28} />
-                  <strong>{sanitizeText(away.name)}</strong>
-                  <span className="form-card__venue">U gostu</span>
-                </div>
-                {awayForm ? (
-                  <>
-                    <div className="form-strip">
-                      {(awayForm.last5 || []).map((r, i) => (
-                        <span key={i} className={`form-dot form-dot--${r.result || r}`}>{r.result || r}</span>
-                      ))}
-                      {(!awayForm.last5 || awayForm.last5.length === 0) && <span className="muted">Nema podataka</span>}
-                    </div>
-                    <div className="form-stats">
-                      {kv('Golova dati', awayForm.goalsFor ?? 'nije dostupno')}
-                      {kv('Golova primljeni', awayForm.goalsAgainst ?? 'nije dostupno')}
-                      {kv('Prosek dati', formatNumber(awayForm.avgFor, 2))}
-                      {kv('Prosek primljeni', formatNumber(awayForm.avgAgainst, 2))}
-                      {kv('Čisti računi', awayForm.cleanSheets ?? 'nije dostupno')}
-                      {kv('BTTS %', formatPct(awayForm.bttsPct, 0))}
-                      {kv('Over 2.5 %', formatPct(awayForm.over25Pct, 0))}
-                      {kv('Over 3.5 %', formatPct(awayForm.over35Pct, 0))}
-                    </div>
-                  </>
-                ) : (
-                  <p className="muted">Forma nije dostupna.</p>
-                )}
-              </div>
-            </div>
-          </Section>
-
-          <Section title="H2H (poslednjih 5–10)" icon={<BarChart3 size={18} />}>
-            {h2h && h2h.matches?.length ? (
-              <div className="h2h">
-                <div className="h2h__summary">
-                  <div className="h2h__pill">{home.name}: {h2h.homeWins ?? 0}</div>
-                  <div className="h2h__pill">Nerešeno: {h2h.draws ?? 0}</div>
-                  <div className="h2h__pill">{away.name}: {h2h.awayWins ?? 0}</div>
-                  {h2h.avgGoals !== null && h2h.avgGoals !== undefined && (
-                    <div className="h2h__pill">Prosek golova: {formatNumber(h2h.avgGoals, 2)}</div>
-                  )}
-                  {h2h.over25Pct !== null && h2h.over25Pct !== undefined && (
-                    <div className="h2h__pill">Over 2.5: {formatPct(h2h.over25Pct, 0)}</div>
-                  )}
-                  {h2h.bttsPct !== null && h2h.bttsPct !== undefined && (
-                    <div className="h2h__pill">GG: {formatPct(h2h.bttsPct, 0)}</div>
-                  )}
-                </div>
-                <div className="h2h__list">
-                  {h2h.matches.map((m, i) => (
-                    <div key={i} className="h2h__row">
-                      <span className="h2h__date">{m.date}</span>
-                      <span className="h2h__teams">{sanitizeText(m.home)} – {sanitizeText(m.away)}</span>
-                      <span className="h2h__score">{m.score}</span>
-                      <span className="h2h__comp">{sanitizeText(m.competition)}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            ) : (
-              <p className="muted">H2H podaci nisu dostupni.</p>
-            )}
-          </Section>
-
-          <Section title="Duboko istraživanje dostupnosti“ icon={<Shield size={18} />}>
-            <div className="deep-grid">
-              <div className="deep-card">
-                <h3>Povrede</h3>
-                {injuries?.home?.length || injuries?.away?.length ? (
-                  <>
-                    <div className="deep-side">
-                      <strong>{home.name}</strong>
-                      <ul>
-                        {(injuries.home || []).map((p, i) => (
-                          <li key={i}>{sanitizeText(p.name)}{p.reason ? ` — ${sanitizeText(p.reason)}` : ''}{p.type ? ` (${sanitizeText(p.type)})` : ''}</li>
-                        ))}
-                        {(!injuries.home || injuries.home.length === 0) && <li className="muted">Nema podataka</li>}
-                      </ul>
-                    </div>
-                    <div className="deep-side">
-                      <strong>{away.name}</strong>
-                      <ul>
-                        {(injuries.away || []).map((p, i) => (
-                          <li key={i}>{sanitizeText(p.name)}{p.reason ? ` — ${sanitizeText(p.reason)}` : ''}{p.type ? ` (${sanitizeText(p.type)})` : ''}</li>
-                        ))}
-                        {(!injuries.away || injuries.away.length === 0) && <li className="muted">Nema podataka</li>}
-                      </ul>
-                    </div>
-                  </>
-                ) : (
-                  <p className="muted">Povrede nisu dostupne (besplatna verzija).</p>
-                )}
-              </div>
-
-              <div className="deep-card">
-                <h3>Dostupnost i opterećenje</h3>
-                {availability ? (
-                  <div className="form-stats">
-                    {kv('Domaćin — odmora', availability.home?.restDays ?? 'nije dostupno')}
-                    {kv('Gost — odmora', availability.away?.restDays ?? 'nije dostupno')}
-                    {kv('Domaćin — utakmica u 7 dana', availability.home?.matchesLast7 ?? 'nije dostupno')}
-                    {kv('Gost — utakmica u 7 dana', availability.away?.matchesLast7 ?? 'nije dostupno')}
-                    {kv('Domaćin — putovanje', availability.home?.travelKm !== null && availability.home?.travelKm !== undefined ? `${availability.home.travelKm} km` : 'nije dostupno')}
-                    {kv('Gost — putovanje', availability.away?.travelKm !== null && availability.away?.travelKm !== undefined ? `${availability.away.travelKm} km` : 'nije dostupno')}
-                  </div>
-                ) : (
-                  <p className="muted">Dostupnost nije dostupna.</p>
-                )}
-              </div>
-
-              <div className="deep-card">
-                <h3>Ostalo (besplatna verzija)</h3>
-                <ul className="deep-na">
-                  <li>Transferi: nije dostupno</li>
-                  <li>Vesti / motivacija: nije dostupno</li>
-                  <li>Trener / taktika: nije dostupno</li>
-                  <li>Finansije: nije dostupno</li>
-                  <li>LLM obrazloženje: nije dostupno</li>
-                </ul>
-              </div>
-            </div>
-          </Section>
-
-          <Section title="Kvota i value" icon={<TrendingUp size={18} />}>
-            {odds ? (
-              <div className="odds-grid">
-                {kv('Domaćin (1)', odds.home !== null && odds.home !== undefined ? formatNumber(odds.home, 2) : 'nije dostupno')}
-                {kv('Nerešeno (X)', odds.draw !== null && odds.draw !== undefined ? formatNumber(odds.draw, 2) : 'nije dostupno')}
-                {kv('Gost (2)', odds.away !== null && odds.away !== undefined ? formatNumber(odds.away, 2) : 'nije dostupno')}
-                {kv('Over 2.5', odds.over25 !== null && odds.over25 !== undefined ? formatNumber(odds.over25, 2) : 'nije dostupno')}
-                {kv('Under 2.5', odds.under25 !== null && odds.under25 !== undefined ? formatNumber(odds.under25, 2) : 'nije dostupno')}
-                {kv('GG', odds.gg !== null && odds.gg !== undefined ? formatNumber(odds.gg, 2) : 'nije dostupno')}
-                {kv('NG', odds.ng !== null && odds.ng !== undefined ? formatNumber(odds.ng, 2) : 'nije dostupno')}
-              </div>
-            ) : (
-              <p className="muted">Kvote nisu dostupne (besplatna verzija može da ih nema).</p>
-            )}
-          </Section>
-
-          {analysis?.settled && (
-            <Section title="Rezultat i ocena" icon={<CheckCircle2 size={18} />}>
-              <div className="settled-box">
-                <div className="settled-box__score">{fixture.goals?.home ?? 0} : {fixture.goals?.away ?? 0}</div>
-                <div className="settled-box__tips">
-                  {(analysis.tips || []).map((t, i) => {
-                    const outcome = analysis.outcomes?.[i];
-                    const Icon = outcome === 'won' ? CheckCircle2 : outcome === 'lost' ? XCircle : MinusCircle;
-                    const cls = outcome === 'won' ? 'outcome-won' : outcome === 'lost' ? 'outcome-lost' : 'outcome-void';
-                    return (
-                      <div key={i} className={`settled-tip ${cls}`}>
-                        <Icon size={16} />
-                        <span>{sanitizeText(t.market)} — {sanitizeText(t.selection)}</span>
-                        <span className="settled-tip__result">{outcome === 'won' ? 'Dobitak' : outcome === 'lost' ? 'Promašaj' : 'Poništeno'}</span>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            </Section>
-          )}
+          <QuickSummary analysis={analysis} />
+          <FormulaCard analysis={analysis} home={home} away={away} />
+          <TipsSection analysis={analysis} tipStatusMap={tipStatusMap} />
+          <FormSection analysis={analysis} />
+          <H2HSection analysis={analysis} home={home} away={away} />
+          <DeepResearchSection analysis={analysis} home={home} away={away} />
+          <NotesSection analysis={analysis} />
         </>
       )}
 
-      <section className="method-link">
-        <a href="#/metod">Pogledaj metod i formulu →</a>
-      </section>
+      {!analysis && analysisStatus === 'not_eligible' && (
+        <section className="message-card">
+          <div className="message-card__icon"><Clock size={34} /></div>
+          <h2>Analiza nije napravljena za ovu utakmicu</h2>
+          <p>Utakmica je već počela ili je završena pre nego što je sistem stigao da napravi analizu, ili nije ušla u dnevni izbor.</p>
+          <div className="message-card__actions">
+            <button className="btn btn--primary" onClick={() => go('calendar', { date: dateKey })}>Nazad na kalendar</button>
+          </div>
+        </section>
+      )}
     </div>
+  );
+}
+
+function LockIcon() {
+  return <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>;
+}
+
+function QuickSummary({ analysis }) {
+  const p = analysis.probabilities || {};
+  const pred = analysis.prediction || {};
+  return (
+    <section className="panel">
+      <div className="panel__head">
+        <h3><Zap size={18} /> Brzi pregled</h3>
+      </div>
+      <div className="quick-grid">
+        <div className="quick-card">
+          <span className="quick-card__label">Očekivani golovi</span>
+          <span className="quick-card__value">{formatNumber(pred.expectedGoals?.total, 2)}</span>
+          <small>Domaćin {formatNumber(pred.expectedGoals?.home, 2)} : {formatNumber(pred.expectedGoals?.away, 2)} gost</small>
+        </div>
+        <div className="quick-card">
+          <span className="quick-card__label">Najverovatniji rezultat</span>
+          <span className="quick-card__value">{pred.score ? `${pred.score.home}:${pred.score.away}` : '—'}</span>
+          <small>{pred.score?.prob ? formatPct(pred.score.prob, 1) : 'procena'}</small>
+        </div>
+        <div className="quick-card">
+          <span className="quick-card__label">Tok utakmice</span>
+          <span className="quick-card__value quick-card__value--text">{pred.flow?.headline || '—'}</span>
+          <small>{pred.flow?.detail || ''}</small>
+        </div>
+        <div className="quick-card">
+          <span className="quick-card__label">3+ verovatnoća</span>
+          <span className="quick-card__value">{formatPct(p.over3, 0)}</span>
+          <small>GG {formatPct(p.gg, 0)}</small>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function FormulaCard({ analysis, home, away }) {
+  const f = analysis.formula || {};
+  const p = analysis.probabilities || {};
+  return (
+    <section className="panel panel--formula">
+      <div className="panel__head">
+        <h3><Target size={18} /> Moja formula za 3+</h3>
+        <span className="formula-version">v{analysis.formula?.version || '1.0'}</span>
+      </div>
+      <div className="formula-layout">
+        <div className="formula-ring-wrap">
+          <div className="formula-ring" style={{ '--value': ((p.over3 || 0) * 100).toFixed(0) }}>
+            <div className="formula-ring__inner">
+              <span className="formula-ring__value">{formatPct(p.over3, 0)}</span>
+              <span className="formula-ring__label">P(3+)</span>
+            </div>
+          </div>
+          <div className="formula-ring-legend">
+            <span><strong>P(GG)</strong> {formatPct(p.gg, 0)}</span>
+            <span><strong>λ ukupno</strong> {formatNumber(f.lambdaTotal, 2)}</span>
+          </div>
+        </div>
+        <div className="formula-steps">
+          <div className="formula-step">
+            <span className="formula-step__label">λ domaćin</span>
+            <span className="formula-step__value">{formatNumber(f.lambdaHome, 2)}</span>
+            <small>= ({formatNumber(f.homeGoalsFor, 2)} datih kod kuće + {formatNumber(f.awayGoalsAgainst, 2)} primljenih u gostu) / 2</small>
+          </div>
+          <div className="formula-step">
+            <span className="formula-step__label">λ gost</span>
+            <span className="formula-step__value">{formatNumber(f.lambdaAway, 2)}</span>
+            <small>= ({formatNumber(f.awayGoalsFor, 2)} datih u gostu + {formatNumber(f.homeGoalsAgainst, 2)} primljenih kod kuće) / 2</small>
+          </div>
+          <div className="formula-step formula-step--wide">
+            <span className="formula-step__label">P(3+)</span>
+            <span className="formula-step__value">{formatPct(p.over3, 1)}</span>
+            <small>= 1 − e<sup>−λ</sup> × (1 + λ + λ²/2), λ = {formatNumber(f.lambdaTotal, 2)}</small>
+          </div>
+          <div className="formula-step formula-step--wide">
+            <span className="formula-step__label">P(GG)</span>
+            <span className="formula-step__value">{formatPct(p.gg, 1)}</span>
+            <small>= (1 − e<sup>−λH</sup>) × (1 − e<sup>−λA</sup>)</small>
+          </div>
+        </div>
+      </div>
+      <p className="formula-note">
+        Formula koristi poslednjih {f.homeSample || 5} ligaških utakmica domaćina kod kuće i {f.awaySample || 5} utakmica gosta u gostu. Verovatnoće su statističke procene, ne garancija.
+      </p>
+    </section>
+  );
+}
+
+function TipsSection({ analysis, tipStatusMap }) {
+  const tips = analysis.tips || [];
+  const groups = ['Glavni ishod i golovi', 'Golovi timova', 'Prvo poluvreme', 'Kombinacije'];
+  return (
+    <section className="panel">
+      <div className="panel__head">
+        <h3><Activity size={18} /> Predlozi tipova</h3>
+        <span className="panel__meta">{tips.length} predloga</span>
+      </div>
+      {groups.map((group) => {
+        const groupTips = tips.filter((t) => t.group === group);
+        if (groupTips.length === 0) return null;
+        return (
+          <div key={group} className="tip-group">
+            <h4>{group}</h4>
+            <div className="tip-list">
+              {groupTips.map((tip) => {
+                const status = tipStatusMap.get(`${analysis.fixtureId}:${tip.key}`);
+                return (
+                  <div key={tip.key} className="tip-row">
+                    <div className="tip-row__main">
+                      <span className="tip-row__label">{tip.label}</span>
+                      <span className="tip-row__selection">{tip.selection}</span>
+                    </div>
+                    <div className="tip-row__metrics">
+                      <ProbabilityBar value={tip.probability} compact tone={tip.probability >= 0.65 ? 'accent' : tip.probability >= 0.5 ? 'amber' : 'muted'} />
+                      <ConfidenceBadge level={tip.confidence} compact />
+                      {status && outcomeChip(status)}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        );
+      })}
+    </section>
+  );
+}
+
+function FormSection({ analysis }) {
+  const form = analysis.form || {};
+  return (
+    <section className="panel">
+      <div className="panel__head">
+        <h3>Forma — poslednjih 5 ligaških utakmica</h3>
+      </div>
+      <div className="form-grid">
+        <FormCard title="Domaćin kod kuće" data={form.home} />
+        <FormCard title="Gost u gostu" data={form.away} />
+      </div>
+    </section>
+  );
+}
+
+function FormCard({ title, data }) {
+  if (!data) return null;
+  const matches = data.matches || [];
+  const avg = data.averages || {};
+  return (
+    <div className="form-card">
+      <div className="form-card__head">
+        <h4>{title}</h4>
+        <span className="form-card__sample">{data.sampleSize}/{data.required || 5} utakmica</span>
+      </div>
+      <div className="form-averages">
+        <div><span>Daje</span><strong>{formatNumber(avg.goalsFor, 2)}</strong></div>
+        <div><span>Prima</span><strong>{formatNumber(avg.goalsAgainst, 2)}</strong></div>
+        <div><span>Bodovi/ut.</span><strong>{formatNumber(avg.pointsPerGame, 2)}</strong></div>
+      </div>
+      <div className="form-matches">
+        {matches.map((m) => {
+          const isHome = m.home?.id === data.teamId;
+          const myGoals = isHome ? m.goals?.home : m.goals?.away;
+          const oppGoals = isHome ? m.goals?.away : m.goals?.home;
+          const result = myGoals > oppGoals ? 'W' : myGoals < oppGoals ? 'L' : 'D';
+          return (
+            <div key={m.id} className="form-match">
+              <span className={`result-pill result-${result.toLowerCase()}`}>{result}</span>
+              <span className="form-match__score">{m.goals?.home ?? '—'}:{m.goals?.away ?? '—'}</span>
+              <span className="form-match__opp">{isHome ? m.away?.name : m.home?.name}</span>
+              <span className="form-match__date">{m.date ? new Date(m.date).toLocaleDateString('sr-Latn-RS', { day: '2-digit', month: 'short' }) : ''}</span>
+            </div>
+          );
+        })}
+        {matches.length === 0 && <p className="muted">Nema dostupnih ligaških utakmica.</p>}
+      </div>
+    </div>
+  );
+}
+
+function H2HSection({ analysis, home, away }) {
+  const h2h = analysis.h2h || {};
+  const matches = h2h.matches || [];
+  const summary = h2h.summary || {};
+  return (
+    <section className="panel">
+      <div className="panel__head">
+        <h3>Međusobni susreti (H2H)</h3>
+        <span className="panel__meta">{h2h.sampleSize || matches.length} od max 10</span>
+      </div>
+      {matches.length === 0 ? (
+        <p className="muted">Nema dovoljno H2H podataka za ovu utakmicu.</p>
+      ) : (
+        <>
+          <div className="h2h-summary">
+            <div><span>{home.name}</span><strong>{summary.homeWins ?? 0}</strong></div>
+            <div><span>Nerešeno</span><strong>{summary.draws ?? 0}</strong></div>
+            <div><span>{away.name}</span><strong>{summary.awayWins ?? 0}</strong></div>
+          </div>
+          <div className="h2h-list">
+            {matches.map((m) => (
+              <div key={m.id} className="h2h-row">
+                <span className="h2h-row__date">{m.date ? new Date(m.date).toLocaleDateString('sr-Latn-RS', { day: '2-digit', month: 'short', year: '2-digit' }) : '—'}</span>
+                <span className="h2h-row__league">{m.league?.name || '—'}</span>
+                <span className="h2h-row__teams">{m.home?.name} {m.goals?.home ?? '—'} : {m.goals?.away ?? '—'} {m.away?.name}</span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </section>
+  );
+}
+
+function DeepResearchSection({ analysis, home, away }) {
+  const injuries = analysis.injuries || {};
+  const table = analysis.table || {};
+  const availability = [
+    { label: 'Povrede i suspenzije', value: injuries.available ? 'Dostupno' : 'Nije dostupno', ok: !!injuries.available },
+    { label: 'Tabela i bodovi', value: table.available ? 'Dostupno' : 'Nije dostupno', ok: !!table.available },
+    { label: 'Transferi', value: 'Nije dostupno', ok: false },
+    { label: 'Treneri i taktika', value: 'Nije dostupno', ok: false },
+    { label: 'Finansije', value: 'Nije dostupno', ok: false },
+    { label: 'Motivacija i značaj bodova', value: 'Nije dostupno', ok: false },
+    { label: 'Vesti', value: 'Nije dostupno', ok: false },
+  ];
+  return (
+    <section className="panel">
+      <div className="panel__head">
+        <h3><ShieldAlert size={18} /> Duboko istraživanje</h3>
+      </div>
+      <div className="deep-grid">
+        <InjuryCard title={`${home.name} — povrede i suspenzije`} items={injuries.home || []} available={injuries.available} />
+        <InjuryCard title={`${away.name} — povrede i suspenzije`} items={injuries.away || []} available={injuries.available} />
+        <TableCard title={home.name} data={table.home} available={table.available} />
+        <TableCard title={away.name} data={table.away} available={table.available} />
+      </div>
+      <div className="availability-card">
+        <h4>Dostupnost podataka u besplatnoj verziji</h4>
+        <div className="availability-grid">
+          {availability.map((item) => (
+            <div key={item.label} className="availability-row">
+              <span>{item.label}</span>
+              <span className={item.ok ? 'availability-ok' : 'availability-no'}>{item.value}</span>
+            </div>
+          ))}
+        </div>
+        <p className="muted small">
+          Besplatna verzija koristi strukturisane podatke API-Footballa. Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni bez plaćenih izvora.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function InjuryCard({ title, items, available }) {
+  return (
+    <div className="deep-card">
+      <h4>{title}</h4>
+      {!available ? (
+        <p className="muted">Povrede i suspenzije nisu dostupne za ovu utakmicu.</p>
+      ) : items.length === 0 ? (
+        <p className="muted">Nema prijavljenih povreda ni suspenzija.</p>
+      ) : (
+        <ul className="injury-list">
+          {items.map((item, idx) => (
+            <li key={idx}>
+              <strong>{item.player?.name || item.player?.id || 'Igrač'}</strong>
+              <span>{item.type || 'Nedostupan'}</span>
+              {item.reason && <small>{item.reason}</small>}
+            </li>
+          ))}
+        </ul>
+      )}
+      {available && <small className="muted">Prema API-Football za ovu utakmicu.</small>}
+    </div>
+  );
+}
+
+function TableCard({ title, data, available }) {
+  if (!available || !data) {
+    return (
+      <div className="deep-card">
+        <h4>{title} — tabela</h4>
+        <p className="muted">Tabelarni podaci nisu dostupni.</p>
+      </div>
+    );
+  }
+  return (
+    <div className="deep-card">
+      <h4>{title} — tabela</h4>
+      <div className="table-stats">
+        <div><span>Mesto</span><strong>{data.rank ?? '—'}</strong></div>
+        <div><span>Bodovi</span><strong>{data.points ?? '—'}</strong></div>
+        <div><span>Utakmice</span><strong>{data.played ?? '—'}</strong></div>
+        <div><span>Gol razlika</span><strong>{data.goalsDiff ?? '—'}</strong></div>
+      </div>
+      {data.form && <div className="table-form">Forma: <span>{data.form}</span></div>}
+    </div>
+  );
+}
+
+function NotesSection({ analysis }) {
+  return (
+    <section className="panel panel--notes">
+      <div className="panel__head">
+        <h3>Napomene</h3>
+      </div>
+      <ul className="notes-list">
+        <li>Analiza je napravljena pre početka utakmice na osnovu podataka dostupnih u tom trenutku.</li>
+        <li>Prvo poluvreme se procenjuje pretpostavkom da se golovi ravnomerno raspoređuju po poluvremenima; to je model, ne stvarni prvi poluvreme.</li>
+        <li>H2H može uključivati različita takmičenja, ne samo ligu.</li>
+        <li>Verovatnoće su statističke procene. Nema garancije ishoda.</li>
+      </ul>
+    </section>
   );
 }
