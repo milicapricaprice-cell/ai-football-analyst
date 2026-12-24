@@ -1,8 +1,921 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-24T15:52:16.601Z",
-  "rawCount": 0,
-  "fixtures": [],
+  "updatedAt": "2026-12-24T16:23:55.650Z",
+  "rawCount": 19,
+  "fixtures": [
+    {
+      "id": 560702,
+      "date": "2026-12-26T12:30:00Z",
+      "timestamp": 1798288200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 58,
+          "name": "Aston Villa FC",
+          "logo": "https://crests.football-data.org/58.png",
+          "winner": null
+        },
+        "away": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "logo": "https://crests.football-data.org/341.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560705,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png",
+          "winner": null
+        },
+        "away": {
+          "id": 71,
+          "name": "Sunderland AFC",
+          "logo": "https://crests.football-data.org/71.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560708,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 63,
+          "name": "Fulham FC",
+          "logo": "https://crests.football-data.org/63.png",
+          "winner": null
+        },
+        "away": {
+          "id": 397,
+          "name": "Brighton & Hove Albion FC",
+          "logo": "https://crests.football-data.org/397.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560709,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 73,
+          "name": "Tottenham Hotspur FC",
+          "logo": "https://crests.football-data.org/73.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1044,
+          "name": "AFC Bournemouth",
+          "logo": "https://crests.football-data.org/bournemouth.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560711,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 349,
+          "name": "Ipswich Town FC",
+          "logo": "https://crests.football-data.org/349.png",
+          "winner": null
+        },
+        "away": {
+          "id": 402,
+          "name": "Brentford FC",
+          "logo": "https://crests.football-data.org/402.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560710,
+      "date": "2026-12-26T17:30:00Z",
+      "timestamp": 1798306200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 322,
+          "name": "Hull City AFC",
+          "logo": "https://crests.football-data.org/322.png",
+          "winner": null
+        },
+        "away": {
+          "id": 64,
+          "name": "Liverpool FC",
+          "logo": "https://crests.football-data.org/64.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560707,
+      "date": "2026-12-26T20:00:00Z",
+      "timestamp": 1798315200,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 67,
+          "name": "Newcastle United FC",
+          "logo": "https://crests.football-data.org/67.png",
+          "winner": null
+        },
+        "away": {
+          "id": 65,
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562025,
+      "date": "2026-12-26T12:30:00Z",
+      "timestamp": 1798288200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 60,
+          "name": "Bolton Wanderers FC",
+          "logo": "https://crests.football-data.org/60.png",
+          "winner": null
+        },
+        "away": {
+          "id": 328,
+          "name": "Burnley FC",
+          "logo": "https://crests.football-data.org/328.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562026,
+      "date": "2026-12-26T12:30:00Z",
+      "timestamp": 1798288200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 356,
+          "name": "Sheffield United FC",
+          "logo": "https://crests.football-data.org/356.png",
+          "winner": null
+        },
+        "away": {
+          "id": 343,
+          "name": "Middlesbrough FC",
+          "logo": "https://crests.football-data.org/343.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562027,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 325,
+          "name": "Portsmouth FC",
+          "logo": "https://crests.football-data.org/325.png",
+          "winner": null
+        },
+        "away": {
+          "id": 346,
+          "name": "Watford FC",
+          "logo": "https://crests.football-data.org/346.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562028,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 59,
+          "name": "Blackburn Rovers FC",
+          "logo": "https://crests.football-data.org/59.png",
+          "winner": null
+        },
+        "away": {
+          "id": 332,
+          "name": "Birmingham City FC",
+          "logo": "https://crests.football-data.org/332.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562029,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 563,
+          "name": "West Ham United FC",
+          "logo": "https://crests.football-data.org/563.png",
+          "winner": null
+        },
+        "away": {
+          "id": 68,
+          "name": "Norwich City FC",
+          "logo": "https://crests.football-data.org/68.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562030,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 76,
+          "name": "Wolverhampton Wanderers FC",
+          "logo": "https://crests.football-data.org/76.png",
+          "winner": null
+        },
+        "away": {
+          "id": 72,
+          "name": "Swansea City AFC",
+          "logo": "https://crests.football-data.org/72.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562031,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 69,
+          "name": "Queens Park Rangers FC",
+          "logo": "https://crests.football-data.org/69.png",
+          "winner": null
+        },
+        "away": {
+          "id": 387,
+          "name": "Bristol City FC",
+          "logo": "https://crests.football-data.org/387.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562032,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 70,
+          "name": "Stoke City FC",
+          "logo": "https://crests.football-data.org/70.png",
+          "winner": null
+        },
+        "away": {
+          "id": 404,
+          "name": "Wrexham AFC",
+          "logo": "https://crests.football-data.org/404.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562033,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 715,
+          "name": "Cardiff City FC",
+          "logo": "https://crests.football-data.org/715.png",
+          "winner": null
+        },
+        "away": {
+          "id": 384,
+          "name": "Millwall FC",
+          "logo": "https://crests.football-data.org/384.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562034,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 1126,
+          "name": "Lincoln City FC",
+          "logo": "https://crests.football-data.org/1126.png",
+          "winner": null
+        },
+        "away": {
+          "id": 74,
+          "name": "West Bromwich Albion FC",
+          "logo": "https://crests.football-data.org/74.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562035,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 1081,
+          "name": "Preston North End FC",
+          "logo": "https://crests.football-data.org/1081.png",
+          "winner": null
+        },
+        "away": {
+          "id": 342,
+          "name": "Derby County FC",
+          "logo": "https://crests.football-data.org/342.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 562036,
+      "date": "2026-12-26T15:00:00Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "SCHEDULED",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 23,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 348,
+          "name": "Charlton Athletic FC",
+          "logo": "https://crests.football-data.org/348.png",
+          "winner": null
+        },
+        "away": {
+          "id": 340,
+          "name": "Southampton FC",
+          "logo": "https://crests.football-data.org/340.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "not_eligible"
+    }
+  ],
   "analyses": []
 }

@@ -1,8 +1,201 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-24T15:52:16.601Z",
-  "rawCount": 0,
-  "fixtures": [],
+  "updatedAt": "2026-12-24T16:23:55.650Z",
+  "rawCount": 4,
+  "fixtures": [
+    {
+      "id": 560706,
+      "date": "2026-12-27T14:00:00Z",
+      "timestamp": 1798380000,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 1076,
+          "name": "Coventry City FC",
+          "logo": "https://crests.football-data.org/1076.png",
+          "winner": null
+        },
+        "away": {
+          "id": 61,
+          "name": "Chelsea FC",
+          "logo": "https://crests.football-data.org/61.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560703,
+      "date": "2026-12-27T16:30:00Z",
+      "timestamp": 1798389000,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 66,
+          "name": "Manchester United FC",
+          "logo": "https://crests.football-data.org/66.png",
+          "winner": null
+        },
+        "away": {
+          "id": 351,
+          "name": "Nottingham Forest FC",
+          "logo": "https://crests.football-data.org/351.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 560704,
+      "date": "2026-12-27T19:00:00Z",
+      "timestamp": 1798398000,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 17,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 354,
+          "name": "Crystal Palace FC",
+          "logo": "https://crests.football-data.org/354.png",
+          "winner": null
+        },
+        "away": {
+          "id": 57,
+          "name": "Arsenal FC",
+          "logo": "https://crests.football-data.org/57.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    },
+    {
+      "id": 567395,
+      "date": "2026-12-27T15:30:00Z",
+      "timestamp": 1798385400,
+      "timezone": "UTC",
+      "status": {
+        "short": "TIMED",
+        "long": "TIMED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2017,
+        "name": "Primeira Liga",
+        "country": "Portugal",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "flag": "https://crests.football-data.org/765.svg",
+        "round": 16,
+        "season": 2526
+      },
+      "teams": {
+        "home": {
+          "id": 5530,
+          "name": "CD Santa Clara",
+          "logo": "https://crests.football-data.org/5530.png",
+          "winner": null
+        },
+        "away": {
+          "id": 9136,
+          "name": "CF Estrela da Amadora",
+          "logo": "https://crests.football-data.org/9136.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "not_eligible"
+    }
+  ],
   "analyses": []
 }
