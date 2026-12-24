@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { CalendarDays, Search, Filter, Zap, TrendingUp, Clock } from 'lucide-react';
+import { CalendarDays, Search, Filter, Zap, TrendingUp, Clock, KeyRound } from 'lucide-react';
 import { fetchMeta, fetchDay } from '../lib/api.js';
 import { addDaysKey, dateLabelSr, weekdayLongSr, todayKeyInBelgrade, formatPct } from '../lib/format.js';
 import FixtureCard from '../components/FixtureCard.jsx';
@@ -109,7 +109,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
         <div className="hero-card__content">
           <div className="hero-eyebrow">
             <span className="live-dot" aria-hidden="true" />
-            <span>{meta?.configured ? 'Sistem aktivan' : 'Prvo ažuriranje se priprema'}</span>
+            <span>{meta?.configured ? 'Sistem aktivan' : meta ? 'API ključ nije podešen' : 'Provera sistema'}</span>
             <span className="free-pill free-pill--soft">Besplatno</span>
           </div>
           <h1 className="hero-title">
@@ -163,6 +163,15 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
           </svg>
         </div>
       </section>
+
+      {meta && meta.configured === false && (
+        <section className="message-card message-card--limit" role="status">
+          <div className="message-card__icon"><KeyRound size={34} /></div>
+          <h2>API ključ nije podešen</h2>
+          <p>Sajt je objavljen, ali automatski podaci još ne stižu. Sistem čeka ključ API-Footballa u tajni <code>API_FOOTBALL_KEY</code> na GitHubu.</p>
+          <p className="message-card__note">Kada ključ bude sačuvan, prvo ažuriranje se pokreće automatski. Do tada su kalendar, analize i uspešnost prazni.</p>
+        </section>
+      )}
 
       <section className="date-strip-wrap">
         <div className="date-strip" role="tablist" aria-label="Izbor datuma">
@@ -275,7 +284,9 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
             title={fixtures.length === 0 ? 'Nema utakmica za ovaj dan' : 'Nema utakmica za ovaj filter'}
             text={
               fixtures.length === 0
-                ? 'Još nema podataka za izabrani dan. Utakmice se pojavljuju nakon prvog automatskog ažuriranja.'
+                ? meta && meta.configured === false
+                  ? 'API ključ još nije podešen, pa automatski podaci nisu stigli. Utakmice se pojavljuju posle prvog ažuriranja.'
+                  : 'Još nema podataka za izabrani dan. Utakmice se pojavljuju nakon prvog automatskog ažuriranja.'
                 : 'Promenite filter ili pretragu da biste videli više utakmica.'
             }
           />
