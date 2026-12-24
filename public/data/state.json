@@ -1,12 +1,18 @@
 {
   "apiDate": "2026-12-24",
-  "apiUsedToday": 23,
+  "apiUsedToday": 28,
   "analysisDate": "2026-12-24",
   "processedToday": 0,
   "analyzedToday": 0,
-  "lastRunAt": "2026-12-24T15:46:07.638Z",
+  "lastRunAt": "2026-12-24T15:52:16.601Z",
   "availableDates": [],
-  "lastCalendarFetch": {},
+  "lastCalendarFetch": {
+    "2026-12-24": "2026-12-24T15:52:16.601Z",
+    "2026-12-23": "2026-12-24T15:52:16.601Z",
+    "2026-12-25": "2026-12-24T15:52:16.601Z",
+    "2026-12-26": "2026-12-24T15:52:16.601Z",
+    "2026-12-27": "2026-12-24T15:52:16.601Z"
+  },
   "standingsCache": {},
   "planUnavailableDates": []
 }
