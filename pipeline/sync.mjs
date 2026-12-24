@@ -240,6 +240,7 @@ async function main() {
       log(`Dohvatam kalendar za ${date}...`);
       const json = await api.request('/matches', { dateFrom: date, dateTo: date });
       const rawFixtures = json?.matches || [];
+      log(`Datum ${date}: sirovo ${rawFixtures.length} utakmica, competitions: ${[...new Set(rawFixtures.map((f) => f?.competition?.id))].join(',')}`);
       const selected = rawFixtures.filter((f) => isPriorityFixture(f));
       const normalized = selected.map((f) => normalizeFixture(f, state, analysisIndex));
       // assign analysis status later
@@ -247,6 +248,7 @@ async function main() {
         schemaVersion: 1,
         date,
         updatedAt: SYNC_NOW.toISOString(),
+        rawCount: rawFixtures.length,
         fixtures: normalized,
         analyses: [],
       };
@@ -257,11 +259,11 @@ async function main() {
       await store.writeJson(store.dayFilePath(DATA_DIR, date), dayData);
     } catch (error) {
       log(`Greška za ${date}: ${error?.message || error}`);
-      log(`Datum ${date}: ${error?.message || error}`);
-      if (existing) {
-        dayFiles[date] = existing;
-        allFixturesByDate[date] = existing.fixtures || [];
-      }
+      const errData = { schemaVersion: 1, date, updatedAt: SYNC_NOW.toISOString(), rawCount: 0, error: String(error?.message || error), fixtures: [], analyses: [] };
+      dayFiles[date] = errData;
+      allFixturesByDate[date] = [];
+      await store.writeJson(store.dayFilePath(DATA_DIR, date), errData);
+      if (existing) { /* keep existing fixtures as fallback */ }
     }
   }
 
