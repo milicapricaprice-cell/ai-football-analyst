@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { CalendarDays, Search, Filter, Zap, TrendingUp, Clock, KeyRound } from 'lucide-react';
 import { fetchMeta, fetchDay } from '../lib/api.js';
-import { addDaysKey, dateLabelSr, weekdayLongSr, todayKeyInBelgrade, formatPct } from '../lib/format.js';
+import { BELGRADE_TZ, addDaysKey, dateLabelSr, weekdayLongSr, todayKeyInBelgrade, formatPct } from '../lib/format.js';
 import FixtureCard from '../components/FixtureCard.jsx';
 import EmptyState from '../components/EmptyState.jsx';
 import TeamLogo from '../components/TeamLogo.jsx';
