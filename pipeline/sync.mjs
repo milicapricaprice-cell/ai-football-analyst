@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FootballApi, sleep, apiDateKey } from './lib/api.mjs';
-import { leaguePriority, groupForFixture, isPriorityFixture } from './lib/leagues.mjs';
+import { leaguePriority, groupForFixture, isPriorityFixture, FREE_TIER } from './lib/leagues.mjs';
 import { computeLambdas, analyzeMatch, buildTips, FORMULA_VERSION } from './lib/formula.mjs';
 import { settleTip, normalizeResult, summarizeTips } from './lib/settle.mjs';
 import * as store from './lib/store.mjs';
@@ -238,9 +238,17 @@ async function main() {
 
     try {
       log(`Dohvatam kalendar za ${date}...`);
-      const json = await api.request('/matches', { dateFrom: date, dateTo: date });
-      const rawFixtures = json?.matches || [];
-      log(`Datum ${date}: sirovo ${rawFixtures.length} utakmica, competitions: ${[...new Set(rawFixtures.map((f) => f?.competition?.id))].join(',')}`);
+      const rawFixtures = [];
+      for (const compId of FREE_TIER) {
+        try {
+          const cjson = await api.request(`/competitions/${compId}/matches`, { dateFrom: date, dateTo: date });
+          const cm = cjson?.matches || [];
+          rawFixtures.push(...cm);
+        } catch (e) {
+          log(`  comp ${compId}: ${e?.message || e}`);
+        }
+      }
+      log(`Datum ${date}: sirovo ${rawFixtures.length} utakmica`);
       const selected = rawFixtures.filter((f) => isPriorityFixture(f));
       const normalized = selected.map((f) => normalizeFixture(f, state, analysisIndex));
       // assign analysis status later
