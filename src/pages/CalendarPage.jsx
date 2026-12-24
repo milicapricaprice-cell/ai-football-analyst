@@ -108,6 +108,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
 
   return (
     <div className="page page--calendar">
+      {!isPlanUnavailable && (
       <section className="hero-card">
         <div className="hero-card__content">
           <div className="hero-eyebrow">
@@ -166,6 +167,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
           </svg>
         </div>
       </section>
+      )}
 
       {meta && meta.configured === false && (
         <section className="message-card message-card--limit" role="status">
@@ -266,13 +268,15 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
           <div>
             <h2>{weekdayLongSr(selectedDate)}</h2>
             <p>
-              {loading ? 'Učitavanje utakmica...' : `${filtered.length} od ${fixtures.length} utakmica u izboru`}
+              {loading ? 'Učitavanje utakmica...' : isPlanUnavailable ? 'Ovaj dan nije pokriven besplatnim planom.' : `${filtered.length} od ${fixtures.length} utakmica u izboru`}
               {isToday && ' · danas'}
             </p>
           </div>
+          {!isPlanUnavailable && (
           <div className="section-heading__meta">
             <span className="analysis-badge analysis-badge--ready"><Zap size={13} /> {analyzedCount} analiza</span>
           </div>
+          )}
         </div>
 
         {loading && (
