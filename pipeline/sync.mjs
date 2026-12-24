@@ -13,12 +13,12 @@ const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : pat
 const STATE_FILE = path.join(DATA_DIR, 'state.json');
 const STANDINGS_CACHE_DIR = path.join(ROOT, 'pipeline', 'cache', 'standings');
 const SYNC_NOW = process.env.SYNC_NOW ? new Date(process.env.SYNC_NOW) : new Date();
-const API_KEY = process.env.API_FOOTBALL_KEY || '';
+const API_KEY = process.env.FOOTBALL_DATA_KEY || process.env.API_FOOTBALL_KEY || '';
 const API_KEY_VALID = API_KEY.length > 0 && !/[^A-Za-z0-9]/.test(API_KEY);
 const DAILY_API_BUDGET = Number(process.env.API_DAILY_BUDGET || 96);
 const DAILY_ANALYSIS_CAP = Number(process.env.ANALYSIS_DAILY_CAP || 10);
 const MIN_INTERVAL_MS = Number(process.env.API_MIN_INTERVAL_MS || 6500);
-const API_BASE_URL = process.env.API_BASE_URL || 'https://v3.football.api-sports.io';
+const API_BASE_URL = process.env.API_BASE_URL || 'https://api.football-data.org/v4';
 const BELGRADE_TZ = 'Europe/Belgrade';
 const HORIZON_DAYS = Number(process.env.SYNC_HORIZON_DAYS || 3);
 
@@ -74,44 +74,48 @@ async function writeState(state) {
   await store.writeJson(STATE_FILE, state);
 }
 
+function buildTableSummary(standings, homeId, awayId) {
+  if (!standings?.teams) return { available: false, home: null, away: null, note: 'Tabela nije dostupna.' };
+  const home = standings.teams[homeId] || null;
+  const away = standings.teams[awayId] || null;
+  return { available: !!(home || away), home, away, note: null };
+}
+
 function normalizeFixture(raw, state, analysisIndex) {
-  const league = raw.league || {};
-  const status = raw.fixture?.status || {};
-  const goals = raw.goals || {};
+  const competition = raw.competition || {};
+  const area = raw.area || {};
+  const season = raw.season || {};
+  const status = raw.status || 'SCHEDULED';
   const score = raw.score || {};
-  const teams = raw.teams || {};
+  const ft = score.fullTime || {};
+  const ht = score.halfTime || {};
+  const homeTeam = raw.homeTeam || {};
+  const awayTeam = raw.awayTeam || {};
+  const league = { id: competition.id, name: competition.name, country: area.name, logo: competition.emblem, flag: area.flag, round: raw.matchday, season: season.id };
   const fixture = {
-    id: raw.fixture?.id,
-    date: raw.fixture?.date,
-    timestamp: raw.fixture?.timestamp,
-    timezone: raw.fixture?.timezone,
+    id: raw.id,
+    date: raw.utcDate,
+    timestamp: raw.utcDate ? Math.floor(new Date(raw.utcDate).getTime() / 1000) : null,
+    timezone: 'UTC',
     status: {
-      short: status.short || 'NS',
-      long: status.long || '',
-      elapsed: status.elapsed ?? null,
-      extra: status.extra ?? null,
+      short: status,
+      long: status,
+      elapsed: raw.minute ?? null,
+      extra: raw.injuryTime ?? null,
     },
-    league: {
-      id: league.id,
-      name: league.name,
-      country: league.country,
-      logo: league.logo,
-      flag: league.flag,
-      round: league.round,
-      season: league.season,
-    },
+    league,
     teams: {
-      home: { id: teams.home?.id, name: teams.home?.name, logo: teams.home?.logo, winner: teams.home?.winner ?? null },
-      away: { id: teams.away?.id, name: teams.away?.name, logo: teams.away?.logo, winner: teams.away?.winner ?? null },
+      home: { id: homeTeam.id, name: homeTeam.name, logo: homeTeam.crest, winner: score.winner === 'HOME_TEAM' ? true : (score.winner === 'AWAY_TEAM' ? false : null) },
+      away: { id: awayTeam.id, name: awayTeam.name, logo: awayTeam.crest, winner: score.winner === 'AWAY_TEAM' ? true : (score.winner === 'HOME_TEAM' ? false : null) },
     },
-    goals: { home: goals.home ?? null, away: goals.away ?? null },
+    goals: { home: ft.home ?? null, away: ft.away ?? null },
     score: {
-      halftime: score.halftime ? { home: score.halftime.home ?? null, away: score.halftime.away ?? null } : null,
-      fulltime: score.fulltime ? { home: score.fulltime.home ?? null, away: score.fulltime.away ?? null } : null,
-      extratime: score.extratime ? { home: score.extratime.home ?? null, away: score.extratime.away ?? null } : null,
-      penalty: score.penalty ? { home: score.penalty.home ?? null, away: score.penalty.away ?? null } : null,
+      halftime: (ht.home !== null || ht.away !== null) ? { home: ht.home ?? null, away: ht.away ?? null } : null,
+      fulltime: (ft.home !== null || ft.away !== null) ? { home: ft.home ?? null, away: ft.away ?? null } : null,
+      extratime: null,
+      penalty: null,
     },
-    venue: raw.fixture?.venue ? { id: raw.fixture.venue.id, name: raw.fixture.venue.name, city: raw.fixture.venue.city } : null,
+    venue: raw.venue ? { id: null, name: raw.venue, city: null } : null,
     group: groupForFixture({ league }),
   };
   const existingAnalysis = analysisIndex.get(String(fixture.id));
@@ -155,6 +159,7 @@ async function main() {
     baseUrl: API_BASE_URL,
     dailyBudget: DAILY_API_BUDGET,
     minIntervalMs: MIN_INTERVAL_MS,
+    headers: API_KEY ? { 'X-Auth-Token': API_KEY } : {},
     state: { apiDate: state.apiDate, apiUsedToday: state.apiUsedToday },
     now: SYNC_NOW,
   });
@@ -168,7 +173,7 @@ async function main() {
   }
 
   if (!API_KEY) {
-    log('API_FOOTBALL_KEY nije podešen. Preskačem ažuriranje podataka.');
+    log('FOOTBALL_DATA_KEY nije podešen. Preskačem ažuriranje podataka.');
     await finalizeMeta(state, api, analysisIndex);
     await writeState(state);
     return;
@@ -233,8 +238,8 @@ async function main() {
 
     try {
       log(`Dohvatam kalendar za ${date}...`);
-      const json = await api.request('/fixtures', { date, timezone: BELGRADE_TZ });
-      const rawFixtures = json?.response || [];
+      const json = await api.request('/matches', { dateFrom: date, dateTo: date });
+      const rawFixtures = json?.matches || [];
       const selected = rawFixtures.filter((f) => isPriorityFixture(f));
       const normalized = selected.map((f) => normalizeFixture(f, state, analysisIndex));
       // assign analysis status later
@@ -252,11 +257,7 @@ async function main() {
       await store.writeJson(store.dayFilePath(DATA_DIR, date), dayData);
     } catch (error) {
       log(`Greška za ${date}: ${error?.message || error}`);
-      if (isFreePlanDateError(error)) {
-        if (!state.planUnavailableDates.includes(date)) state.planUnavailableDates.push(date);
-        state.planUnavailableDates.sort();
-        log(`Datum ${date} nije dostupan na besplatnom planu.`);
-      }
+      log(`Datum ${date}: ${error?.message || error}`);
       if (existing) {
         dayFiles[date] = existing;
         allFixturesByDate[date] = existing.fixtures || [];
@@ -276,31 +277,30 @@ async function main() {
     if (api.usedToday + 1 > DAILY_API_BUDGET - 2) return cached;
     try {
       log(`Dohvatam tabelu ${leagueId}/${season}...`);
-      const json = await api.request('/standings', { league: leagueId, season });
-      const response = json?.response?.[0];
-      const groups = response?.league?.standings || [];
-      const flattened = groups.flat();
+      const json = await api.request(`/competitions/${leagueId}/standings`, {});
+      const standing = (json?.standings || []).find((s) => s.type === 'TOTAL') || (json?.standings || [])[0];
+      const rows = standing?.table || [];
       const teams = {};
-      for (const row of flattened) {
+      for (const row of rows) {
         if (!row?.team?.id) continue;
         teams[row.team.id] = {
-          rank: row.rank,
+          rank: row.position,
           points: row.points,
-          played: row.all?.played,
-          win: row.all?.win,
-          draw: row.all?.draw,
-          lose: row.all?.lose,
-          goalsFor: row.all?.goals?.for,
-          goalsAgainst: row.all?.goals?.against,
-          goalsDiff: row.goalsDiff,
+          played: row.playedGames,
+          win: row.won,
+          draw: row.draw,
+          lose: row.lost,
+          goalsFor: row.goalsFor,
+          goalsAgainst: row.goalsAgainst,
+          goalsDiff: row.goalDifference,
           form: row.form,
-          group: response?.league?.name,
+          group: json?.competition?.name,
         };
       }
       const fresh = {
         fetchedDate: today,
         updatedAt: SYNC_NOW.toISOString(),
-        leagueName: response?.league?.name,
+        leagueName: json?.competition?.name,
         teams,
       };
       await store.writeJson(cacheFile, fresh);
@@ -316,70 +316,38 @@ async function main() {
   const formTo = todayKey;
   async function fetchTeamForm(teamId, leagueId, side) {
     if (api.usedToday + 1 > DAILY_API_BUDGET - 2) throw new Error('Budget');
-    const json = await api.request('/fixtures', {
-      team: teamId,
-      from: formFrom,
-      to: formTo,
-      status: 'FT-AET-PEN',
-      timezone: BELGRADE_TZ,
-    });
-    const raw = json?.response || [];
+    const json = await api.request(`/teams/${teamId}/matches`, { status: 'FINISHED', limit: 15 });
+    const raw = json?.matches || [];
     const finished = raw
-      .filter((f) => f?.league?.id === leagueId)
-      .filter((f) => (side === 'home' ? f?.teams?.home?.id === teamId : f?.teams?.away?.id === teamId))
-      .sort((a, b) => (b.fixture?.timestamp || 0) - (a.fixture?.timestamp || 0))
+      .filter((m) => (side === 'home' ? m?.homeTeam?.id === teamId : m?.awayTeam?.id === teamId))
+      .sort((a, b) => new Date(b.utcDate).getTime() - new Date(a.utcDate).getTime())
       .slice(0, 5);
-    return finished.map((f) => ({
-      id: f.fixture.id,
-      date: f.fixture.date,
-      timestamp: f.fixture.timestamp,
-      leagueName: f.league?.name,
-      round: f.league?.round,
-      home: { id: f.teams.home.id, name: f.teams.home.name, logo: f.teams.home.logo },
-      away: { id: f.teams.away.id, name: f.teams.away.name, logo: f.teams.away.logo },
-      goals: { home: f.goals.home, away: f.goals.away },
-      goalsFor: side === 'home' ? (f.goals.home ?? 0) : (f.goals.away ?? 0),
-      goalsAgainst: side === 'home' ? (f.goals.away ?? 0) : (f.goals.home ?? 0),
-    }));
+    return finished.map((m) => {
+      const ft = m.score?.fullTime || {};
+      const homeGoals = ft.home ?? 0;
+      const awayGoals = ft.away ?? 0;
+      const isHome = m.homeTeam?.id === teamId;
+      return {
+        id: m.id,
+        date: m.utcDate,
+        timestamp: m.utcDate ? Math.floor(new Date(m.utcDate).getTime() / 1000) : null,
+        leagueName: m.competition?.name,
+        round: m.matchday,
+        home: { id: m.homeTeam?.id, name: m.homeTeam?.name, logo: m.homeTeam?.crest },
+        away: { id: m.awayTeam?.id, name: m.awayTeam?.name, logo: m.awayTeam?.crest },
+        goals: { home: homeGoals, away: awayGoals },
+        goalsFor: isHome ? homeGoals : awayGoals,
+        goalsAgainst: isHome ? awayGoals : homeGoals,
+      };
+    });
   }
 
   async function fetchH2H(homeId, awayId) {
-    if (api.usedToday + 1 > DAILY_API_BUDGET - 2) throw new Error('Budget');
-    const json = await api.request('/fixtures', {
-      h2h: `${homeId}-${awayId}`,
-      from: addDays(todayKey, -1825),
-      to: todayKey,
-      status: 'FT-AET-PEN',
-      timezone: BELGRADE_TZ,
-    });
-    const raw = json?.response || [];
-    const finished = raw
-      .filter((f) => ['FT', 'AET', 'PEN'].includes(f?.fixture?.status?.short))
-      .sort((a, b) => (b.fixture?.timestamp || 0) - (a.fixture?.timestamp || 0))
-      .slice(0, 10);
-    return finished.map((f) => ({
-      id: f.fixture.id,
-      date: f.fixture.date,
-      timestamp: f.fixture.timestamp,
-      league: { id: f.league?.id, name: f.league?.name, country: f.league?.country, logo: f.league?.logo },
-      round: f.league?.round,
-      home: { id: f.teams.home.id, name: f.teams.home.name, logo: f.teams.home.logo },
-      away: { id: f.teams.away.id, name: f.teams.away.name, logo: f.teams.away.logo },
-      goals: { home: f.goals.home, away: f.goals.away },
-      statusShort: f.fixture?.status?.short,
-    }));
+    return [];
   }
 
   async function fetchInjuries(fixtureId) {
-    if (api.usedToday + 1 > DAILY_API_BUDGET - 2) throw new Error('Budget');
-    const json = await api.request('/injuries', { fixture: fixtureId, timezone: BELGRADE_TZ });
-    const raw = json?.response || [];
-    return raw.map((item) => ({
-      player: { id: item.player?.id, name: item.player?.name, photo: item.player?.photo, type: item.player?.type, reason: item.player?.reason },
-      team: { id: item.team?.id, name: item.team?.name, logo: item.team?.logo },
-      type: item.player?.type || item.type || '',
-      reason: item.player?.reason || '',
-    }));
+    return null;
   }
 
   // Candidate selection
@@ -427,8 +395,7 @@ async function main() {
       const homeForm = await fetchTeamForm(homeId, leagueId, 'home');
       const awayForm = await fetchTeamForm(awayId, leagueId, 'away');
       const h2h = await fetchH2H(homeId, awayId);
-      const injuriesRaw = await fetchInjuries(fixture.id).catch(() => null);
-      const standings = null;
+      const standings = await getStandings(leagueId, season).catch(() => null);
 
       const homeStats = homeForm.map((m) => ({ goalsFor: m.goalsFor, goalsAgainst: m.goalsAgainst }));
       const awayStats = awayForm.map((m) => ({ goalsFor: m.goalsFor, goalsAgainst: m.goalsAgainst }));
@@ -462,18 +429,9 @@ async function main() {
         continue;
       }
 
-      const injuries = injuriesRaw ? {
-        available: true,
-        home: injuriesRaw.filter((i) => i.team?.id === homeId),
-        away: injuriesRaw.filter((i) => i.team?.id === awayId),
-      } : { available: false, home: [], away: [] };
+      const injuries = { available: false, home: [], away: [] };
 
-      const table = {
-        available: false,
-        home: null,
-        away: null,
-        note: 'Tabela za tekuću sezonu nije dostupna u besplatnoj verziji API-Footballa.',
-      };
+      const table = buildTableSummary(standings, homeId, awayId);
 
       const form = {
         home: {
@@ -568,7 +526,7 @@ async function main() {
         },
         injuries,
         table,
-        dataSources: ['API-Football: fixtures', 'API-Football: injuries', 'API-Football: standings'],
+        dataSources: ['Football-Data.org: fixtures', 'Football-Data.org: standings', 'Football-Data.org: team matches'],
         limitations: [
           'Formula koristi samo ligaške utakmice i prosečne golove.',
           'Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.',
@@ -698,8 +656,8 @@ async function finalizeMeta(state, api, analysisIndex, dayFiles = {}) {
   const meta = {
     schemaVersion: 1,
     configured: API_KEY_VALID,
-    source: 'API-Football',
-    sourceUrl: 'https://www.api-football.com/',
+    source: 'Football-Data.org',
+    sourceUrl: 'https://www.football-data.org/',
     updatedAt: SYNC_NOW.toISOString(),
     apiDate: api.apiDate || state.apiDate,
     apiUsedToday: api.usedToday ?? state.apiUsedToday,
