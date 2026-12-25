@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-25T18:40:05.466Z",
+  "updatedAt": "2026-12-25T23:53:54.318Z",
   "rawCount": 19,
   "fixtures": [
     {
@@ -962,7 +962,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1011,7 +1011,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1060,7 +1060,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1109,7 +1109,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1158,7 +1158,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1207,7 +1207,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1256,7 +1256,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1305,7 +1305,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1354,7 +1354,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1403,7 +1403,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1452,7 +1452,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1501,7 +1501,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1550,7 +1550,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1599,7 +1599,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1648,7 +1648,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1697,7 +1697,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1746,7 +1746,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1795,7 +1795,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1844,7 +1844,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1893,7 +1893,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1942,7 +1942,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -1991,7 +1991,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2040,7 +2040,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2089,7 +2089,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2138,7 +2138,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2187,7 +2187,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2236,7 +2236,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2285,7 +2285,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2334,7 +2334,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2383,7 +2383,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2432,7 +2432,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2481,7 +2481,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2579,7 +2579,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2628,7 +2628,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2677,7 +2677,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2726,7 +2726,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2775,7 +2775,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2824,7 +2824,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2873,7 +2873,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2922,7 +2922,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -2971,7 +2971,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3020,7 +3020,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3069,7 +3069,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3118,7 +3118,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3167,7 +3167,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3216,7 +3216,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3265,7 +3265,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3314,7 +3314,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3363,7 +3363,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3412,7 +3412,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3461,7 +3461,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3510,7 +3510,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3559,7 +3559,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3608,7 +3608,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3657,7 +3657,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3706,7 +3706,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3755,7 +3755,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3804,7 +3804,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3853,7 +3853,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3902,7 +3902,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -3951,7 +3951,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4000,7 +4000,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4049,7 +4049,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4098,7 +4098,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4147,7 +4147,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4196,7 +4196,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4245,7 +4245,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4294,7 +4294,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4343,7 +4343,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4392,7 +4392,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4441,7 +4441,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4490,7 +4490,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4539,7 +4539,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4588,7 +4588,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4637,7 +4637,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4686,7 +4686,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4735,7 +4735,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4784,7 +4784,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4833,7 +4833,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4882,7 +4882,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4931,7 +4931,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -4980,7 +4980,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5029,7 +5029,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5078,7 +5078,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5127,7 +5127,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5176,7 +5176,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5225,7 +5225,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5274,7 +5274,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5323,7 +5323,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5372,7 +5372,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5421,7 +5421,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5470,7 +5470,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5519,7 +5519,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5568,7 +5568,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5617,7 +5617,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5666,7 +5666,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5715,7 +5715,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5764,7 +5764,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5813,7 +5813,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5862,7 +5862,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5911,7 +5911,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -5960,7 +5960,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6009,7 +6009,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6058,7 +6058,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6107,7 +6107,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6156,7 +6156,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6205,7 +6205,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6254,7 +6254,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6303,7 +6303,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6352,7 +6352,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6401,7 +6401,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6450,7 +6450,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6499,7 +6499,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6548,7 +6548,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6597,7 +6597,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6646,7 +6646,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6695,7 +6695,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6744,7 +6744,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6793,7 +6793,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6842,7 +6842,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6891,7 +6891,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6940,7 +6940,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -6989,7 +6989,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7038,7 +7038,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7087,7 +7087,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7136,7 +7136,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7185,7 +7185,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7234,7 +7234,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7283,7 +7283,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7332,7 +7332,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7381,7 +7381,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7430,7 +7430,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7479,7 +7479,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7528,7 +7528,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7577,7 +7577,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7626,7 +7626,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7675,7 +7675,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7724,7 +7724,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7773,7 +7773,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7822,7 +7822,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7871,7 +7871,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7920,7 +7920,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -7969,7 +7969,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8018,7 +8018,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8067,7 +8067,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8116,7 +8116,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8165,7 +8165,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8214,7 +8214,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8263,7 +8263,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8312,7 +8312,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8361,7 +8361,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8410,7 +8410,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8459,7 +8459,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     },
     {
@@ -8508,7 +8508,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "no_coverage",
+      "analysisStatus": "limit",
       "source": "open-matchday"
     }
   ],
