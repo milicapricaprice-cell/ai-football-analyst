@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "updatedAt": "2026-12-25T02:30:04.192Z",
+  "updatedAt": "2026-12-25T11:27:30.225Z",
   "rawCount": 3,
   "fixtures": [
     {
@@ -2011,6 +2011,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-f09cfb3196fc",
+      "date": "2026-12-28T15:00:00.000Z",
+      "timestamp": 1798470000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Worcester",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Halesowen",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-86160b7c503f",
       "date": "2026-12-28T15:00:00.000Z",
       "timestamp": 1798470000,
@@ -2089,55 +2138,6 @@
         "away": {
           "id": null,
           "name": "Chertsey",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-f09cfb3196fc",
-      "date": "2026-12-28T15:00:00.000Z",
-      "timestamp": 1798470000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Worcester",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Halesowen",
           "logo": null,
           "winner": null
         }
