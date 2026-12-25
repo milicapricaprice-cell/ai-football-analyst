@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562031,
+  "generatedAt": "2026-12-25T00:25:52.524Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562031,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 69,
+        "name": "Queens Park Rangers FC",
+        "logo": "https://crests.football-data.org/69.png",
+        "winner": null
+      },
+      "away": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "logo": "https://crests.football-data.org/387.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.7,
+    "lambdaAway": 0.8999999999999999,
+    "lambdaTotal": 2.5999999999999996,
+    "homeGoalsFor": 1.4,
+    "homeGoalsAgainst": 1.2,
+    "awayGoalsFor": 0.6,
+    "awayGoalsAgainst": 2,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.5626470862097669,
+    "draw": 0.23952000342562998,
+    "awayWin": 0.19783108318520035,
+    "gg": 0.485020394421,
+    "noGoal": 0.514979605579,
+    "over3": 0.48157042406394945,
+    "under3": 0.5184295759360505,
+    "over2": 0.732615118428398,
+    "under2": 0.267384881571602,
+    "home1Plus": 0.8173164759472653,
+    "home2Plus": 0.5067544850576164,
+    "homeUnder2": 0.49324551494238356,
+    "away1Plus": 0.5934303402594008,
+    "away2Plus": 0.22751764649286166,
+    "awayUnder2": 0.7724823535071383,
+    "htHome": 0.42879908647252357,
+    "htDraw": 0.3871774163084432,
+    "htAway": 0.18402349528888295,
+    "htOver1": 0.7274682069659874,
+    "htUnder1": 0.27253179303401265
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.12626508296436761
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.12626508296436761
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11363857466793086
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.10732532051971248
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.7,
+      "away": 0.8999999999999999,
+      "total": 2.5999999999999996
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Queens Park Rangers FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.5626470862097669,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562031:1x2",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.514979605579,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "562031:gg",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.5184295759360505,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "562031:3plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.732615118428398,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562031:2plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Queens Park Rangers FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8173164759472653,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.70.",
+      "id": "562031:home_1plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Queens Park Rangers FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5067544850576164,
+      "confidence": "low",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562031:home_2plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Bristol City FC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4065696597405992,
+      "confidence": "low",
+      "reason": "λ gosta = 0.90.",
+      "id": "562031:away_1plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Bristol City FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7724823535071383,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562031:away_2plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Queens Park Rangers FC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.42879908647252357,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562031:ht_1x2",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7274682069659874,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562031:ht_1plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Queens Park Rangers FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3890673982065058,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562031:combo_1x_gg",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Queens Park Rangers FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.3862999455258622,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562031:combo_1x_3plus",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Queens Park Rangers FC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.2728953116732875,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562031:combo_home_gg",
+      "fixtureId": 562031,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 69,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562004,
+          "date": "2026-12-12T12:30:00Z",
+          "timestamp": 1797078600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "away": {
+            "id": 346,
+            "name": "Watford FC",
+            "logo": "https://crests.football-data.org/346.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561995,
+          "date": "2026-12-08T19:45:00Z",
+          "timestamp": 1796759100,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "away": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561966,
+          "date": "2026-11-28T15:00:00Z",
+          "timestamp": 1795878000,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "away": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561929,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "away": {
+            "id": 1126,
+            "name": "Lincoln City FC",
+            "logo": "https://crests.football-data.org/1126.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561920,
+          "date": "2026-11-03T19:45:00Z",
+          "timestamp": 1793735100,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "away": {
+            "id": 328,
+            "name": "Burnley FC",
+            "logo": "https://crests.football-data.org/328.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 1.6
+      }
+    },
+    "away": {
+      "teamId": 387,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562002,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 562000,
+          "date": "2026-12-09T19:45:00Z",
+          "timestamp": 1796845500,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 342,
+            "name": "Derby County FC",
+            "logo": "https://crests.football-data.org/342.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 561975,
+          "date": "2026-11-28T15:00:00Z",
+          "timestamp": 1795878000,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561943,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561909,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 60,
+            "name": "Bolton Wanderers FC",
+            "logo": "https://crests.football-data.org/60.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.6,
+        "goalsAgainst": 2,
+        "pointsPerGame": 0.6
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 11,
+      "points": 32,
+      "played": 22,
+      "win": 8,
+      "draw": 8,
+      "lose": 6,
+      "goalsFor": 31,
+      "goalsAgainst": 26,
+      "goalsDiff": 5,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 22,
+      "points": 19,
+      "played": 22,
+      "win": 5,
+      "draw": 4,
+      "lose": 13,
+      "goalsFor": 20,
+      "goalsAgainst": 41,
+      "goalsDiff": -21,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562036,
+  "generatedAt": "2026-12-25T00:25:52.524Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562036,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 348,
+        "name": "Charlton Athletic FC",
+        "logo": "https://crests.football-data.org/348.png",
+        "winner": null
+      },
+      "away": {
+        "id": 340,
+        "name": "Southampton FC",
+        "logo": "https://crests.football-data.org/340.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 2,
+    "lambdaAway": 0.8,
+    "lambdaTotal": 2.8,
+    "homeGoalsFor": 1.8,
+    "homeGoalsAgainst": 0.8,
+    "awayGoalsFor": 0.8,
+    "awayGoalsAgainst": 2.2,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.6544219181890418,
+    "draw": 0.2046816345378315,
+    "awayWin": 0.1408881380131605,
+    "gg": 0.4761458152713837,
+    "noGoal": 0.5238541847286162,
+    "over3": 0.5305463165333173,
+    "under3": 0.4694536834666827,
+    "over2": 0.7689217620241717,
+    "under2": 0.23107823797582827,
+    "home1Plus": 0.8646647167633873,
+    "home2Plus": 0.5939941502901619,
+    "homeUnder2": 0.4060058497098381,
+    "away1Plus": 0.5506710358827784,
+    "away2Plus": 0.1912078645890012,
+    "awayUnder2": 0.8087921354109988,
+    "htHome": 0.49901814817917783,
+    "htDraw": 0.35554915986580715,
+    "htAway": 0.1454326819065203,
+    "htOver1": 0.7534030360583935,
+    "htUnder1": 0.24659696394160646
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.12162012525043593
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.12162012525043593
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.12162012525043593
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.09729610020034875
+      }
+    ],
+    "expectedGoals": {
+      "home": 2,
+      "away": 0.8,
+      "total": 2.8
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Charlton Athletic FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.6544219181890418,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562036:1x2",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.5238541847286162,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "562036:gg",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5305463165333173,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562036:3plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7689217620241717,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562036:2plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Charlton Athletic FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8646647167633873,
+      "confidence": "high",
+      "reason": "λ domaćina = 2.00.",
+      "id": "562036:home_1plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Charlton Athletic FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5939941502901619,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562036:home_2plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Southampton FC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.44932896411722156,
+      "confidence": "low",
+      "reason": "λ gosta = 0.80.",
+      "id": "562036:away_1plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Southampton FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.8087921354109988,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562036:away_2plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Charlton Athletic FC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.49901814817917783,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562036:ht_1x2",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562036:ht_1plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Charlton Athletic FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.4557942254199292,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562036:combo_1x_3plus",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Charlton Athletic FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4090585615156793,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562036:combo_1x_gg",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Charlton Athletic FC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3116002577675841,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562036:combo_home_gg",
+      "fixtureId": 562036,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 348,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562001,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561981,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "away": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "logo": "https://crests.football-data.org/332.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561958,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "away": {
+            "id": 1126,
+            "name": "Lincoln City FC",
+            "logo": "https://crests.football-data.org/1126.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561931,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "away": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561928,
+          "date": "2026-11-03T19:45:00Z",
+          "timestamp": 1793735100,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "away": {
+            "id": 60,
+            "name": "Bolton Wanderers FC",
+            "logo": "https://crests.football-data.org/60.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.8,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 2
+      }
+    },
+    "away": {
+      "teamId": 340,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562012,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 715,
+            "name": "Cardiff City FC",
+            "logo": "https://crests.football-data.org/715.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 561982,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 561956,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561937,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561923,
+          "date": "2026-11-03T20:00:00Z",
+          "timestamp": 1793736000,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 2.2,
+        "pointsPerGame": 0.4
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 17,
+      "points": 25,
+      "played": 22,
+      "win": 6,
+      "draw": 7,
+      "lose": 9,
+      "goalsFor": 22,
+      "goalsAgainst": 31,
+      "goalsDiff": -9,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 6,
+      "points": 35,
+      "played": 22,
+      "win": 11,
+      "draw": 6,
+      "lose": 5,
+      "goalsFor": 40,
+      "goalsAgainst": 27,
+      "goalsDiff": 13,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

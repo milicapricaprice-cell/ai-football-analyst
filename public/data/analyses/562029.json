@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562029,
+  "generatedAt": "2026-12-25T00:25:52.524Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562029,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 563,
+        "name": "West Ham United FC",
+        "logo": "https://crests.football-data.org/563.png",
+        "winner": null
+      },
+      "away": {
+        "id": 68,
+        "name": "Norwich City FC",
+        "logo": "https://crests.football-data.org/68.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1,
+    "lambdaAway": 2,
+    "lambdaTotal": 3,
+    "homeGoalsFor": 1,
+    "homeGoalsAgainst": 1.2,
+    "awayGoalsFor": 2.8,
+    "awayGoalsAgainst": 1,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.18258476488269945,
+    "draw": 0.21171208396187863,
+    "awayWin": 0.6056948328833706,
+    "gg": 0.5465723439598089,
+    "noGoal": 0.4534276560401911,
+    "over3": 0.5768099188731565,
+    "under3": 0.42319008112684353,
+    "over2": 0.8008517265285442,
+    "under2": 0.1991482734714558,
+    "home1Plus": 0.6321205588285577,
+    "home2Plus": 0.26424111765711533,
+    "homeUnder2": 0.7357588823428847,
+    "away1Plus": 0.8646647167633873,
+    "away2Plus": 0.5939941502901619,
+    "awayUnder2": 0.4060058497098381,
+    "htHome": 0.1806900272670977,
+    "htDraw": 0.3494403349222567,
+    "htAway": 0.46986962775513846,
+    "htOver1": 0.7768698398515702,
+    "htUnder1": 0.2231301601484298
+  },
+  "prediction": {
+    "score": {
+      "home": 0,
+      "away": 1,
+      "prob": 0.0995741367357279
+    },
+    "topScores": [
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.0995741367357279
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "prob": 0.0995741367357279
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.0995741367357279
+      }
+    ],
+    "expectedGoals": {
+      "home": 1,
+      "away": 2,
+      "total": 3
+    },
+    "flow": {
+      "headline": "Gost favorit",
+      "detail": "Otvorena utakmica; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Gost favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Norwich City FC pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.6056948328833706,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562029:1x2",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5465723439598089,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "562029:gg",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5768099188731565,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562029:3plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8008517265285442,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562029:2plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "West Ham United FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6321205588285577,
+      "confidence": "medium",
+      "reason": "λ domaćina = 1.00.",
+      "id": "562029:home_1plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "West Ham United FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7357588823428847,
+      "confidence": "high",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562029:home_2plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Norwich City FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8646647167633873,
+      "confidence": "high",
+      "reason": "λ gosta = 2.00.",
+      "id": "562029:away_1plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Norwich City FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5939941502901619,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562029:away_2plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Norwich City FC vodi na poluvremenu (2)",
+      "selectionCode": "2",
+      "probability": 0.46986962775513846,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562029:ht_1x2",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562029:ht_1plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Norwich City FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.44677201450906845,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "562029:combo_x2_gg",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "West Ham United FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.22743433339398234,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562029:combo_1x_3plus",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "West Ham United FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.21551175288894753,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562029:combo_1x_gg",
+      "fixtureId": 562029,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 563,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562002,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561989,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561974,
+          "date": "2026-11-28T15:00:00Z",
+          "timestamp": 1795878000,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561951,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561906,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 1.4
+      }
+    },
+    "away": {
+      "teamId": 68,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562007,
+          "date": "2026-12-13T14:00:00Z",
+          "timestamp": 1797170400,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 1126,
+            "name": "Lincoln City FC",
+            "logo": "https://crests.football-data.org/1126.png"
+          },
+          "away": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561990,
+          "date": "2026-12-08T19:45:00Z",
+          "timestamp": 1796759100,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 59,
+            "name": "Blackburn Rovers FC",
+            "logo": "https://crests.football-data.org/59.png"
+          },
+          "away": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561973,
+          "date": "2026-11-28T12:30:00Z",
+          "timestamp": 1795869000,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "away": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561939,
+          "date": "2026-11-07T12:30:00Z",
+          "timestamp": 1794054600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "away": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 5
+          },
+          "goalsFor": 5,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561921,
+          "date": "2026-11-03T19:45:00Z",
+          "timestamp": 1793735100,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 342,
+            "name": "Derby County FC",
+            "logo": "https://crests.football-data.org/342.png"
+          },
+          "away": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.8,
+        "goalsAgainst": 1,
+        "pointsPerGame": 1.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 8,
+      "points": 34,
+      "played": 22,
+      "win": 9,
+      "draw": 7,
+      "lose": 6,
+      "goalsFor": 44,
+      "goalsAgainst": 28,
+      "goalsDiff": 16,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 9,
+      "points": 32,
+      "played": 22,
+      "win": 9,
+      "draw": 5,
+      "lose": 8,
+      "goalsFor": 44,
+      "goalsAgainst": 33,
+      "goalsDiff": 11,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

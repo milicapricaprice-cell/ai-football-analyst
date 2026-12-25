@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562032,
+  "generatedAt": "2026-12-25T00:25:52.524Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562032,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 70,
+        "name": "Stoke City FC",
+        "logo": "https://crests.football-data.org/70.png",
+        "winner": null
+      },
+      "away": {
+        "id": 404,
+        "name": "Wrexham AFC",
+        "logo": "https://crests.football-data.org/404.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.1,
+    "lambdaAway": 0.4,
+    "lambdaTotal": 1.5,
+    "homeGoalsFor": 1.4,
+    "homeGoalsAgainst": 0.2,
+    "awayGoalsFor": 0.6,
+    "awayGoalsAgainst": 0.8,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.5334167789026828,
+    "draw": 0.33264968392742855,
+    "awayWin": 0.1339335109955066,
+    "gg": 0.21993903041471097,
+    "noGoal": 0.780060969585289,
+    "over3": 0.19115316946194194,
+    "under3": 0.8088468305380581,
+    "over2": 0.44217459962892547,
+    "under2": 0.5578254003710745,
+    "home1Plus": 0.6671289163019205,
+    "home2Plus": 0.30097072423403304,
+    "homeUnder2": 0.699029275765967,
+    "away1Plus": 0.3296799539643607,
+    "away2Plus": 0.06155193555010485,
+    "awayUnder2": 0.9384480644498951,
+    "htHome": 0.3639817690250126,
+    "htDraw": 0.5257733674036763,
+    "htAway": 0.11024486355021118,
+    "htOver1": 0.5276334472589853,
+    "htUnder1": 0.4723665527410147
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.2454431761632728
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.2454431761632728
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "prob": 0.2231301601484298
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.13499374688980006
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.1,
+      "away": 0.4,
+      "total": 1.5
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Zatvorenija utakmica; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Stoke City FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.5334167789026828,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562032:1x2",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.780060969585289,
+      "confidence": "high",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "562032:gg",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.8088468305380581,
+      "confidence": "high",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "562032:3plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "Manje od 2 gola (0-1)",
+      "selectionCode": "0-1",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Procena ukupnog broja golova je ispod 2.",
+      "id": "562032:2plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Stoke City FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6671289163019205,
+      "confidence": "medium",
+      "reason": "λ domaćina = 1.10.",
+      "id": "562032:home_1plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Stoke City FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.699029275765967,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562032:home_2plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Wrexham AFC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.6703200460356393,
+      "confidence": "medium",
+      "reason": "λ gosta = 0.40.",
+      "id": "562032:away_1plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Wrexham AFC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.9384480644498951,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562032:away_2plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.5257733674036763,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562032:ht_1x2",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4723665527410147,
+      "confidence": "low",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562032:ht_1plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Stoke City FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.190481818109553,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562032:combo_1x_gg",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Stoke City FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.16555134933466892,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562032:combo_1x_3plus",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Stoke City FC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.11731916915879431,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562032:combo_home_gg",
+      "fixtureId": 562032,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 70,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562005,
+          "date": "2026-12-12T12:30:00Z",
+          "timestamp": 1797078600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "away": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561986,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561962,
+          "date": "2026-11-25T20:00:00Z",
+          "timestamp": 1795636800,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "away": {
+            "id": 384,
+            "name": "Millwall FC",
+            "logo": "https://crests.football-data.org/384.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561946,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "away": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "logo": "https://crests.football-data.org/332.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561908,
+          "date": "2026-10-31T12:30:00Z",
+          "timestamp": 1793449800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 0.2,
+        "pointsPerGame": 3
+      }
+    },
+    "away": {
+      "teamId": 404,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562006,
+          "date": "2026-12-11T20:00:00Z",
+          "timestamp": 1797019200,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 60,
+            "name": "Bolton Wanderers FC",
+            "logo": "https://crests.football-data.org/60.png"
+          },
+          "away": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561980,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "away": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561959,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "away": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561949,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 1126,
+            "name": "Lincoln City FC",
+            "logo": "https://crests.football-data.org/1126.png"
+          },
+          "away": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561916,
+          "date": "2026-10-30T20:00:00Z",
+          "timestamp": 1793390400,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.6,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 4,
+      "points": 42,
+      "played": 22,
+      "win": 13,
+      "draw": 3,
+      "lose": 6,
+      "goalsFor": 32,
+      "goalsAgainst": 25,
+      "goalsDiff": 7,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 12,
+      "points": 32,
+      "played": 22,
+      "win": 8,
+      "draw": 8,
+      "lose": 6,
+      "goalsFor": 26,
+      "goalsAgainst": 24,
+      "goalsDiff": 2,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

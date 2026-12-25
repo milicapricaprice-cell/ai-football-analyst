@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562030,
+  "generatedAt": "2026-12-25T00:25:52.524Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562030,
+    "date": "2026-12-26T15:00:00Z",
+    "timestamp": 1798297200,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 23,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 76,
+        "name": "Wolverhampton Wanderers FC",
+        "logo": "https://crests.football-data.org/76.png",
+        "winner": null
+      },
+      "away": {
+        "id": 72,
+        "name": "Swansea City AFC",
+        "logo": "https://crests.football-data.org/72.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 2.3,
+    "lambdaAway": 1.1,
+    "lambdaTotal": 3.4,
+    "homeGoalsFor": 2.6,
+    "homeGoalsAgainst": 0.6,
+    "awayGoalsFor": 1.6,
+    "awayGoalsAgainst": 2,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.6424932881610614,
+    "draw": 0.1888569547731643,
+    "awayWin": 0.16862024361984634,
+    "gg": 0.6002433425394428,
+    "noGoal": 0.3997566574605572,
+    "over3": 0.6602601118038806,
+    "under3": 0.33973988819611944,
+    "over2": 0.8531576121745652,
+    "under2": 0.1468423878254348,
+    "home1Plus": 0.8997411562771962,
+    "home2Plus": 0.6691458157147476,
+    "homeUnder2": 0.3308541842852524,
+    "away1Plus": 0.6671289163019205,
+    "away2Plus": 0.30097072423403304,
+    "awayUnder2": 0.699029275765967,
+    "htHome": 0.5056398067938208,
+    "htDraw": 0.3178378809358345,
+    "htAway": 0.17652227146714325,
+    "htOver1": 0.8173164759472653,
+    "htUnder1": 0.1826835240527347
+  },
+  "prediction": {
+    "score": {
+      "home": 2,
+      "away": 1,
+      "prob": 0.09709952894956872
+    },
+    "topScores": [
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.09709952894956872
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.08827229904506247
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.08443437299962497
+      }
+    ],
+    "expectedGoals": {
+      "home": 2.3,
+      "away": 1.1,
+      "total": 3.4
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Wolverhampton Wanderers FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.6424932881610614,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562030:1x2",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.6002433425394428,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "562030:gg",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.6602601118038806,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562030:3plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8531576121745652,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562030:2plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Wolverhampton Wanderers FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8997411562771962,
+      "confidence": "high",
+      "reason": "λ domaćina = 2.30.",
+      "id": "562030:home_1plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Wolverhampton Wanderers FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6691458157147476,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562030:home_2plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Swansea City AFC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6671289163019205,
+      "confidence": "medium",
+      "reason": "λ gosta = 1.10.",
+      "id": "562030:away_1plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Swansea City AFC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.699029275765967,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562030:away_2plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Wolverhampton Wanderers FC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.5056398067938208,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562030:ht_1x2",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8173164759472653,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562030:ht_1plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Wolverhampton Wanderers FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.5489074043479352,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562030:combo_1x_3plus",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Wolverhampton Wanderers FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4990124486398174,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562030:combo_1x_gg",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Wolverhampton Wanderers FC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.38565231884495293,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562030:combo_home_gg",
+      "fixtureId": 562030,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 76,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562011,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "away": {
+            "id": 384,
+            "name": "Millwall FC",
+            "logo": "https://crests.football-data.org/384.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561982,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "away": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561957,
+          "date": "2026-11-24T20:00:00Z",
+          "timestamp": 1795550400,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "away": {
+            "id": 342,
+            "name": "Derby County FC",
+            "logo": "https://crests.football-data.org/342.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561952,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "away": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561905,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "logo": "https://crests.football-data.org/76.png"
+          },
+          "away": {
+            "id": 715,
+            "name": "Cardiff City FC",
+            "logo": "https://crests.football-data.org/715.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.6,
+        "goalsAgainst": 0.6,
+        "pointsPerGame": 2.6
+      }
+    },
+    "away": {
+      "teamId": 72,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562001,
+          "date": "2026-12-12T15:00:00Z",
+          "timestamp": 1797087600,
+          "leagueName": "Championship",
+          "round": 21,
+          "home": {
+            "id": 348,
+            "name": "Charlton Athletic FC",
+            "logo": "https://crests.football-data.org/348.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561977,
+          "date": "2026-12-05T12:30:00Z",
+          "timestamp": 1796473800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561954,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561940,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "logo": "https://crests.football-data.org/332.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561918,
+          "date": "2026-11-03T19:45:00Z",
+          "timestamp": 1793735100,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.6,
+        "goalsAgainst": 2,
+        "pointsPerGame": 0.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 2,
+      "points": 42,
+      "played": 22,
+      "win": 12,
+      "draw": 6,
+      "lose": 4,
+      "goalsFor": 38,
+      "goalsAgainst": 24,
+      "goalsDiff": 14,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 7,
+      "points": 35,
+      "played": 22,
+      "win": 10,
+      "draw": 5,
+      "lose": 7,
+      "goalsFor": 35,
+      "goalsAgainst": 28,
+      "goalsDiff": 7,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}
