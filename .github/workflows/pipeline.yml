@@ -40,6 +40,8 @@ jobs:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node pipeline/sync.mjs
+      - name: Run open-matchday schedule merge
+        run: node pipeline/openmatchday.mjs
       - name: Commit data changes
         run: |
           set -e
