@@ -82,6 +82,7 @@ export default function MatchPage({ route, go, meta }) {
   const isFinished = ['FT', 'AET', 'PEN', 'AWD', 'WO'].includes(status);
   const score = fixture.goals || {};
   const analysisStatus = analysis?.status || fixture.analysisStatus || (analysis ? 'ready' : 'not_eligible');
+  const isScheduleOnly = fixture.source === 'open-matchday' || analysisStatus === 'no_coverage';
   const updated = analysis?.generatedAt ? dateTimeSr(analysis.generatedAt) : null;
 
   return (
@@ -127,7 +128,7 @@ export default function MatchPage({ route, go, meta }) {
         {updated && <div className="match-hero__updated">Analiza napravljena: {updated}</div>}
       </section>
 
-      {analysisStatus === 'limit' && (
+      {!isScheduleOnly && analysisStatus === 'limit' && (
         <section className="message-card message-card--limit">
           <div className="message-card__icon"><LockIcon /></div>
           <h2>Analiza nije dostupna zbog dnevnog limita</h2>
@@ -140,7 +141,7 @@ export default function MatchPage({ route, go, meta }) {
         </section>
       )}
 
-      {analysisStatus === 'upcoming' && (
+      {!isScheduleOnly && analysisStatus === 'upcoming' && (
         <section className="message-card message-card--upcoming">
           <div className="message-card__icon"><Clock size={34} /></div>
           <h2>Analiza se priprema na dan utakmice</h2>
@@ -151,7 +152,7 @@ export default function MatchPage({ route, go, meta }) {
         </section>
       )}
 
-      {analysisStatus === 'insufficient' && (
+      {!isScheduleOnly && analysisStatus === 'insufficient' && (
         <section className="message-card message-card--limit">
           <div className="message-card__icon"><CircleDot size={34} /></div>
           <h2>Nedovoljno podataka za pouzdanu analizu</h2>
@@ -175,7 +176,18 @@ export default function MatchPage({ route, go, meta }) {
         </>
       )}
 
-      {!analysis && analysisStatus === 'not_eligible' && (
+      {isScheduleOnly && (
+        <section className="message-card">
+          <div className="message-card__icon"><Clock size={34} /></div>
+          <h2>Analiza nije dostupna za ovu ligu</h2>
+          <p>Ova utakmica je u rasporedu iz besplatnog izvora open-matchday. Automatska analiza koristi Football-Data.org i pokriva 12 takmičenja iz besplatnog plana, pa za ovu ligu nema analize.</p>
+          <div className="message-card__actions">
+            <button className="btn btn--primary" onClick={() => go('calendar', { date: dateKey })}>Nazad na kalendar</button>
+          </div>
+        </section>
+      )}
+
+      {!isScheduleOnly && !analysis && analysisStatus === 'not_eligible' && (
         <section className="message-card">
           <div className="message-card__icon"><Clock size={34} /></div>
           <h2>Analiza nije napravljena za ovu utakmicu</h2>

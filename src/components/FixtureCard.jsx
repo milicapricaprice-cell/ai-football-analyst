@@ -16,6 +16,7 @@ export default function FixtureCard({ fixture, dateKey, analysis }) {
   const kickoff = timeSr(fixture.date);
   const scoreDisplay = isLive || isFinished ? `${score.home ?? 0} : ${score.away ?? 0}` : kickoff;
   const analysisStatus = fixture.analysisStatus || 'not_eligible';
+  const isScheduleOnly = fixture.source === 'open-matchday' || analysisStatus === 'no_coverage';
   const topP3 = analysis?.probabilities?.over3;
   const topTip = analysis?.prediction?.flow?.favoriteLabel;
 
@@ -69,22 +70,27 @@ export default function FixtureCard({ fixture, dateKey, analysis }) {
             {topTip && <span className="signal-chip signal-chip--muted">{topTip}</span>}
           </>
         )}
-        {analysisStatus === 'limit' && (
+        {!isScheduleOnly && analysisStatus === 'limit' && (
           <span className="analysis-badge analysis-badge--limit">
             <Lock size={13} /> Dnevni limit
           </span>
         )}
-        {analysisStatus === 'upcoming' && (
+        {!isScheduleOnly && analysisStatus === 'upcoming' && (
           <span className="analysis-badge analysis-badge--upcoming">
             <Clock size={13} /> Čeka dan utakmice
           </span>
         )}
-        {analysisStatus === 'insufficient' && (
+        {!isScheduleOnly && analysisStatus === 'insufficient' && (
           <span className="analysis-badge analysis-badge--limit">
             <CircleDot size={13} /> Nedovoljno podataka
           </span>
         )}
-        {analysisStatus === 'not_eligible' && !isProblem && (
+        {isScheduleOnly && !isProblem && (
+          <span className="analysis-badge analysis-badge--muted">
+            <Clock size={13} /> Raspored — bez analize
+          </span>
+        )}
+        {!isScheduleOnly && analysisStatus === 'not_eligible' && !isProblem && (
           <span className="analysis-badge analysis-badge--muted">
             <Clock size={13} /> Bez analize
           </span>

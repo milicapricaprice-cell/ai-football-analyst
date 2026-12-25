@@ -131,7 +131,7 @@ export default function App() {
 
       <footer className="site-footer">
         <div className="site-footer__inner">
-          <p><strong>AI FOOTBALL ANALYST</strong> je besplatan, automatizovan sistem. Podaci: Football-Data.org. Verovatnoće su statističke procene, ne garancija ishoda.</p>
+          <p><strong>AI FOOTBALL ANALYST</strong> je besplatan, automatizovan sistem. Podaci za analizu: Football-Data.org. Raspored utakmica: <a href="https://github.com/oladeeayo/open-matchday" target="_blank" rel="noopener noreferrer">open-matchday</a>. Verovatnoće su statističke procene, ne garancija ishoda.</p>
           <p>Partner sajt: <a href="https://milicapricaprice-cell.github.io/milica-geluk-tips/" target="_blank" rel="noopener noreferrer">MILICA GELUK | Football Tips</a> — VIP tipovi i članstvo.</p>
           <p>Igraj odgovorno. 18+. Ovaj sajt nije kladionica i ne prihvata uplate.</p>
         </div>
