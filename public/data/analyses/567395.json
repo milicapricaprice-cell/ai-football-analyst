@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567395,
+  "generatedAt": "2026-12-26T05:41:17.251Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567395,
+    "date": "2026-12-27T15:30:00Z",
+    "timestamp": 1798385400,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 5530,
+        "name": "CD Santa Clara",
+        "logo": "https://crests.football-data.org/5530.png",
+        "winner": null
+      },
+      "away": {
+        "id": 9136,
+        "name": "CF Estrela da Amadora",
+        "logo": "https://crests.football-data.org/9136.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.5,
+    "lambdaAway": 1.4,
+    "lambdaTotal": 2.9,
+    "homeGoalsFor": 1,
+    "homeGoalsAgainst": 1.4,
+    "awayGoalsFor": 1.4,
+    "awayGoalsAgainst": 2,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.39861062135213504,
+    "draw": 0.24741317544887334,
+    "awayWin": 0.353975368596434,
+    "gg": 0.585296095966371,
+    "noGoal": 0.414703904033629,
+    "over3": 0.5540368014428193,
+    "under3": 0.4459631985571807,
+    "over2": 0.7854094417800117,
+    "under2": 0.2145905582199883,
+    "home1Plus": 0.7768698398515702,
+    "home2Plus": 0.44217459962892547,
+    "homeUnder2": 0.5578254003710745,
+    "away1Plus": 0.7534030360583935,
+    "away2Plus": 0.40816728654014445,
+    "awayUnder2": 0.5918327134598556,
+    "htHome": 0.3274165465113528,
+    "htDraw": 0.3748575078077697,
+    "htAway": 0.29772594488678256,
+    "htOver1": 0.7654297119062023,
+    "htUnder1": 0.23457028809379765
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.11554876211845519
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11554876211845519
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.08666157158884139
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.08253483008461085
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.5,
+      "away": 1.4,
+      "total": 2.9
+    },
+    "flow": {
+      "headline": "Domaćin blagi favorit",
+      "detail": "Umereno otvorena; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin blagi favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "CD Santa Clara pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.39861062135213504,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567395:1x2",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.585296095966371,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "567395:gg",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5540368014428193,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "567395:3plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7854094417800117,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567395:2plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "CD Santa Clara daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.50.",
+      "id": "567395:home_1plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "CD Santa Clara daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567395:home_2plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "CF Estrela da Amadora daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "λ gosta = 1.40.",
+      "id": "567395:away_1plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "CF Estrela da Amadora daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5918327134598556,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567395:away_2plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.3748575078077697,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567395:ht_1x2",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7654297119062023,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567395:ht_1plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "CD Santa Clara ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.37811520616900235,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567395:combo_1x_gg",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "CD Santa Clara ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.35792095803557655,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567395:combo_1x_3plus",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "CF Estrela da Amadora ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.35199036698861835,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "567395:combo_x2_gg",
+      "fixtureId": 567395,
+      "kickoff": "2026-12-27T15:30:00Z",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 5530,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567389,
+          "date": "2026-12-20T20:30:00Z",
+          "timestamp": 1797798600,
+          "leagueName": "Primeira Liga",
+          "round": 15,
+          "home": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "away": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "logo": "https://crests.football-data.org/5543.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567368,
+          "date": "2026-12-05T18:00:00Z",
+          "timestamp": 1796493600,
+          "leagueName": "Primeira Liga",
+          "round": 13,
+          "home": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "away": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567351,
+          "date": "2026-11-08T15:30:00Z",
+          "timestamp": 1794151800,
+          "leagueName": "Primeira Liga",
+          "round": 11,
+          "home": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "away": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567331,
+          "date": "2026-10-26T18:45:00Z",
+          "timestamp": 1793040300,
+          "leagueName": "Primeira Liga",
+          "round": 9,
+          "home": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "away": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567314,
+          "date": "2026-09-20T17:00:00Z",
+          "timestamp": 1789923600,
+          "leagueName": "Primeira Liga",
+          "round": 7,
+          "home": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 1,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 0.6
+      }
+    },
+    "away": {
+      "teamId": 9136,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567382,
+          "date": "2026-12-13T20:30:00Z",
+          "timestamp": 1797193800,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "logo": "https://crests.football-data.org/9136.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 567356,
+          "date": "2026-11-28T20:30:00Z",
+          "timestamp": 1795897800,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "logo": "https://crests.football-data.org/5543.png"
+          },
+          "away": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "logo": "https://crests.football-data.org/9136.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567343,
+          "date": "2026-10-31T15:30:00Z",
+          "timestamp": 1793460600,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 583,
+            "name": "Moreirense FC",
+            "logo": "https://crests.football-data.org/583.png"
+          },
+          "away": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "logo": "https://crests.football-data.org/9136.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567324,
+          "date": "2026-10-11T19:30:00Z",
+          "timestamp": 1791747000,
+          "leagueName": "Primeira Liga",
+          "round": 8,
+          "home": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "away": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "logo": "https://crests.football-data.org/9136.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567303,
+          "date": "2026-09-14T17:45:00Z",
+          "timestamp": 1789407900,
+          "leagueName": "Primeira Liga",
+          "round": 6,
+          "home": {
+            "id": 496,
+            "name": "Rio Ave FC",
+            "logo": "https://crests.football-data.org/496.png"
+          },
+          "away": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "logo": "https://crests.football-data.org/9136.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 2,
+        "pointsPerGame": 0.4
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 4,
+      "points": 26,
+      "played": 15,
+      "win": 7,
+      "draw": 5,
+      "lose": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 13,
+      "goalsDiff": 8,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 14,
+      "points": 15,
+      "played": 15,
+      "win": 3,
+      "draw": 6,
+      "lose": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 27,
+      "goalsDiff": -5,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

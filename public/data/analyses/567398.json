@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567398,
+  "generatedAt": "2026-12-26T05:41:17.251Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567398,
+    "date": "2026-12-28T18:45:00Z",
+    "timestamp": 1798483500,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 5533,
+        "name": "Gil Vicente FC",
+        "logo": "https://crests.football-data.org/5533.png",
+        "winner": null
+      },
+      "away": {
+        "id": 712,
+        "name": "FC Arouca",
+        "logo": "https://crests.football-data.org/712.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.2,
+    "lambdaAway": 1.2999999999999998,
+    "lambdaTotal": 2.5,
+    "homeGoalsFor": 1,
+    "homeGoalsAgainst": 1.4,
+    "awayGoalsFor": 1.2,
+    "awayGoalsAgainst": 1.4,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.34136201820249557,
+    "draw": 0.26963348181866653,
+    "awayWin": 0.3890043006670948,
+    "gg": 0.5083589936776841,
+    "noGoal": 0.4916410063223159,
+    "over3": 0.4561868841166705,
+    "under3": 0.5438131158833295,
+    "over2": 0.7127025048163542,
+    "under2": 0.2872974951836458,
+    "home1Plus": 0.6988057880877979,
+    "home2Plus": 0.33737273379315535,
+    "homeUnder2": 0.6626272662068446,
+    "away1Plus": 0.7274682069659874,
+    "away2Plus": 0.37317687602177096,
+    "awayUnder2": 0.626823123978229,
+    "htHome": 0.2795367409114156,
+    "htDraw": 0.40961978943895044,
+    "htAway": 0.31084346947616925,
+    "htOver1": 0.7134952031398099,
+    "htUnder1": 0.28650479686019015
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.12805259785328213
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.12805259785328213
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.10671049821106843
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.09850199834867857
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.2,
+      "away": 1.2999999999999998,
+      "total": 2.5
+    },
+    "flow": {
+      "headline": "Gost blagi favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Gost blagi favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "FC Arouca pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.3890043006670948,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567398:1x2",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5083589936776841,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "567398:gg",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.5438131158833295,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "567398:3plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7127025048163542,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567398:2plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Gil Vicente FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6988057880877979,
+      "confidence": "medium",
+      "reason": "λ domaćina = 1.20.",
+      "id": "567398:home_1plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Gil Vicente FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.6626272662068446,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567398:home_2plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "FC Arouca daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7274682069659874,
+      "confidence": "high",
+      "reason": "λ gosta = 1.30.",
+      "id": "567398:away_1plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "FC Arouca daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.626823123978229,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567398:away_2plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.40961978943895044,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567398:ht_1x2",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7134952031398099,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567398:ht_1plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "FC Arouca ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.33482444030256303,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "567398:combo_x2_gg",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Gil Vicente FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.31060505753235135,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567398:combo_1x_gg",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Gil Vicente FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.278728133363961,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567398:combo_1x_3plus",
+      "fixtureId": 567398,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 5533,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567376,
+          "date": "2026-12-12T20:30:00Z",
+          "timestamp": 1797107400,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 567363,
+          "date": "2026-11-29T18:00:00Z",
+          "timestamp": 1795975200,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "away": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567346,
+          "date": "2026-11-02T20:15:00Z",
+          "timestamp": 1793650500,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "away": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "logo": "https://crests.football-data.org/5543.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567335,
+          "date": "2026-10-24T19:30:00Z",
+          "timestamp": 1792870200,
+          "leagueName": "Primeira Liga",
+          "round": 9,
+          "home": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "away": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567312,
+          "date": "2026-09-19T14:30:00Z",
+          "timestamp": 1789828200,
+          "leagueName": "Primeira Liga",
+          "round": 7,
+          "home": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "away": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 1,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 1
+      }
+    },
+    "away": {
+      "teamId": 712,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567375,
+          "date": "2026-12-11T20:15:00Z",
+          "timestamp": 1797020100,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 5527,
+            "name": "Académico de Viseu FC",
+            "logo": "https://crests.football-data.org/5527.png"
+          },
+          "away": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567372,
+          "date": "2026-12-05T20:30:00Z",
+          "timestamp": 1796502600,
+          "leagueName": "Primeira Liga",
+          "round": 13,
+          "home": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "away": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 567353,
+          "date": "2026-11-06T20:45:00Z",
+          "timestamp": 1793997900,
+          "leagueName": "Primeira Liga",
+          "round": 11,
+          "home": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "away": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567333,
+          "date": "2026-10-24T17:00:00Z",
+          "timestamp": 1792861200,
+          "leagueName": "Primeira Liga",
+          "round": 9,
+          "home": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "away": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567313,
+          "date": "2026-09-19T19:30:00Z",
+          "timestamp": 1789846200,
+          "leagueName": "Primeira Liga",
+          "round": 7,
+          "home": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "away": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.2,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 6,
+      "points": 24,
+      "played": 15,
+      "win": 7,
+      "draw": 3,
+      "lose": 5,
+      "goalsFor": 15,
+      "goalsAgainst": 14,
+      "goalsDiff": 1,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 7,
+      "points": 23,
+      "played": 15,
+      "win": 6,
+      "draw": 5,
+      "lose": 4,
+      "goalsFor": 17,
+      "goalsAgainst": 13,
+      "goalsDiff": 4,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

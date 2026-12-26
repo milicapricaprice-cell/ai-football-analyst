@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-25T23:53:54.318Z",
+  "updatedAt": "2026-12-26T05:49:12.489Z",
   "rawCount": 19,
   "fixtures": [
     {
@@ -962,7 +962,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1011,7 +1011,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1060,7 +1060,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1109,7 +1109,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1158,7 +1158,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1207,7 +1207,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1256,56 +1256,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-f29737c9b554",
-      "date": "2026-12-26T12:00:00.000Z",
-      "timestamp": 1798286400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:THA_1_thai-league-1",
-        "name": "Thai League 1",
-        "country": "Tajland",
-        "logo": null,
-        "flag": null,
-        "round": "15. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Port FC",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Uthai Thani",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1354,7 +1305,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1403,7 +1354,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1452,7 +1403,56 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-f29737c9b554",
+      "date": "2026-12-26T12:00:00.000Z",
+      "timestamp": 1798286400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:THA_1_thai-league-1",
+        "name": "Thai League 1",
+        "country": "Tajland",
+        "logo": null,
+        "flag": null,
+        "round": "15. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Port FC",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Uthai Thani",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1501,7 +1501,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1550,7 +1550,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1599,7 +1599,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1648,7 +1648,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1697,7 +1697,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1746,7 +1746,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1795,154 +1795,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-0419407aa1af",
-      "date": "2026-12-26T13:00:00.000Z",
-      "timestamp": 1798290000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Ebbsfleet",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Dag & Red",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-aad7043d63d2",
-      "date": "2026-12-26T13:00:00.000Z",
-      "timestamp": 1798290000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Folkestone",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Dover",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-40ba500bf6b4",
-      "date": "2026-12-26T13:00:00.000Z",
-      "timestamp": 1798290000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Maidstone",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Billericay",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1991,7 +1844,154 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-0419407aa1af",
+      "date": "2026-12-26T13:00:00.000Z",
+      "timestamp": 1798290000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Ebbsfleet",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Dag & Red",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-aad7043d63d2",
+      "date": "2026-12-26T13:00:00.000Z",
+      "timestamp": 1798290000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Folkestone",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Dover",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-40ba500bf6b4",
+      "date": "2026-12-26T13:00:00.000Z",
+      "timestamp": 1798290000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Maidstone",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Billericay",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2040,105 +2040,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-7b72935def7f",
-      "date": "2026-12-26T13:00:00.000Z",
-      "timestamp": 1798290000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Bishop's Stortford",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leighton Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-921fcbf6cb8c",
-      "date": "2026-12-26T13:00:00.000Z",
-      "timestamp": 1798290000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Needham Market",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leiston",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2187,7 +2089,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2236,7 +2138,105 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7b72935def7f",
+      "date": "2026-12-26T13:00:00.000Z",
+      "timestamp": 1798290000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Bishop's Stortford",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leighton Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-921fcbf6cb8c",
+      "date": "2026-12-26T13:00:00.000Z",
+      "timestamp": 1798290000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Needham Market",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leiston",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2285,7 +2285,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2334,7 +2334,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2383,7 +2383,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2432,7 +2432,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2481,7 +2481,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2579,7 +2579,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2628,7 +2628,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2677,7 +2677,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2726,7 +2726,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2775,7 +2775,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2824,7 +2824,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2873,301 +2873,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-8c2c74ecb5ad",
-      "date": "2026-12-26T14:30:00.000Z",
-      "timestamp": 1798295400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_1_cymru-premier",
-        "name": "Cymru Premier",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Caernarfon",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Airbus",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-06638095aa94",
-      "date": "2026-12-26T14:30:00.000Z",
-      "timestamp": 1798295400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_1_cymru-premier",
-        "name": "Cymru Premier",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Cambrian United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Cardiff Metropolitan",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-c5df316272c3",
-      "date": "2026-12-26T14:30:00.000Z",
-      "timestamp": 1798295400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_1_cymru-premier",
-        "name": "Cymru Premier",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Connahs Q.",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "TNS",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-f0d1ffa911c8",
-      "date": "2026-12-26T14:30:00.000Z",
-      "timestamp": 1798295400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_1_cymru-premier",
-        "name": "Cymru Premier",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Haverfordwest",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Ammanford",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-053699c05f3e",
-      "date": "2026-12-26T14:30:00.000Z",
-      "timestamp": 1798295400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_1_cymru-premier",
-        "name": "Cymru Premier",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Holywell",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Flint",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-f1de888a7e3b",
-      "date": "2026-12-26T14:30:00.000Z",
-      "timestamp": 1798295400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_1_cymru-premier",
-        "name": "Cymru Premier",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Llandudno",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Colwyn Bay",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -3216,7 +2922,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -3265,13 +2971,13 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-3b8de4077c60",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
+      "id": "omd-8c2c74ecb5ad",
+      "date": "2026-12-26T14:30:00.000Z",
+      "timestamp": 1798295400,
       "timezone": "UTC",
       "status": {
         "short": "NS",
@@ -3280,9 +2986,9 @@
         "extra": null
       },
       "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
+        "id": "omd:WAL_1_cymru-premier",
+        "name": "Cymru Premier",
+        "country": "Vels",
         "logo": null,
         "flag": null,
         "round": "21. kolo",
@@ -3291,13 +2997,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Bradford City",
+          "name": "Caernarfon",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Stockport County",
+          "name": "Airbus",
           "logo": null,
           "winner": null
         }
@@ -3314,13 +3020,13 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-4c10b6365d00",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
+      "id": "omd-06638095aa94",
+      "date": "2026-12-26T14:30:00.000Z",
+      "timestamp": 1798295400,
       "timezone": "UTC",
       "status": {
         "short": "NS",
@@ -3329,9 +3035,9 @@
         "extra": null
       },
       "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
+        "id": "omd:WAL_1_cymru-premier",
+        "name": "Cymru Premier",
+        "country": "Vels",
         "logo": null,
         "flag": null,
         "round": "21. kolo",
@@ -3340,13 +3046,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Burton Albion",
+          "name": "Cambrian United",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Sheffield Wednesday",
+          "name": "Cardiff Metropolitan",
           "logo": null,
           "winner": null
         }
@@ -3363,13 +3069,13 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-7d4a36357792",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
+      "id": "omd-c5df316272c3",
+      "date": "2026-12-26T14:30:00.000Z",
+      "timestamp": 1798295400,
       "timezone": "UTC",
       "status": {
         "short": "NS",
@@ -3378,9 +3084,9 @@
         "extra": null
       },
       "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
+        "id": "omd:WAL_1_cymru-premier",
+        "name": "Cymru Premier",
+        "country": "Vels",
         "logo": null,
         "flag": null,
         "round": "21. kolo",
@@ -3389,13 +3095,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Doncaster Rovers",
+          "name": "Connahs Q.",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Wigan Athletic",
+          "name": "TNS",
           "logo": null,
           "winner": null
         }
@@ -3412,13 +3118,13 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-87194fe00ce0",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
+      "id": "omd-f0d1ffa911c8",
+      "date": "2026-12-26T14:30:00.000Z",
+      "timestamp": 1798295400,
       "timezone": "UTC",
       "status": {
         "short": "NS",
@@ -3427,9 +3133,9 @@
         "extra": null
       },
       "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
+        "id": "omd:WAL_1_cymru-premier",
+        "name": "Cymru Premier",
+        "country": "Vels",
         "logo": null,
         "flag": null,
         "round": "21. kolo",
@@ -3438,13 +3144,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Huddersfield Town",
+          "name": "Haverfordwest",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Blackpool",
+          "name": "Ammanford",
           "logo": null,
           "winner": null
         }
@@ -3461,13 +3167,13 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-0621a6447c34",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
+      "id": "omd-053699c05f3e",
+      "date": "2026-12-26T14:30:00.000Z",
+      "timestamp": 1798295400,
       "timezone": "UTC",
       "status": {
         "short": "NS",
@@ -3476,9 +3182,9 @@
         "extra": null
       },
       "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
+        "id": "omd:WAL_1_cymru-premier",
+        "name": "Cymru Premier",
+        "country": "Vels",
         "logo": null,
         "flag": null,
         "round": "21. kolo",
@@ -3487,13 +3193,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Leicester City",
+          "name": "Holywell",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "AFC Wimbledon",
+          "name": "Flint",
           "logo": null,
           "winner": null
         }
@@ -3510,13 +3216,13 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-331a36f52db5",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
+      "id": "omd-f1de888a7e3b",
+      "date": "2026-12-26T14:30:00.000Z",
+      "timestamp": 1798295400,
       "timezone": "UTC",
       "status": {
         "short": "NS",
@@ -3525,9 +3231,9 @@
         "extra": null
       },
       "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
+        "id": "omd:WAL_1_cymru-premier",
+        "name": "Cymru Premier",
+        "country": "Vels",
         "logo": null,
         "flag": null,
         "round": "21. kolo",
@@ -3536,13 +3242,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Luton Town",
+          "name": "Llandudno",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Bromley",
+          "name": "Colwyn Bay",
           "logo": null,
           "winner": null
         }
@@ -3559,301 +3265,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-92152cb0b97a",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "MK Dons",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leyton Orient",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-09b970fb83ca",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Mansfield Town",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Barnsley",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-275f49c4a372",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Notts County",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Cambridge United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-a1c6313c8407",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Oxford United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Plymouth Argyle",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d7d5dcbdbb8b",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Peterborough United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Wycombe Wanderers",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-16eeb00ea49a",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Stevenage",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Reading",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -3902,7 +3314,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -3951,7 +3363,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4000,7 +3412,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4049,7 +3461,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4098,7 +3510,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4147,7 +3559,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4196,7 +3608,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4245,7 +3657,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4294,7 +3706,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4343,7 +3755,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4392,7 +3804,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4441,7 +3853,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4490,7 +3902,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4539,7 +3951,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4588,7 +4000,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4637,7 +4049,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4686,7 +4098,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4735,7 +4147,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4784,7 +4196,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4833,7 +4245,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4882,7 +4294,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4931,7 +4343,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -4980,7 +4392,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5029,7 +4441,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5078,7 +4490,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5127,7 +4539,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5176,7 +4588,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5225,7 +4637,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5274,7 +4686,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5323,7 +4735,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5372,7 +4784,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -5421,742 +4833,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-038adaab3e15",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Chelmsford",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Braintree",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-85e1aa2a8498",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Dorking",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Horsham FC",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-1ff9aa0dfea6",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Farnborough",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Farnham",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-03dbe638bdc9",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Salisbury",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Weston-super-Mare",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-1ad3828af701",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Slough",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Maidenhead",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-38578549ec25",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Tonbridge",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "AFC Totton",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-a95330c3fa25",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Truro",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Torquay",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-96c76fe1477d",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-south",
-        "name": "National League South",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Walton & Hersham",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Hampton & Richmond",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-eb330fbbfd36",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_2_championship",
-        "name": "Championship",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Dunfermline Athletic",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Raith Rovers",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-8c74a6b7d272",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_2_championship",
-        "name": "Championship",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Livingston",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Stenhousemuir",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d5662e808c85",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_2_championship",
-        "name": "Championship",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Partick Thistle",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Queen's Park",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-ee8cd2ae9e0d",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_1_premiership",
-        "name": "Scottish Premiership",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Celtic",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Motherwell",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-c7d971f2d498",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_1_premiership",
-        "name": "Scottish Premiership",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Dundee",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "St. Mirren",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d6c530f0d55d",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_1_premiership",
-        "name": "Scottish Premiership",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Falkirk",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Dundee United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-ac0ef749c611",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:SCO_1_premiership",
-        "name": "Scottish Premiership",
-        "country": "Škotska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "St. Johnstone",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Aberdeen",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6205,7 +4882,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6254,7 +4931,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6303,7 +4980,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6352,7 +5029,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6401,7 +5078,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6450,7 +5127,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6499,7 +5176,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6548,7 +5225,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6597,7 +5274,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6646,11 +5323,11 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-7575297ed3a3",
+      "id": "omd-3b8de4077c60",
       "date": "2026-12-26T15:00:00.000Z",
       "timestamp": 1798297200,
       "timezone": "UTC",
@@ -6661,24 +5338,24 @@
         "extra": null
       },
       "league": {
-        "id": "omd:SCO_4_league-two",
-        "name": "League Two",
-        "country": "Škotska",
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
         "logo": null,
         "flag": null,
-        "round": "19. kolo",
+        "round": "21. kolo",
         "season": "2026/27"
       },
       "teams": {
         "home": {
           "id": null,
-          "name": "Dumbarton",
+          "name": "Bradford City",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Clyde",
+          "name": "Stockport County",
           "logo": null,
           "winner": null
         }
@@ -6695,11 +5372,11 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-31dfeedf38a4",
+      "id": "omd-4c10b6365d00",
       "date": "2026-12-26T15:00:00.000Z",
       "timestamp": 1798297200,
       "timezone": "UTC",
@@ -6710,24 +5387,24 @@
         "extra": null
       },
       "league": {
-        "id": "omd:SCO_4_league-two",
-        "name": "League Two",
-        "country": "Škotska",
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
         "logo": null,
         "flag": null,
-        "round": "19. kolo",
+        "round": "21. kolo",
         "season": "2026/27"
       },
       "teams": {
         "home": {
           "id": null,
-          "name": "Kelty Hearts",
+          "name": "Burton Albion",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Stirling",
+          "name": "Sheffield Wednesday",
           "logo": null,
           "winner": null
         }
@@ -6744,11 +5421,11 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
-      "id": "omd-6ee6661d6682",
+      "id": "omd-7d4a36357792",
       "date": "2026-12-26T15:00:00.000Z",
       "timestamp": 1798297200,
       "timezone": "UTC",
@@ -6759,24 +5436,24 @@
         "extra": null
       },
       "league": {
-        "id": "omd:SCO_4_league-two",
-        "name": "League Two",
-        "country": "Škotska",
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
         "logo": null,
         "flag": null,
-        "round": "19. kolo",
+        "round": "21. kolo",
         "season": "2026/27"
       },
       "teams": {
         "home": {
           "id": null,
-          "name": "Spartans",
+          "name": "Doncaster Rovers",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Edinburgh City",
+          "name": "Wigan Athletic",
           "logo": null,
           "winner": null
         }
@@ -6793,7 +5470,1183 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-87194fe00ce0",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Huddersfield Town",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Blackpool",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-0621a6447c34",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Leicester City",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "AFC Wimbledon",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-331a36f52db5",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Luton Town",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Bromley",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-92152cb0b97a",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "MK Dons",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leyton Orient",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-09b970fb83ca",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Mansfield Town",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Barnsley",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-275f49c4a372",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Notts County",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Cambridge United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-a1c6313c8407",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Oxford United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Plymouth Argyle",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d7d5dcbdbb8b",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Peterborough United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Wycombe Wanderers",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-16eeb00ea49a",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Stevenage",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Reading",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-ee8cd2ae9e0d",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_1_premiership",
+        "name": "Scottish Premiership",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Celtic",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Motherwell",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-c7d971f2d498",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_1_premiership",
+        "name": "Scottish Premiership",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Dundee",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "St. Mirren",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d6c530f0d55d",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_1_premiership",
+        "name": "Scottish Premiership",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Falkirk",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Dundee United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-ac0ef749c611",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_1_premiership",
+        "name": "Scottish Premiership",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "St. Johnstone",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Aberdeen",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-038adaab3e15",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Chelmsford",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Braintree",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-85e1aa2a8498",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Dorking",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Horsham FC",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-1ff9aa0dfea6",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Farnborough",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Farnham",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-03dbe638bdc9",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Salisbury",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Weston-super-Mare",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-1ad3828af701",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Slough",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Maidenhead",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-38578549ec25",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Tonbridge",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "AFC Totton",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-a95330c3fa25",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Truro",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Torquay",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-96c76fe1477d",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-south",
+        "name": "National League South",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Walton & Hersham",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Hampton & Richmond",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-eb330fbbfd36",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_2_championship",
+        "name": "Championship",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Dunfermline Athletic",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Raith Rovers",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-8c74a6b7d272",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_2_championship",
+        "name": "Championship",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Livingston",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Stenhousemuir",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d5662e808c85",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_2_championship",
+        "name": "Championship",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Partick Thistle",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Queen's Park",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6842,7 +6695,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6891,7 +6744,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6940,7 +6793,154 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7575297ed3a3",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_4_league-two",
+        "name": "League Two",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Dumbarton",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Clyde",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-31dfeedf38a4",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_4_league-two",
+        "name": "League Two",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Kelty Hearts",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Stirling",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-6ee6661d6682",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:SCO_4_league-two",
+        "name": "League Two",
+        "country": "Škotska",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Spartans",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Edinburgh City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -6989,350 +6989,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-3a2148fc77aa",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Bury Town",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Peterborough Sports",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-623b8e73d5c4",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Kettering",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Banbury",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-fd2959534ecb",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Racing Club Warwick",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leamington",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d1958dc52463",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Redditch",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Alvechurch",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-c190ac32a455",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Rushall",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Stratford",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d8436511d399",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "39. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Stamford",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Anstey Nomads",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-a6d124b108b9",
-      "date": "2026-12-26T15:00:00.000Z",
-      "timestamp": 1798297200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_southern-league-premier-central",
-        "name": "Southern League Premier Central",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "25. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Stourbridge",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Bromsgrove",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7381,7 +7038,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7430,7 +7087,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7479,7 +7136,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7528,7 +7185,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7577,7 +7234,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7626,7 +7283,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7675,7 +7332,350 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-3a2148fc77aa",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Bury Town",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Peterborough Sports",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-623b8e73d5c4",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Kettering",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Banbury",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-fd2959534ecb",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Racing Club Warwick",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leamington",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d1958dc52463",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Redditch",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Alvechurch",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-c190ac32a455",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Rushall",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Stratford",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d8436511d399",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "39. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Stamford",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Anstey Nomads",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-a6d124b108b9",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_southern-league-premier-central",
+        "name": "Southern League Premier Central",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "25. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Stourbridge",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Bromsgrove",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7724,7 +7724,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7773,7 +7773,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7822,7 +7822,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7871,7 +7871,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7920,7 +7920,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -7969,7 +7969,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8018,7 +8018,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8067,7 +8067,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8116,7 +8116,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8165,7 +8165,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8214,7 +8214,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8263,7 +8263,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8312,7 +8312,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8361,7 +8361,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8410,7 +8410,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8459,7 +8459,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -8508,7 +8508,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     }
   ],

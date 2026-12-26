@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567394,
+  "generatedAt": "2026-12-26T05:41:17.251Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567394,
+    "date": "2026-12-28T20:45:00Z",
+    "timestamp": 1798490700,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 503,
+        "name": "FC Porto",
+        "logo": "https://crests.football-data.org/503.png",
+        "winner": null
+      },
+      "away": {
+        "id": 5529,
+        "name": "CD Nacional",
+        "logo": "https://crests.football-data.org/5529.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 2,
+    "lambdaAway": 0.9,
+    "lambdaTotal": 2.9,
+    "homeGoalsFor": 2.6,
+    "homeGoalsAgainst": 0.8,
+    "awayGoalsFor": 1,
+    "awayGoalsAgainst": 1.4,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.6298044271531463,
+    "draw": 0.20862633221023735,
+    "awayWin": 0.16156092895852853,
+    "gg": 0.5131182770791954,
+    "noGoal": 0.48688172292080456,
+    "over3": 0.5540368014428193,
+    "under3": 0.4459631985571807,
+    "over2": 0.7854094417800117,
+    "under2": 0.2145905582199883,
+    "home1Plus": 0.8646647167633873,
+    "home2Plus": 0.5939941502901619,
+    "homeUnder2": 0.4060058497098381,
+    "away1Plus": 0.5934303402594009,
+    "away2Plus": 0.22751764649286166,
+    "awayUnder2": 0.7724823535071383,
+    "htHome": 0.48424943557638694,
+    "htDraw": 0.3526127983822754,
+    "htAway": 0.16313775599102856,
+    "htOver1": 0.7654297119062023,
+    "htUnder1": 0.23457028809379765
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.11004644011281446
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.11004644011281446
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.11004644011281446
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.09904179610153303
+      }
+    ],
+    "expectedGoals": {
+      "home": 2,
+      "away": 0.9,
+      "total": 2.9
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "FC Porto pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.6298044271531463,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567394:1x2",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5131182770791954,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "567394:gg",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5540368014428193,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "567394:3plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7854094417800117,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567394:2plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "FC Porto daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8646647167633873,
+      "confidence": "high",
+      "reason": "λ domaćina = 2.00.",
+      "id": "567394:home_1plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "FC Porto daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5939941502901619,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567394:home_2plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "CD Nacional daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4065696597405991,
+      "confidence": "low",
+      "reason": "λ gosta = 0.90.",
+      "id": "567394:away_1plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "CD Nacional daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7724823535071383,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567394:away_2plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "FC Porto vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.48424943557638694,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567394:ht_1x2",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7654297119062023,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567394:ht_1plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "FC Porto ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.4645214961489632,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567394:combo_1x_3plus",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "FC Porto ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.43021414669474095,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567394:combo_1x_gg",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "FC Porto pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3231641625576721,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "567394:combo_home_gg",
+      "fixtureId": 567394,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 503,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567382,
+          "date": "2026-12-13T20:30:00Z",
+          "timestamp": 1797193800,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "logo": "https://crests.football-data.org/9136.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567358,
+          "date": "2026-11-29T20:30:00Z",
+          "timestamp": 1795984200,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 575392,
+          "date": "2026-11-04T20:00:00Z",
+          "timestamp": 1793822400,
+          "leagueName": "UEFA Champions League",
+          "round": 4,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 113,
+            "name": "SSC Napoli",
+            "logo": "https://crests.football-data.org/113.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567338,
+          "date": "2026-10-31T20:30:00Z",
+          "timestamp": 1793478600,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 575365,
+          "date": "2026-10-20T19:00:00Z",
+          "timestamp": 1792522800,
+          "leagueName": "UEFA Champions League",
+          "round": 3,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 674,
+            "name": "PSV",
+            "logo": "https://crests.football-data.org/674.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.6,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 2.4
+      }
+    },
+    "away": {
+      "teamId": 5529,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567377,
+          "date": "2026-12-13T15:30:00Z",
+          "timestamp": 1797175800,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567361,
+          "date": "2026-11-27T20:15:00Z",
+          "timestamp": 1795810500,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567341,
+          "date": "2026-11-01T15:30:00Z",
+          "timestamp": 1793547000,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567328,
+          "date": "2026-10-11T14:30:00Z",
+          "timestamp": 1791729000,
+          "leagueName": "Primeira Liga",
+          "round": 8,
+          "home": {
+            "id": 496,
+            "name": "Rio Ave FC",
+            "logo": "https://crests.football-data.org/496.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 567298,
+          "date": "2026-09-05T19:30:00Z",
+          "timestamp": 1788636600,
+          "leagueName": "Primeira Liga",
+          "round": 5,
+          "home": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 1,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 1.2
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 1,
+      "points": 43,
+      "played": 15,
+      "win": 14,
+      "draw": 1,
+      "lose": 0,
+      "goalsFor": 38,
+      "goalsAgainst": 12,
+      "goalsDiff": 26,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 11,
+      "points": 17,
+      "played": 15,
+      "win": 5,
+      "draw": 2,
+      "lose": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 25,
+      "goalsDiff": -10,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

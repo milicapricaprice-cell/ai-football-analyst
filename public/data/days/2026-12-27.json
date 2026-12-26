@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-25T23:53:54.318Z",
+  "updatedAt": "2026-12-26T05:49:12.489Z",
   "rawCount": 4,
   "fixtures": [
     {
@@ -98,7 +98,7 @@
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "limit"
+      "analysisStatus": "ready"
     },
     {
       "id": 560704,
@@ -146,7 +146,7 @@
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "limit"
+      "analysisStatus": "ready"
     },
     {
       "id": 567395,
@@ -194,7 +194,7 @@
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "limit"
+      "analysisStatus": "ready"
     },
     {
       "id": "omd-1092c37d9f7b",
@@ -242,7 +242,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -291,7 +291,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -340,7 +340,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -389,7 +389,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -438,7 +438,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -487,7 +487,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -536,7 +536,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -585,7 +585,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -634,7 +634,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -683,56 +683,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-7360ea9858ae",
-      "date": "2026-12-27T12:00:00.000Z",
-      "timestamp": 1798372800,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:THA_1_thai-league-1",
-        "name": "Thai League 1",
-        "country": "Tajland",
-        "logo": null,
-        "flag": null,
-        "round": "15. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Pathum United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Lamphun Warrior",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -781,7 +732,56 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7360ea9858ae",
+      "date": "2026-12-27T12:00:00.000Z",
+      "timestamp": 1798372800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:THA_1_thai-league-1",
+        "name": "Thai League 1",
+        "country": "Tajland",
+        "logo": null,
+        "flag": null,
+        "round": "15. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Pathum United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Lamphun Warrior",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -830,56 +830,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-073b14db52fc",
-      "date": "2026-12-27T14:00:00.000Z",
-      "timestamp": 1798380000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_3_cymru-south",
-        "name": "Cymru South",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "19. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Caerphilly",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Trethomas Bluebirds",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -928,7 +879,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -977,7 +928,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1026,7 +977,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1075,7 +1026,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1124,7 +1075,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1173,7 +1124,56 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-073b14db52fc",
+      "date": "2026-12-27T14:00:00.000Z",
+      "timestamp": 1798380000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:WAL_3_cymru-south",
+        "name": "Cymru South",
+        "country": "Vels",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Caerphilly",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Trethomas Bluebirds",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1222,7 +1222,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1271,7 +1271,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1320,7 +1320,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1369,7 +1369,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1418,7 +1418,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1467,7 +1467,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1516,7 +1516,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1565,7 +1565,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1614,7 +1614,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1663,7 +1663,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1712,7 +1712,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1761,7 +1761,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1810,7 +1810,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -1859,105 +1859,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-8783379710c6",
-      "date": "2026-12-27T18:00:00.000Z",
-      "timestamp": 1798394400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:MAR_1_botola-pro",
-        "name": "Botola Pro",
-        "country": "Maroko",
-        "logo": null,
-        "flag": null,
-        "round": "12. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Widad Temara",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "IR Tanger",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-7002ac92b97a",
-      "date": "2026-12-27T18:00:00.000Z",
-      "timestamp": 1798394400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:MAR_1_botola-pro",
-        "name": "Botola Pro",
-        "country": "Maroko",
-        "logo": null,
-        "flag": null,
-        "round": "12. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wydad AC",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Hassania Agadir",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2006,7 +1908,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2055,7 +1957,105 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-8783379710c6",
+      "date": "2026-12-27T18:00:00.000Z",
+      "timestamp": 1798394400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:MAR_1_botola-pro",
+        "name": "Botola Pro",
+        "country": "Maroko",
+        "logo": null,
+        "flag": null,
+        "round": "12. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Widad Temara",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "IR Tanger",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7002ac92b97a",
+      "date": "2026-12-27T18:00:00.000Z",
+      "timestamp": 1798394400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:MAR_1_botola-pro",
+        "name": "Botola Pro",
+        "country": "Maroko",
+        "logo": null,
+        "flag": null,
+        "round": "12. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wydad AC",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Hassania Agadir",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2104,7 +2104,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2153,7 +2153,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2202,7 +2202,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -2251,7 +2251,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     }
   ],
@@ -2260,6 +2260,21 @@
       "fixtureId": 560706,
       "status": "ready",
       "top": 0.6791528011378659
+    },
+    {
+      "fixtureId": 560703,
+      "status": "ready",
+      "top": 0.6791528011378659
+    },
+    {
+      "fixtureId": 560704,
+      "status": "ready",
+      "top": 0.5768099188731565
+    },
+    {
+      "fixtureId": 567395,
+      "status": "ready",
+      "top": 0.5540368014428193
     }
   ],
   "openMatchdayCount": 42

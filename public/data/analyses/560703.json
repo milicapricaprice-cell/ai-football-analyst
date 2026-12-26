@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560703,
+  "generatedAt": "2026-12-26T05:41:17.251Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560703,
+    "date": "2026-12-27T16:30:00Z",
+    "timestamp": 1798389000,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 17,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "logo": "https://crests.football-data.org/66.png",
+        "winner": null
+      },
+      "away": {
+        "id": 351,
+        "name": "Nottingham Forest FC",
+        "logo": "https://crests.football-data.org/351.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.9000000000000001,
+    "lambdaAway": 1.6,
+    "lambdaTotal": 3.5,
+    "homeGoalsFor": 2.2,
+    "homeGoalsAgainst": 2.4,
+    "awayGoalsFor": 0.8,
+    "awayGoalsAgainst": 1.6,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.45112947457860547,
+    "draw": 0.22040255456639302,
+    "awayWin": 0.32846177325585957,
+    "gg": 0.678732246205028,
+    "noGoal": 0.32126775379497197,
+    "over3": 0.6791528011378659,
+    "under3": 0.3208471988621341,
+    "over2": 0.8641117745995668,
+    "under2": 0.13588822540043322,
+    "home1Plus": 0.8504313807773649,
+    "home2Plus": 0.5662510042543584,
+    "homeUnder2": 0.43374899574564163,
+    "away1Plus": 0.7981034820053446,
+    "away2Plus": 0.47506905321389603,
+    "awayUnder2": 0.524930946786104,
+    "htHome": 0.3748277284191742,
+    "htDraw": 0.33315783478611416,
+    "htAway": 0.2920144297777111,
+    "htOver1": 0.8262260565495549,
+    "htUnder1": 0.17377394345044506
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.09180004560384823
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.09180004560384823
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.08721004332365581
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "prob": 0.07344003648307859
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.9000000000000001,
+      "away": 1.6,
+      "total": 3.5
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Manchester United FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.45112947457860547,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560703:1x2",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.678732246205028,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "560703:gg",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.6791528011378659,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "560703:3plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8641117745995668,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "560703:2plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Manchester United FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8504313807773649,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.90.",
+      "id": "560703:home_1plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Manchester United FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5662510042543584,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560703:home_2plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Nottingham Forest FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7981034820053446,
+      "confidence": "high",
+      "reason": "λ gosta = 1.60.",
+      "id": "560703:away_1plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Nottingham Forest FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.524930946786104,
+      "confidence": "low",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560703:away_2plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Manchester United FC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.3748277284191742,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560703:ht_1x2",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8262260565495549,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560703:ht_1plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Manchester United FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.45607285864762076,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560703:combo_1x_3plus",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Manchester United FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4557904425402052,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560703:combo_1x_gg",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Nottingham Forest FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3725319180846104,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560703:combo_x2_gg",
+      "fixtureId": 560703,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 66,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 575420,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "UEFA Champions League",
+          "round": 6,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "id": 721,
+            "name": "RB Leipzig",
+            "logo": "https://crests.football-data.org/721.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560673,
+          "date": "2026-12-05T16:35:00Z",
+          "timestamp": 1796488500,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "logo": "https://crests.football-data.org/1076.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560655,
+          "date": "2026-11-28T15:00:00Z",
+          "timestamp": 1795878000,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "id": 402,
+            "name": "Brentford FC",
+            "logo": "https://crests.football-data.org/402.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 560639,
+          "date": "2026-11-08T16:30:00Z",
+          "timestamp": 1794155400,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "logo": "https://crests.football-data.org/58.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 575383,
+          "date": "2026-11-03T20:00:00Z",
+          "timestamp": 1793736000,
+          "leagueName": "UEFA Champions League",
+          "round": 4,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "id": 100,
+            "name": "AS Roma",
+            "logo": "https://crests.football-data.org/100.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.2,
+        "goalsAgainst": 2.4,
+        "pointsPerGame": 1.6
+      }
+    },
+    "away": {
+      "teamId": 351,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560682,
+          "date": "2026-12-13T14:00:00Z",
+          "timestamp": 1797170400,
+          "leagueName": "Premier League",
+          "round": 15,
+          "home": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "away": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560664,
+          "date": "2026-12-02T19:30:00Z",
+          "timestamp": 1796239800,
+          "leagueName": "Premier League",
+          "round": 13,
+          "home": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "away": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560647,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Premier League",
+          "round": 11,
+          "home": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "away": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560630,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Premier League",
+          "round": 9,
+          "home": {
+            "id": 402,
+            "name": "Brentford FC",
+            "logo": "https://crests.football-data.org/402.png"
+          },
+          "away": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560620,
+          "date": "2026-10-23T19:00:00Z",
+          "timestamp": 1792782000,
+          "leagueName": "Premier League",
+          "round": 8,
+          "home": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "logo": "https://crests.football-data.org/349.png"
+          },
+          "away": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 1.6,
+        "pointsPerGame": 0.6
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 20,
+      "points": 11,
+      "played": 16,
+      "win": 2,
+      "draw": 5,
+      "lose": 9,
+      "goalsFor": 21,
+      "goalsAgainst": 35,
+      "goalsDiff": -14,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 13,
+      "points": 18,
+      "played": 16,
+      "win": 4,
+      "draw": 6,
+      "lose": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 21,
+      "goalsDiff": -4,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

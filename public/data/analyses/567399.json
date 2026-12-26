@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567399,
+  "generatedAt": "2026-12-26T05:41:17.251Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567399,
+    "date": "2026-12-28T18:00:00Z",
+    "timestamp": 1798480800,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 5575,
+        "name": "CS Marítimo",
+        "logo": "https://crests.football-data.org/5575.png",
+        "winner": null
+      },
+      "away": {
+        "id": 5613,
+        "name": "Sporting Clube de Braga",
+        "logo": "https://crests.football-data.org/5613.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 0.8,
+    "lambdaAway": 1.5,
+    "lambdaTotal": 2.3,
+    "homeGoalsFor": 0.6,
+    "homeGoalsAgainst": 2.2,
+    "awayGoalsFor": 0.8,
+    "awayGoalsAgainst": 1,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.19998048807020596,
+    "draw": 0.26185391289739474,
+    "awayWin": 0.5381650462435573,
+    "gg": 0.42779971945715234,
+    "noGoal": 0.5722002805428477,
+    "over3": 0.40396117406793175,
+    "under3": 0.5960388259320683,
+    "over2": 0.6691458157147476,
+    "under2": 0.3308541842852524,
+    "home1Plus": 0.5506710358827784,
+    "home2Plus": 0.1912078645890012,
+    "homeUnder2": 0.8087921354109988,
+    "away1Plus": 0.7768698398515702,
+    "away2Plus": 0.44217459962892547,
+    "awayUnder2": 0.5578254003710745,
+    "htHome": 0.17861529481784041,
+    "htDraw": 0.4189941116658658,
+    "htAway": 0.40239059298262253,
+    "htOver1": 0.6833632306209467,
+    "htUnder1": 0.3166367693790533
+  },
+  "prediction": {
+    "score": {
+      "home": 0,
+      "away": 1,
+      "prob": 0.1503882655842056
+    },
+    "topScores": [
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.1503882655842056
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.12031061246736448
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "prob": 0.11279119918815418
+      }
+    ],
+    "expectedGoals": {
+      "home": 0.8,
+      "away": 1.5,
+      "total": 2.3
+    },
+    "flow": {
+      "headline": "Gost favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Gost favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Sporting Clube de Braga pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.5381650462435573,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567399:1x2",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.5722002805428477,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "567399:gg",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.5960388259320683,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "567399:3plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.6691458157147476,
+      "confidence": "medium",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567399:2plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "CS Marítimo daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.44932896411722156,
+      "confidence": "low",
+      "reason": "λ domaćina = 0.80.",
+      "id": "567399:home_1plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "CS Marítimo daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.8087921354109988,
+      "confidence": "high",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567399:home_2plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Sporting Clube de Braga daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ gosta = 1.50.",
+      "id": "567399:away_1plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Sporting Clube de Braga daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567399:away_2plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.4189941116658658,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567399:ht_1x2",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6833632306209467,
+      "confidence": "medium",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567399:ht_1plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Sporting Clube de Braga ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3422478862809023,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "567399:combo_x2_gg",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "CS Marítimo ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.19757262716960158,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567399:combo_1x_gg",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "CS Marítimo ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.18656316683983193,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567399:combo_1x_3plus",
+      "fixtureId": 567399,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 5575,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567374,
+          "date": "2026-12-12T18:00:00Z",
+          "timestamp": 1797098400,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "away": {
+            "id": 496,
+            "name": "Rio Ave FC",
+            "logo": "https://crests.football-data.org/496.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567361,
+          "date": "2026-11-27T20:15:00Z",
+          "timestamp": 1795810500,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567340,
+          "date": "2026-11-01T18:00:00Z",
+          "timestamp": 1793556000,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "away": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567323,
+          "date": "2026-10-10T17:00:00Z",
+          "timestamp": 1791651600,
+          "leagueName": "Primeira Liga",
+          "round": 8,
+          "home": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "away": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567293,
+          "date": "2026-09-05T17:00:00Z",
+          "timestamp": 1788627600,
+          "leagueName": "Primeira Liga",
+          "round": 5,
+          "home": {
+            "id": 5575,
+            "name": "CS Marítimo",
+            "logo": "https://crests.football-data.org/5575.png"
+          },
+          "away": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.6,
+        "goalsAgainst": 2.2,
+        "pointsPerGame": 0
+      }
+    },
+    "away": {
+      "teamId": 5613,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567381,
+          "date": "2026-12-14T20:15:00Z",
+          "timestamp": 1797279300,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 567359,
+          "date": "2026-11-30T20:15:00Z",
+          "timestamp": 1796069700,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567354,
+          "date": "2026-11-08T20:30:00Z",
+          "timestamp": 1794169800,
+          "leagueName": "Primeira Liga",
+          "round": 11,
+          "home": {
+            "id": 496,
+            "name": "Rio Ave FC",
+            "logo": "https://crests.football-data.org/496.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567334,
+          "date": "2026-10-25T18:00:00Z",
+          "timestamp": 1792951200,
+          "leagueName": "Primeira Liga",
+          "round": 9,
+          "home": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567314,
+          "date": "2026-09-20T17:00:00Z",
+          "timestamp": 1789923600,
+          "leagueName": "Primeira Liga",
+          "round": 7,
+          "home": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 1,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 17,
+      "points": 9,
+      "played": 14,
+      "win": 2,
+      "draw": 3,
+      "lose": 9,
+      "goalsFor": 14,
+      "goalsAgainst": 29,
+      "goalsDiff": -15,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 5,
+      "points": 24,
+      "played": 15,
+      "win": 7,
+      "draw": 3,
+      "lose": 5,
+      "goalsFor": 22,
+      "goalsAgainst": 19,
+      "goalsDiff": 3,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

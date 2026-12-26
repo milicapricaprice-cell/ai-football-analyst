@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T23:53:54.318Z",
+  "updatedAt": "2026-12-26T05:49:12.489Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -50,7 +50,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -99,7 +99,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -148,7 +148,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -197,7 +197,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -246,7 +246,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -295,56 +295,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-564efe6375b4",
-      "date": "2026-12-25T15:00:00.000Z",
-      "timestamp": 1798210800,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:GHA_1_premier-league",
-        "name": "Premier League",
-        "country": "Gana",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Port City",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Swedru All Blacks",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -393,7 +344,56 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-564efe6375b4",
+      "date": "2026-12-25T15:00:00.000Z",
+      "timestamp": 1798210800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:GHA_1_premier-league",
+        "name": "Premier League",
+        "country": "Gana",
+        "logo": null,
+        "flag": null,
+        "round": "16. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Port City",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Swedru All Blacks",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -442,7 +442,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -491,7 +491,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -540,7 +540,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -589,7 +589,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     },
     {
@@ -638,7 +638,7 @@
       },
       "venue": null,
       "group": "ostalo",
-      "analysisStatus": "limit",
+      "analysisStatus": "no_coverage",
       "source": "open-matchday"
     }
   ],
