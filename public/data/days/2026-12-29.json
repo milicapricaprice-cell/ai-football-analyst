@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-26T05:49:12.489Z",
+  "updatedAt": "2026-12-26T12:52:32.906Z",
   "rawCount": 17,
   "fixtures": [
     {
@@ -1801,6 +1801,545 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-5fee11d246f3",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "AFC Wimbledon",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Luton Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-8b46ab34802e",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Barnsley",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Burton Albion",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-11ee3ae50921",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Blackpool",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Bradford City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d00f5c166073",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Bromley",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Oxford United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-33df090f1288",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Cambridge United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Doncaster Rovers",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d49d08b9b9da",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Leyton Orient",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leicester City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-56051db483d9",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Plymouth Argyle",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "MK Dons",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-9aa36ff79141",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Sheffield Wednesday",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Mansfield Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-9be6ed06ae4d",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Stockport County",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Huddersfield Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-696d64c44b33",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wigan Athletic",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Notts County",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-1b4055a49f17",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "22. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wycombe Wanderers",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Stevenage",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-f86f9c885c37",
       "date": "2026-12-29T19:45:00.000Z",
       "timestamp": 1798573500,
@@ -2565,545 +3104,6 @@
         "away": {
           "id": null,
           "name": "Alfreton",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-5fee11d246f3",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "AFC Wimbledon",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Luton Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-8b46ab34802e",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Barnsley",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Burton Albion",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-11ee3ae50921",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Blackpool",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Bradford City",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d00f5c166073",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Bromley",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Oxford United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-33df090f1288",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Cambridge United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Doncaster Rovers",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d49d08b9b9da",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Leyton Orient",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leicester City",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-56051db483d9",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Plymouth Argyle",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "MK Dons",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-9aa36ff79141",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Sheffield Wednesday",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Mansfield Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-9be6ed06ae4d",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Stockport County",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Huddersfield Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-696d64c44b33",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wigan Athletic",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Notts County",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-1b4055a49f17",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "22. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wycombe Wanderers",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Stevenage",
           "logo": null,
           "winner": null
         }

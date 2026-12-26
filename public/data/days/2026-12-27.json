@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-26T05:49:12.489Z",
+  "updatedAt": "2026-12-26T12:52:32.906Z",
   "rawCount": 4,
   "fixtures": [
     {
@@ -834,6 +834,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-073b14db52fc",
+      "date": "2026-12-27T14:00:00.000Z",
+      "timestamp": 1798380000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:WAL_3_cymru-south",
+        "name": "Cymru South",
+        "country": "Vels",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Caerphilly",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Trethomas Bluebirds",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-30e738f3b8f3",
       "date": "2026-12-27T14:00:00.000Z",
       "timestamp": 1798380000,
@@ -1108,55 +1157,6 @@
         "away": {
           "id": null,
           "name": "Benevento",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-073b14db52fc",
-      "date": "2026-12-27T14:00:00.000Z",
-      "timestamp": 1798380000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:WAL_3_cymru-south",
-        "name": "Cymru South",
-        "country": "Vels",
-        "logo": null,
-        "flag": null,
-        "round": "19. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Caerphilly",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Trethomas Bluebirds",
           "logo": null,
           "winner": null
         }
