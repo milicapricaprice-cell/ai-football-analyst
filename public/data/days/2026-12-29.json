@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-26T18:48:09.662Z",
+  "updatedAt": "2026-12-26T23:36:10.922Z",
   "rawCount": 17,
   "fixtures": [
     {
@@ -1556,55 +1556,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-68db8f8326b4",
-      "date": "2026-12-29T18:00:00.000Z",
-      "timestamp": 1798567200,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ISR_1_premier-league",
-        "name": "Premier League",
-        "country": "Izrael",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Beitar Jerusalem",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Sakhnin",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-74ab3e198555",
       "date": "2026-12-29T18:00:00.000Z",
       "timestamp": 1798567200,
@@ -1683,6 +1634,55 @@
         "away": {
           "id": null,
           "name": "Smouha",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-68db8f8326b4",
+      "date": "2026-12-29T18:00:00.000Z",
+      "timestamp": 1798567200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ISR_1_premier-league",
+        "name": "Premier League",
+        "country": "Izrael",
+        "logo": null,
+        "flag": null,
+        "round": "16. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Beitar Jerusalem",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Sakhnin",
           "logo": null,
           "winner": null
         }
@@ -2389,6 +2389,104 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-322317b6a825",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_5_national-league",
+        "name": "National League",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Boston United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Harrogate Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-425f3ba6675d",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_5_national-league",
+        "name": "National League",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wealdstone",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Eastleigh",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-5fee11d246f3",
       "date": "2026-12-29T19:45:00.000Z",
       "timestamp": 1798573500,
@@ -3006,104 +3104,6 @@
         "away": {
           "id": null,
           "name": "Alfreton",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-322317b6a825",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_5_national-league",
-        "name": "National League",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Boston United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Harrogate Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-425f3ba6675d",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_5_national-league",
-        "name": "National League",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wealdstone",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Eastleigh",
           "logo": null,
           "winner": null
         }
