@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "updatedAt": "2026-12-27T05:31:02.132Z",
+  "updatedAt": "2026-12-27T13:03:02.085Z",
   "rawCount": 19,
   "fixtures": [
     {
@@ -1029,6 +1029,55 @@
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "ready"
+    },
+    {
+      "id": "omd-10a87b6e54d9",
+      "date": "2026-12-26T15:00:00.000Z",
+      "timestamp": 1798297200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_5_national-league",
+        "name": "National League",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Barrow",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "AFC Fylde",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
     }
   ],
   "analyses": [
@@ -1127,5 +1176,6 @@
       "status": "ready",
       "top": 0.5305463165333173
     }
-  ]
+  ],
+  "openMatchdayCount": 1
 }
