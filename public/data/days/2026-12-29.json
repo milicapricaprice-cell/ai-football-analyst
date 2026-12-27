@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-27T13:03:02.085Z",
+  "updatedAt": "2026-12-27T18:49:10.475Z",
   "rawCount": 17,
   "fixtures": [
     {
@@ -2389,6 +2389,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-661331453f11",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-north",
+        "name": "National League North",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "24. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "South Shields",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Darlington",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-51c1957d7be9",
       "date": "2026-12-29T19:45:00.000Z",
       "timestamp": 1798573500,
@@ -3124,55 +3173,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-661331453f11",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-north",
-        "name": "National League North",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "24. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "South Shields",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Darlington",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-f018fbea05ba",
       "date": "2026-12-29T20:00:00.000Z",
       "timestamp": 1798574400,
@@ -3239,6 +3239,16 @@
       "top": 0.5768099188731565
     },
     {
+      "fixtureId": 567393,
+      "status": "ready",
+      "top": 0.5768099188731565
+    },
+    {
+      "fixtureId": 567397,
+      "status": "ready",
+      "top": 0.4561868841166705
+    },
+    {
       "fixtureId": 562044,
       "status": "ready",
       "top": 0.5305463165333173
@@ -3262,16 +3272,6 @@
       "fixtureId": 562040,
       "status": "ready",
       "top": 0.3233235838169365
-    },
-    {
-      "fixtureId": 567393,
-      "status": "ready",
-      "top": 0.5768099188731565
-    },
-    {
-      "fixtureId": 567397,
-      "status": "ready",
-      "top": 0.4561868841166705
     }
   ],
   "openMatchdayCount": 49
