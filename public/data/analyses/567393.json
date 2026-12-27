@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567393,
+  "generatedAt": "2026-12-27T05:31:02.132Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567393,
+    "date": "2026-12-29T18:45:00Z",
+    "timestamp": 1798569900,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 6618,
+        "name": "Casa Pia AC",
+        "logo": "https://crests.football-data.org/6618.png",
+        "winner": null
+      },
+      "away": {
+        "id": 5531,
+        "name": "FC Famalicão",
+        "logo": "https://crests.football-data.org/5531.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.1,
+    "lambdaAway": 1.9,
+    "lambdaTotal": 3,
+    "homeGoalsFor": 0.4,
+    "homeGoalsAgainst": 1.8,
+    "awayGoalsFor": 2,
+    "awayGoalsAgainst": 1.8,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.21707044839424153,
+    "draw": 0.22263184496132368,
+    "awayWin": 0.5602925077759667,
+    "gg": 0.5673473654471494,
+    "noGoal": 0.43265263455285063,
+    "over3": 0.5768099188731565,
+    "under3": 0.42319008112684353,
+    "over2": 0.8008517265285442,
+    "under2": 0.1991482734714558,
+    "home1Plus": 0.6671289163019205,
+    "home2Plus": 0.30097072423403304,
+    "homeUnder2": 0.699029275765967,
+    "away1Plus": 0.8504313807773649,
+    "away2Plus": 0.5662510042543584,
+    "awayUnder2": 0.43374899574564163,
+    "htHome": 0.20581779952751758,
+    "htDraw": 0.3558582624672737,
+    "htAway": 0.43832393200271585,
+    "htOver1": 0.7768698398515702,
+    "htUnder1": 0.2231301601484298
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.10405497288883563
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.10405497288883563
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "prob": 0.09885222424439384
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.09459542989894147
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.1,
+      "away": 1.9,
+      "total": 3
+    },
+    "flow": {
+      "headline": "Gost favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Gost favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "FC Famalicão pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.5602925077759667,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567393:1x2",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5673473654471494,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "567393:gg",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5768099188731565,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "567393:3plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8008517265285442,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567393:2plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Casa Pia AC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6671289163019205,
+      "confidence": "medium",
+      "reason": "λ domaćina = 1.10.",
+      "id": "567393:home_1plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Casa Pia AC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.699029275765967,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567393:home_2plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "FC Famalicão daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8504313807773649,
+      "confidence": "high",
+      "reason": "λ gosta = 1.90.",
+      "id": "567393:away_1plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "FC Famalicão daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5662510042543584,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567393:away_2plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "FC Famalicão vodi na poluvremenu (2)",
+      "selectionCode": "2",
+      "probability": 0.43832393200271585,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567393:ht_1x2",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567393:ht_1plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "FC Famalicão ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4441900688699164,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "567393:combo_x2_gg",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Casa Pia AC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.2536246441587644,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567393:combo_1x_3plus",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Casa Pia AC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.24946393771634956,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567393:combo_1x_gg",
+      "fixtureId": 567393,
+      "kickoff": "2026-12-29T18:45:00Z",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 6618,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567377,
+          "date": "2026-12-13T15:30:00Z",
+          "timestamp": 1797175800,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567359,
+          "date": "2026-11-30T20:15:00Z",
+          "timestamp": 1796069700,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567344,
+          "date": "2026-10-30T20:15:00Z",
+          "timestamp": 1793391300,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567321,
+          "date": "2026-10-10T19:30:00Z",
+          "timestamp": 1791660600,
+          "leagueName": "Primeira Liga",
+          "round": 8,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567307,
+          "date": "2026-09-12T17:00:00Z",
+          "timestamp": 1789232400,
+          "leagueName": "Primeira Liga",
+          "round": 6,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 4
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.4,
+        "goalsAgainst": 1.8,
+        "pointsPerGame": 0.2
+      }
+    },
+    "away": {
+      "teamId": 5531,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567379,
+          "date": "2026-12-13T15:30:00Z",
+          "timestamp": 1797175800,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 583,
+            "name": "Moreirense FC",
+            "logo": "https://crests.football-data.org/583.png"
+          },
+          "away": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567360,
+          "date": "2026-11-30T20:15:00Z",
+          "timestamp": 1796069700,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 567339,
+          "date": "2026-11-01T20:30:00Z",
+          "timestamp": 1793565000,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "away": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 567330,
+          "date": "2026-10-25T18:00:00Z",
+          "timestamp": 1792951200,
+          "leagueName": "Primeira Liga",
+          "round": 9,
+          "home": {
+            "id": 496,
+            "name": "Rio Ave FC",
+            "logo": "https://crests.football-data.org/496.png"
+          },
+          "away": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567311,
+          "date": "2026-09-19T14:30:00Z",
+          "timestamp": 1789828200,
+          "leagueName": "Primeira Liga",
+          "round": 7,
+          "home": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "away": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 2,
+        "goalsAgainst": 1.8,
+        "pointsPerGame": 1.4
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 16,
+      "points": 11,
+      "played": 15,
+      "win": 2,
+      "draw": 5,
+      "lose": 8,
+      "goalsFor": 10,
+      "goalsAgainst": 25,
+      "goalsDiff": -15,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 10,
+      "points": 17,
+      "played": 15,
+      "win": 4,
+      "draw": 5,
+      "lose": 6,
+      "goalsFor": 23,
+      "goalsAgainst": 25,
+      "goalsDiff": -2,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

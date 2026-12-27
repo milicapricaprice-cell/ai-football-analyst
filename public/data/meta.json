@@ -3,14 +3,14 @@
   "configured": true,
   "source": "Football-Data.org",
   "sourceUrl": "https://www.football-data.org/",
-  "updatedAt": "2026-12-26T23:36:10.922Z",
-  "apiDate": "2026-12-26",
-  "apiUsedToday": 96,
+  "updatedAt": "2026-12-27T05:31:02.132Z",
+  "apiDate": "2026-12-27",
+  "apiUsedToday": 83,
   "apiDailyBudget": 96,
   "apiLimit": 100,
   "analysisDailyCap": 10,
-  "analyzedToday": 0,
-  "processedToday": 0,
+  "analyzedToday": 10,
+  "processedToday": 10,
   "availableDates": [
     "2026-12-23",
     "2026-12-24",
@@ -22,8 +22,5 @@
     "2026-12-30"
   ],
   "unavailableDates": [],
-  "timezone": "Europe/Belgrade",
-  "scheduleSource": "open-matchday",
-  "scheduleSourceUrl": "https://github.com/oladeeayo/open-matchday",
-  "scheduleUpdatedAt": "2026-12-26T23:36:10.922Z"
+  "timezone": "Europe/Belgrade"
 }

@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567397,
+  "generatedAt": "2026-12-27T05:31:02.132Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567397,
+    "date": "2026-12-29T20:45:00Z",
+    "timestamp": 1798577100,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 1903,
+        "name": "Sport Lisboa e Benfica",
+        "logo": "https://crests.football-data.org/1903.png",
+        "winner": null
+      },
+      "away": {
+        "id": 498,
+        "name": "Sporting Clube de Portugal",
+        "logo": "https://crests.football-data.org/498.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.5,
+    "lambdaAway": 1,
+    "lambdaTotal": 2.5,
+    "homeGoalsFor": 2.6,
+    "homeGoalsAgainst": 0.6,
+    "awayGoalsFor": 1.4,
+    "awayGoalsAgainst": 0.4,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.48794513156297303,
+    "draw": 0.25984737425775245,
+    "awayWin": 0.252206932378278,
+    "gg": 0.49107539730402666,
+    "noGoal": 0.5089246026959733,
+    "over3": 0.4561868841166705,
+    "under3": 0.5438131158833295,
+    "over2": 0.7127025048163542,
+    "under2": 0.2872974951836458,
+    "home1Plus": 0.7768698398515702,
+    "home2Plus": 0.44217459962892547,
+    "homeUnder2": 0.5578254003710745,
+    "away1Plus": 0.6321205588285577,
+    "away2Plus": 0.26424111765711533,
+    "awayUnder2": 0.7357588823428847,
+    "htHome": 0.375764315499263,
+    "htDraw": 0.40444620016417643,
+    "htAway": 0.2197894837958771,
+    "htOver1": 0.7134952031398099,
+    "htUnder1": 0.28650479686019015
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.12312749793584819
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.12312749793584819
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.12312749793584819
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.09234562345188614
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.5,
+      "away": 1,
+      "total": 2.5
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Sport Lisboa e Benfica pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.48794513156297303,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567397:1x2",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.5089246026959733,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "567397:gg",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.5438131158833295,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "567397:3plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7127025048163542,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567397:2plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Sport Lisboa e Benfica daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.50.",
+      "id": "567397:home_1plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Sport Lisboa e Benfica daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567397:home_2plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Sporting Clube de Portugal daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6321205588285577,
+      "confidence": "medium",
+      "reason": "λ gosta = 1.00.",
+      "id": "567397:away_1plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Sporting Clube de Portugal daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7357588823428847,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567397:away_2plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.40444620016417643,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567397:ht_1x2",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7134952031398099,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567397:ht_1plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Sport Lisboa e Benfica ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.36722250189688643,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567397:combo_1x_gg",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Sport Lisboa e Benfica ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.34113313319615396,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567397:combo_1x_3plus",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Sporting Clube de Portugal ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.25145727207252655,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "567397:combo_x2_gg",
+      "fixtureId": 567397,
+      "kickoff": "2026-12-29T20:45:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 1903,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567381,
+          "date": "2026-12-14T20:15:00Z",
+          "timestamp": 1797279300,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "logo": "https://crests.football-data.org/5613.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567360,
+          "date": "2026-11-30T20:15:00Z",
+          "timestamp": 1796069700,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567342,
+          "date": "2026-11-02T20:15:00Z",
+          "timestamp": 1793650500,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567320,
+          "date": "2026-10-11T17:00:00Z",
+          "timestamp": 1791738000,
+          "leagueName": "Primeira Liga",
+          "round": 8,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "logo": "https://crests.football-data.org/5543.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567304,
+          "date": "2026-09-13T17:00:00Z",
+          "timestamp": 1789318800,
+          "leagueName": "Primeira Liga",
+          "round": 6,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.6,
+        "goalsAgainst": 0.6,
+        "pointsPerGame": 3
+      }
+    },
+    "away": {
+      "teamId": 498,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567376,
+          "date": "2026-12-12T20:30:00Z",
+          "timestamp": 1797107400,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "logo": "https://crests.football-data.org/5533.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 575419,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "UEFA Champions League",
+          "round": 6,
+          "home": {
+            "id": 100,
+            "name": "AS Roma",
+            "logo": "https://crests.football-data.org/100.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567358,
+          "date": "2026-11-29T20:30:00Z",
+          "timestamp": 1795984200,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 503,
+            "name": "FC Porto",
+            "logo": "https://crests.football-data.org/503.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 575377,
+          "date": "2026-11-03T17:45:00Z",
+          "timestamp": 1793727900,
+          "leagueName": "UEFA Champions League",
+          "round": 4,
+          "home": {
+            "id": 1887,
+            "name": "FK Shakhtar Donetsk",
+            "logo": "https://crests.football-data.org/1887.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567344,
+          "date": "2026-10-30T20:15:00Z",
+          "timestamp": 1793391300,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "away": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "logo": "https://crests.football-data.org/498.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 0.4,
+        "pointsPerGame": 2
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 2,
+      "points": 40,
+      "played": 15,
+      "win": 13,
+      "draw": 1,
+      "lose": 1,
+      "goalsFor": 46,
+      "goalsAgainst": 14,
+      "goalsDiff": 32,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 3,
+      "points": 33,
+      "played": 15,
+      "win": 10,
+      "draw": 3,
+      "lose": 2,
+      "goalsFor": 34,
+      "goalsAgainst": 16,
+      "goalsDiff": 18,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

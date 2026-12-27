@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560720,
+  "generatedAt": "2026-12-27T05:31:02.132Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560720,
+    "date": "2026-12-29T20:15:00Z",
+    "timestamp": 1798575300,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 18,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 62,
+        "name": "Everton FC",
+        "logo": "https://crests.football-data.org/62.png",
+        "winner": null
+      },
+      "away": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "logo": "https://crests.football-data.org/65.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.5,
+    "lambdaAway": 1.5,
+    "lambdaTotal": 3,
+    "homeGoalsFor": 1.2,
+    "homeGoalsAgainst": 1.6,
+    "awayGoalsFor": 1.4,
+    "awayGoalsAgainst": 1.8,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.3784992711661224,
+    "draw": 0.2430003541615879,
+    "awayWin": 0.3784992711661225,
+    "gg": 0.6035267480710044,
+    "noGoal": 0.39647325192899563,
+    "over3": 0.5768099188731565,
+    "under3": 0.42319008112684353,
+    "over2": 0.8008517265285442,
+    "under2": 0.1991482734714558,
+    "home1Plus": 0.7768698398515702,
+    "home2Plus": 0.44217459962892547,
+    "homeUnder2": 0.5578254003710745,
+    "away1Plus": 0.7768698398515702,
+    "away2Plus": 0.44217459962892547,
+    "awayUnder2": 0.5578254003710745,
+    "htHome": 0.31628319493997803,
+    "htDraw": 0.3674336090541583,
+    "htAway": 0.31628319493997803,
+    "htOver1": 0.7768698398515702,
+    "htUnder1": 0.2231301601484298
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.11202090382769388
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11202090382769388
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "prob": 0.0840156778707704
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.0840156778707704
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.5,
+      "away": 1.5,
+      "total": 3
+    },
+    "flow": {
+      "headline": "Gost blagi favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Gost blagi favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Manchester City FC pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.3784992711661225,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560720:1x2",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.6035267480710044,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "560720:gg",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5768099188731565,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "560720:3plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8008517265285442,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "560720:2plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Everton FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.50.",
+      "id": "560720:home_1plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Everton FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560720:home_2plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Manchester City FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ gosta = 1.50.",
+      "id": "560720:away_1plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Manchester City FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560720:away_2plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.3674336090541583,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560720:ht_1x2",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560720:ht_1plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Manchester City FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3750916478013807,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560720:combo_x2_gg",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Everton FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3750916478013806,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560720:combo_1x_gg",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Everton FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.35848714846497376,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560720:combo_1x_3plus",
+      "fixtureId": 560720,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 62,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560705,
+          "date": "2026-12-26T15:00:00Z",
+          "timestamp": 1798297200,
+          "leagueName": "Premier League",
+          "round": 17,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "logo": "https://crests.football-data.org/71.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560681,
+          "date": "2026-12-06T14:00:00Z",
+          "timestamp": 1796565600,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560656,
+          "date": "2026-11-29T12:00:00Z",
+          "timestamp": 1795953600,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560634,
+          "date": "2026-11-06T20:00:00Z",
+          "timestamp": 1793995200,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "logo": "https://crests.football-data.org/1076.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560603,
+          "date": "2026-10-17T11:30:00Z",
+          "timestamp": 1792236600,
+          "leagueName": "Premier League",
+          "round": 7,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "away": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "logo": "https://crests.football-data.org/61.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.2,
+        "goalsAgainst": 1.6,
+        "pointsPerGame": 1
+      }
+    },
+    "away": {
+      "teamId": 65,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560707,
+          "date": "2026-12-26T20:00:00Z",
+          "timestamp": 1798315200,
+          "leagueName": "Premier League",
+          "round": 17,
+          "home": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 575415,
+          "date": "2026-12-08T20:00:00Z",
+          "timestamp": 1796760000,
+          "leagueName": "UEFA Champions League",
+          "round": 6,
+          "home": {
+            "id": 81,
+            "name": "FC Barcelona",
+            "logo": "https://crests.football-data.org/81.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560677,
+          "date": "2026-12-05T20:00:00Z",
+          "timestamp": 1796500800,
+          "leagueName": "Premier League",
+          "round": 14,
+          "home": {
+            "id": 402,
+            "name": "Brentford FC",
+            "logo": "https://crests.football-data.org/402.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560654,
+          "date": "2026-11-29T16:30:00Z",
+          "timestamp": 1795969800,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "logo": "https://crests.football-data.org/57.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 560641,
+          "date": "2026-11-07T17:30:00Z",
+          "timestamp": 1794072600,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "logo": "https://crests.football-data.org/65.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 1.8,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 14,
+      "points": 18,
+      "played": 17,
+      "win": 4,
+      "draw": 6,
+      "lose": 7,
+      "goalsFor": 18,
+      "goalsAgainst": 25,
+      "goalsDiff": -7,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 2,
+      "points": 34,
+      "played": 17,
+      "win": 10,
+      "draw": 4,
+      "lose": 3,
+      "goalsFor": 34,
+      "goalsAgainst": 22,
+      "goalsDiff": 12,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

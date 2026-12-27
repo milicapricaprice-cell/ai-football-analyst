@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562039,
+  "generatedAt": "2026-12-27T05:31:02.132Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562039,
+    "date": "2026-12-29T19:45:00Z",
+    "timestamp": 1798573500,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 24,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 72,
+        "name": "Swansea City AFC",
+        "logo": "https://crests.football-data.org/72.png",
+        "winner": null
+      },
+      "away": {
+        "id": 69,
+        "name": "Queens Park Rangers FC",
+        "logo": "https://crests.football-data.org/69.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.9000000000000001,
+    "lambdaAway": 0.9,
+    "lambdaTotal": 2.8000000000000003,
+    "homeGoalsFor": 2.2,
+    "homeGoalsAgainst": 1,
+    "awayGoalsFor": 0.8,
+    "awayGoalsAgainst": 1.6,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.6084454184188959,
+    "draw": 0.21866261344660792,
+    "awayWin": 0.17288679198581694,
+    "gg": 0.5046717836619837,
+    "noGoal": 0.49532821633801627,
+    "over3": 0.5305463165333173,
+    "under3": 0.4694536834666827,
+    "over2": 0.7689217620241717,
+    "under2": 0.23107823797582827,
+    "home1Plus": 0.8504313807773649,
+    "home2Plus": 0.5662510042543584,
+    "homeUnder2": 0.43374899574564163,
+    "away1Plus": 0.5934303402594009,
+    "away2Plus": 0.22751764649286166,
+    "awayUnder2": 0.7724823535071383,
+    "htHome": 0.4663395149749973,
+    "htDraw": 0.36383366894684227,
+    "htAway": 0.16982681009422407,
+    "htOver1": 0.7534030360583935,
+    "htUnder1": 0.24659696394160646
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 0,
+      "prob": 0.11553911898791414
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.11553911898791414
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "prob": 0.10976216303851842
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.10398520708912273
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.9000000000000001,
+      "away": 0.9,
+      "total": 2.8000000000000003
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Swansea City AFC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.6084454184188959,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562039:1x2",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5046717836619837,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "562039:gg",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5305463165333173,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562039:3plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7689217620241717,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562039:2plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Swansea City AFC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8504313807773649,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.90.",
+      "id": "562039:home_1plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Swansea City AFC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5662510042543584,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562039:home_2plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Queens Park Rangers FC daje 1+ gol",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.4065696597405991,
+      "confidence": "low",
+      "reason": "λ gosta = 0.90.",
+      "id": "562039:away_1plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Queens Park Rangers FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7724823535071383,
+      "confidence": "high",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562039:away_2plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Swansea City AFC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.4663395149749973,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562039:ht_1x2",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7534030360583935,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562039:ht_1plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Swansea City AFC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.43881911968136467,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562039:combo_1x_3plus",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Swansea City AFC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.41741808572271666,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562039:combo_1x_gg",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Swansea City AFC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3070652345744262,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562039:combo_home_gg",
+      "fixtureId": 562039,
+      "kickoff": "2026-12-29T19:45:00Z",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 72,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562023,
+          "date": "2026-12-19T12:30:00Z",
+          "timestamp": 1797683400,
+          "leagueName": "Championship",
+          "round": 22,
+          "home": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561994,
+          "date": "2026-12-08T19:45:00Z",
+          "timestamp": 1796759100,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "away": {
+            "id": 60,
+            "name": "Bolton Wanderers FC",
+            "logo": "https://crests.football-data.org/60.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561976,
+          "date": "2026-11-29T12:00:00Z",
+          "timestamp": 1795953600,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "away": {
+            "id": 715,
+            "name": "Cardiff City FC",
+            "logo": "https://crests.football-data.org/715.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561942,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "away": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561907,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "away": {
+            "id": 59,
+            "name": "Blackburn Rovers FC",
+            "logo": "https://crests.football-data.org/59.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.2,
+        "goalsAgainst": 1,
+        "pointsPerGame": 1.6
+      }
+    },
+    "away": {
+      "teamId": 69,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562019,
+          "date": "2026-12-19T15:00:00Z",
+          "timestamp": 1797692400,
+          "leagueName": "Championship",
+          "round": 22,
+          "home": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "logo": "https://crests.football-data.org/404.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561986,
+          "date": "2026-12-05T15:00:00Z",
+          "timestamp": 1796482800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 70,
+            "name": "Stoke City FC",
+            "logo": "https://crests.football-data.org/70.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561960,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "logo": "https://crests.football-data.org/68.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561950,
+          "date": "2026-11-21T12:30:00Z",
+          "timestamp": 1795264200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 384,
+            "name": "Millwall FC",
+            "logo": "https://crests.football-data.org/384.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561914,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 1.6,
+        "pointsPerGame": 0.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 6,
+      "points": 36,
+      "played": 23,
+      "win": 10,
+      "draw": 6,
+      "lose": 7,
+      "goalsFor": 37,
+      "goalsAgainst": 30,
+      "goalsDiff": 7,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 12,
+      "points": 33,
+      "played": 23,
+      "win": 8,
+      "draw": 9,
+      "lose": 6,
+      "goalsFor": 32,
+      "goalsAgainst": 27,
+      "goalsDiff": 5,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}
