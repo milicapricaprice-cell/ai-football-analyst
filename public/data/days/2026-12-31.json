@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-27T23:43:34.132Z",
+  "updatedAt": "2026-12-28T06:12:44.300Z",
   "rawCount": 0,
-  "openMatchdayCount": 17,
   "fixtures": [
+    {
+      "id": "omd-3bd3871043c2",
+      "date": "2026-12-31T02:00:00.000Z",
+      "timestamp": 1798682400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:CRC_1_primera-division",
+        "name": "Primera Division",
+        "country": "Kostarika",
+        "logo": null,
+        "flag": null,
+        "round": "21. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Cartagines",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Saprissa",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
     {
       "id": "omd-402e91ed10c2",
       "date": "2026-12-31T08:00:00.000Z",
@@ -839,5 +887,6 @@
       "source": "open-matchday"
     }
   ],
-  "analyses": []
+  "analyses": [],
+  "openMatchdayCount": 18
 }

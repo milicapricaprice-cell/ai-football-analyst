@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562041,
+  "generatedAt": "2026-12-28T06:03:56.668Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562041,
+    "date": "2026-12-29T20:15:00Z",
+    "timestamp": 1798575300,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 24,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 340,
+        "name": "Southampton FC",
+        "logo": "https://crests.football-data.org/340.png",
+        "winner": null
+      },
+      "away": {
+        "id": 563,
+        "name": "West Ham United FC",
+        "logo": "https://crests.football-data.org/563.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.9,
+    "lambdaAway": 1.1,
+    "lambdaTotal": 3,
+    "homeGoalsFor": 2.4,
+    "homeGoalsAgainst": 0.8,
+    "awayGoalsFor": 1.4,
+    "awayGoalsAgainst": 1.4,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.5602925077759667,
+    "draw": 0.22263184496132368,
+    "awayWin": 0.21707044839424156,
+    "gg": 0.5673473654471494,
+    "noGoal": 0.43265263455285063,
+    "over3": 0.5768099188731565,
+    "under3": 0.42319008112684353,
+    "over2": 0.8008517265285442,
+    "under2": 0.1991482734714558,
+    "home1Plus": 0.8504313807773649,
+    "home2Plus": 0.5662510042543584,
+    "homeUnder2": 0.43374899574564163,
+    "away1Plus": 0.6671289163019205,
+    "away2Plus": 0.30097072423403304,
+    "awayUnder2": 0.699029275765967,
+    "htHome": 0.4383239320027159,
+    "htDraw": 0.3558582624672737,
+    "htAway": 0.20581779952751758,
+    "htOver1": 0.7768698398515702,
+    "htUnder1": 0.2231301601484298
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.10405497288883563
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.10405497288883563
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "prob": 0.09885222424439384
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "prob": 0.09459542989894147
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.9,
+      "away": 1.1,
+      "total": 3
+    },
+    "flow": {
+      "headline": "Domaćin favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Domaćin favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Southampton FC pobedi (1)",
+      "selectionCode": "1",
+      "probability": 0.5602925077759667,
+      "confidence": "medium",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562041:1x2",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5673473654471494,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "562041:gg",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5768099188731565,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562041:3plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8008517265285442,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562041:2plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Southampton FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8504313807773649,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.90.",
+      "id": "562041:home_1plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Southampton FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5662510042543584,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562041:home_2plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "West Ham United FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6671289163019205,
+      "confidence": "medium",
+      "reason": "λ gosta = 1.10.",
+      "id": "562041:away_1plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "West Ham United FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.699029275765967,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562041:away_2plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Southampton FC vodi na poluvremenu (1)",
+      "selectionCode": "1",
+      "probability": 0.4383239320027159,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562041:ht_1x2",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562041:ht_1plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Southampton FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.45159853238621506,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562041:combo_1x_3plus",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Southampton FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4441900688699164,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562041:combo_1x_gg",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_home_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1 + GG",
+      "selection": "Southampton FC pobedi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.3178804781664712,
+      "confidence": "low",
+      "reason": "Domaćin pobedi uz gol oba tima.",
+      "id": "562041:combo_home_gg",
+      "fixtureId": 562041,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 340,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562020,
+          "date": "2026-12-19T15:00:00Z",
+          "timestamp": 1797692400,
+          "leagueName": "Championship",
+          "round": 22,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 59,
+            "name": "Blackburn Rovers FC",
+            "logo": "https://crests.football-data.org/59.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561997,
+          "date": "2026-12-09T20:00:00Z",
+          "timestamp": 1796846400,
+          "leagueName": "Championship",
+          "round": 20,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 328,
+            "name": "Burnley FC",
+            "logo": "https://crests.football-data.org/328.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561968,
+          "date": "2026-11-27T20:00:00Z",
+          "timestamp": 1795809600,
+          "leagueName": "Championship",
+          "round": 18,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561944,
+          "date": "2026-11-21T12:30:00Z",
+          "timestamp": 1795264200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 342,
+            "name": "Derby County FC",
+            "logo": "https://crests.football-data.org/342.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561914,
+          "date": "2026-10-31T15:00:00Z",
+          "timestamp": 1793458800,
+          "leagueName": "Championship",
+          "round": 13,
+          "home": {
+            "id": 340,
+            "name": "Southampton FC",
+            "logo": "https://crests.football-data.org/340.png"
+          },
+          "away": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "logo": "https://crests.football-data.org/69.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.4,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 2.6
+      }
+    },
+    "away": {
+      "teamId": 563,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562022,
+          "date": "2026-12-19T12:30:00Z",
+          "timestamp": 1797683400,
+          "leagueName": "Championship",
+          "round": 22,
+          "home": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "logo": "https://crests.football-data.org/332.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561979,
+          "date": "2026-12-04T20:00:00Z",
+          "timestamp": 1796414400,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "logo": "https://crests.football-data.org/356.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561955,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561935,
+          "date": "2026-11-07T15:00:00Z",
+          "timestamp": 1794063600,
+          "leagueName": "Championship",
+          "round": 15,
+          "home": {
+            "id": 59,
+            "name": "Blackburn Rovers FC",
+            "logo": "https://crests.football-data.org/59.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 561925,
+          "date": "2026-11-04T19:45:00Z",
+          "timestamp": 1793821500,
+          "leagueName": "Championship",
+          "round": 14,
+          "home": {
+            "id": 715,
+            "name": "Cardiff City FC",
+            "logo": "https://crests.football-data.org/715.png"
+          },
+          "away": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 3
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.4,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 1
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 8,
+      "points": 35,
+      "played": 23,
+      "win": 11,
+      "draw": 6,
+      "lose": 6,
+      "goalsFor": 41,
+      "goalsAgainst": 29,
+      "goalsDiff": 12,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 7,
+      "points": 35,
+      "played": 23,
+      "win": 9,
+      "draw": 8,
+      "lose": 6,
+      "goalsFor": 45,
+      "goalsAgainst": 29,
+      "goalsDiff": 16,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}
