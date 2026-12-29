@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-29T17:55:38.667Z",
+  "updatedAt": "2026-12-29T23:27:51.227Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -152,55 +152,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-ecf0e701ee2d",
-      "date": "2026-12-31T11:00:00.000Z",
-      "timestamp": 1798714800,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:TAN_1_ligi-kuu-bara",
-        "name": "Ligi Kuu Bara",
-        "country": "Tanzanija",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Coastal Union",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Mbeya City",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-d8ee9f87aaa6",
       "date": "2026-12-31T11:15:00.000Z",
       "timestamp": 1798715700,
@@ -230,6 +181,55 @@
         "away": {
           "id": null,
           "name": "Zakho",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-4e1782eb6250",
+      "date": "2026-12-31T11:15:00.000Z",
+      "timestamp": 1798715700,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:IRQ_1_stars-league",
+        "name": "Stars League",
+        "country": "Irak",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Duhok",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Al Kahraba",
           "logo": null,
           "winner": null
         }
@@ -446,6 +446,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-74a5862c5ddb",
+      "date": "2026-12-31T13:00:00.000Z",
+      "timestamp": 1798722000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:TAN_1_ligi-kuu-bara",
+        "name": "Ligi Kuu Bara",
+        "country": "Tanzanija",
+        "logo": null,
+        "flag": null,
+        "round": "16. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Coastal Union",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Mbeya City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-c386ef7124c9",
       "date": "2026-12-31T13:10:00.000Z",
       "timestamp": 1798722600,
@@ -573,55 +622,6 @@
         "away": {
           "id": null,
           "name": "Al Karma",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-a83023d92d99",
-      "date": "2026-12-31T14:00:00.000Z",
-      "timestamp": 1798725600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:IRQ_1_stars-league",
-        "name": "Stars League",
-        "country": "Irak",
-        "logo": null,
-        "flag": null,
-        "round": "19. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Duhok",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Al Kahraba",
           "logo": null,
           "winner": null
         }
