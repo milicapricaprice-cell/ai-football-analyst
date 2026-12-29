@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-29T01:54:51.232Z",
+  "updatedAt": "2026-12-29T09:26:41.318Z",
   "rawCount": 8,
   "fixtures": [
     {
@@ -928,104 +928,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-6eccf90ab2a0",
-      "date": "2026-12-30T16:00:00.000Z",
-      "timestamp": 1798646400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:JOR_1_premier-league",
-        "name": "Premier League",
-        "country": "Jordan",
-        "logo": null,
-        "flag": null,
-        "round": "13. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Al Faisaly Amman",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Al Salt",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-b4dde5eb90f1",
-      "date": "2026-12-30T16:00:00.000Z",
-      "timestamp": 1798646400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:TAN_1_ligi-kuu-bara",
-        "name": "Ligi Kuu Bara",
-        "country": "Tanzanija",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Young Africans",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Azam",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-b877466268b3",
       "date": "2026-12-30T16:00:00.000Z",
       "timestamp": 1798646400,
@@ -1104,6 +1006,104 @@
         "away": {
           "id": null,
           "name": "Erbil",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-6eccf90ab2a0",
+      "date": "2026-12-30T16:00:00.000Z",
+      "timestamp": 1798646400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:JOR_1_premier-league",
+        "name": "Premier League",
+        "country": "Jordan",
+        "logo": null,
+        "flag": null,
+        "round": "13. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Al Faisaly Amman",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Al Salt",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-b4dde5eb90f1",
+      "date": "2026-12-30T16:00:00.000Z",
+      "timestamp": 1798646400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:TAN_1_ligi-kuu-bara",
+        "name": "Ligi Kuu Bara",
+        "country": "Tanzanija",
+        "logo": null,
+        "flag": null,
+        "round": "16. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Young Africans",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Azam",
           "logo": null,
           "winner": null
         }
