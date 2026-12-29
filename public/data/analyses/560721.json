@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 560721,
+  "generatedAt": "2026-12-29T01:47:08.645Z",
+  "status": "ready",
+  "fixture": {
+    "id": 560721,
+    "date": "2026-12-30T19:30:00Z",
+    "timestamp": 1798659000,
+    "league": {
+      "id": 2021,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "https://crests.football-data.org/PL.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 18,
+      "season": 2502
+    },
+    "teams": {
+      "home": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "logo": "https://crests.football-data.org/354.png",
+        "winner": null
+      },
+      "away": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "logo": "https://crests.football-data.org/bournemouth.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.2999999999999998,
+    "lambdaAway": 1.8,
+    "lambdaTotal": 3.0999999999999996,
+    "homeGoalsFor": 1.2,
+    "homeGoalsAgainst": 2,
+    "awayGoalsFor": 1.6,
+    "awayGoalsAgainst": 1.4,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.27730333612694275,
+    "draw": 0.23074520904916335,
+    "awayWin": 0.4919481937850282,
+    "gg": 0.6072185211379586,
+    "noGoal": 0.3927814788620414,
+    "over3": 0.5988368526853677,
+    "under3": 0.4011631473146323,
+    "over2": 0.8152982701864129,
+    "under2": 0.18470172981358712,
+    "home1Plus": 0.7274682069659874,
+    "home2Plus": 0.37317687602177096,
+    "homeUnder2": 0.626823123978229,
+    "away1Plus": 0.8347011117784134,
+    "away2Plus": 0.5371631129795577,
+    "awayUnder2": 0.46283688702044234,
+    "htHome": 0.2499391177559919,
+    "htDraw": 0.3557967061712493,
+    "htAway": 0.3942641724980407,
+    "htOver1": 0.7877520261732569,
+    "htUnder1": 0.2122479738267431
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.10541513360092528
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.10541513360092528
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "prob": 0.09487362024083275
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.08108856430840407
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.2999999999999998,
+      "away": 1.8,
+      "total": 3.0999999999999996
+    },
+    "flow": {
+      "headline": "Gost favorit",
+      "detail": "Otvorena utakmica; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Gost favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "AFC Bournemouth pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.4919481937850282,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "560721:1x2",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.6072185211379586,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "560721:gg",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5988368526853677,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "560721:3plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.8152982701864129,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "560721:2plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Crystal Palace FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7274682069659874,
+      "confidence": "high",
+      "reason": "λ domaćina = 1.30.",
+      "id": "560721:home_1plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Crystal Palace FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.626823123978229,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "560721:home_2plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "AFC Bournemouth daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8347011117784134,
+      "confidence": "high",
+      "reason": "λ gosta = 1.80.",
+      "id": "560721:away_1plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "AFC Bournemouth daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5371631129795577,
+      "confidence": "low",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "560721:away_2plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "AFC Bournemouth vodi na poluvremenu (2)",
+      "selectionCode": "2",
+      "probability": 0.3942641724980407,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "560721:ht_1x2",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7877520261732569,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "560721:ht_1plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "AFC Bournemouth ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4388328193051368,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "560721:combo_x2_gg",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Crystal Palace FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.30849648626812654,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "560721:combo_1x_gg",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Crystal Palace FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.3042381918046392,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "560721:combo_1x_3plus",
+      "fixtureId": 560721,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 354,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560704,
+          "date": "2026-12-27T19:00:00Z",
+          "timestamp": 1798398000,
+          "leagueName": "Premier League",
+          "round": 17,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "logo": "https://crests.football-data.org/57.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560683,
+          "date": "2026-12-13T19:00:00Z",
+          "timestamp": 1797188400,
+          "leagueName": "Premier League",
+          "round": 15,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560661,
+          "date": "2026-11-29T14:05:00Z",
+          "timestamp": 1795961100,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 3
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 560635,
+          "date": "2026-11-08T14:00:00Z",
+          "timestamp": 1794146400,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "logo": "https://crests.football-data.org/64.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 560613,
+          "date": "2026-10-25T14:00:00Z",
+          "timestamp": 1792936800,
+          "leagueName": "Premier League",
+          "round": 8,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "away": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.2,
+        "goalsAgainst": 2,
+        "pointsPerGame": 0.8
+      }
+    },
+    "away": {
+      "teamId": 1044,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 560709,
+          "date": "2026-12-26T15:00:00Z",
+          "timestamp": 1798297200,
+          "leagueName": "Premier League",
+          "round": 17,
+          "home": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC",
+            "logo": "https://crests.football-data.org/73.png"
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560688,
+          "date": "2026-12-13T14:00:00Z",
+          "timestamp": 1797170400,
+          "leagueName": "Premier League",
+          "round": 15,
+          "home": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "logo": "https://crests.football-data.org/57.png"
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4
+        },
+        {
+          "id": 560657,
+          "date": "2026-11-29T14:05:00Z",
+          "timestamp": 1795961100,
+          "leagueName": "Premier League",
+          "round": 12,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "logo": "https://crests.football-data.org/63.png"
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560637,
+          "date": "2026-11-08T14:00:00Z",
+          "timestamp": 1794146400,
+          "leagueName": "Premier League",
+          "round": 10,
+          "home": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "logo": "https://crests.football-data.org/349.png"
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 560615,
+          "date": "2026-10-25T14:00:00Z",
+          "timestamp": 1792936800,
+          "leagueName": "Premier League",
+          "round": 8,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "logo": "https://crests.football-data.org/bournemouth.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.6,
+        "goalsAgainst": 1.4,
+        "pointsPerGame": 1.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 19,
+      "points": 13,
+      "played": 17,
+      "win": 3,
+      "draw": 4,
+      "lose": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 39,
+      "goalsDiff": -16,
+      "form": null,
+      "group": "Premier League"
+    },
+    "away": {
+      "rank": 12,
+      "points": 23,
+      "played": 17,
+      "win": 6,
+      "draw": 5,
+      "lose": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 23,
+      "goalsDiff": -1,
+      "form": null,
+      "group": "Premier League"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

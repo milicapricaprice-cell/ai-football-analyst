@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 567400,
+  "generatedAt": "2026-12-29T01:47:08.645Z",
+  "status": "ready",
+  "fixture": {
+    "id": 567400,
+    "date": "2026-12-30T20:15:00Z",
+    "timestamp": 1798661700,
+    "league": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "flag": "https://crests.football-data.org/765.svg",
+      "round": 16,
+      "season": 2526
+    },
+    "teams": {
+      "home": {
+        "id": 582,
+        "name": "GD Estoril Praia",
+        "logo": "https://crests.football-data.org/582.png",
+        "winner": null
+      },
+      "away": {
+        "id": 7822,
+        "name": "FC Alverca",
+        "logo": "https://crests.football-data.org/7822.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1,
+    "lambdaAway": 1.5,
+    "lambdaTotal": 2.5,
+    "homeGoalsFor": 0.8,
+    "homeGoalsAgainst": 1,
+    "awayGoalsFor": 2,
+    "awayGoalsAgainst": 1.2,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.2522069323782779,
+    "draw": 0.25984737425775245,
+    "awayWin": 0.48794513156297303,
+    "gg": 0.49107539730402666,
+    "noGoal": 0.5089246026959733,
+    "over3": 0.4561868841166705,
+    "under3": 0.5438131158833295,
+    "over2": 0.7127025048163542,
+    "under2": 0.2872974951836458,
+    "home1Plus": 0.6321205588285577,
+    "home2Plus": 0.26424111765711533,
+    "homeUnder2": 0.7357588823428847,
+    "away1Plus": 0.7768698398515702,
+    "away2Plus": 0.44217459962892547,
+    "awayUnder2": 0.5578254003710745,
+    "htHome": 0.2197894837958771,
+    "htDraw": 0.40444620016417643,
+    "htAway": 0.3757643154992629,
+    "htOver1": 0.7134952031398099,
+    "htUnder1": 0.28650479686019015
+  },
+  "prediction": {
+    "score": {
+      "home": 0,
+      "away": 1,
+      "prob": 0.12312749793584819
+    },
+    "topScores": [
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.12312749793584819
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.12312749793584819
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "prob": 0.09234562345188614
+      }
+    ],
+    "expectedGoals": {
+      "home": 1,
+      "away": 1.5,
+      "total": 2.5
+    },
+    "flow": {
+      "headline": "Gost favorit",
+      "detail": "Umereno otvorena; manja verovatnoća da obe ekipe daju gol.",
+      "favoriteLabel": "Gost favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "FC Alverca pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.48794513156297303,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "567400:1x2",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "NG (ne daju oba)",
+      "selectionCode": "NG",
+      "probability": 0.5089246026959733,
+      "confidence": "low",
+      "reason": "Verovatnoća da oba tima daju gol je ispod 50%.",
+      "id": "567400:gg",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "Manje od 3 gola (0-2)",
+      "selectionCode": "0-2",
+      "probability": 0.5438131158833295,
+      "confidence": "low",
+      "reason": "Formula za 3+ daje verovatnoću ispod 50%.",
+      "id": "567400:3plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7127025048163542,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "567400:2plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "GD Estoril Praia daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6321205588285577,
+      "confidence": "medium",
+      "reason": "λ domaćina = 1.00.",
+      "id": "567400:home_1plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "GD Estoril Praia daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.7357588823428847,
+      "confidence": "high",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "567400:home_2plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "FC Alverca daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7768698398515702,
+      "confidence": "high",
+      "reason": "λ gosta = 1.50.",
+      "id": "567400:away_1plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "FC Alverca daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.5578254003710745,
+      "confidence": "medium",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "567400:away_2plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Nerešeno na poluvremenu (X)",
+      "selectionCode": "X",
+      "probability": 0.40444620016417643,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "567400:ht_1x2",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7134952031398099,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "567400:ht_1plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "FC Alverca ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.36722250189688643,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "567400:combo_x2_gg",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "GD Estoril Praia ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.2514572720725265,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "567400:combo_1x_gg",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "GD Estoril Praia ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.23359245864281286,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "567400:combo_1x_3plus",
+      "fixtureId": 567400,
+      "kickoff": "2026-12-30T20:15:00Z",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "league": "Primeira Liga",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 582,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567380,
+          "date": "2026-12-12T15:30:00Z",
+          "timestamp": 1797089400,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "away": {
+            "id": 5530,
+            "name": "CD Santa Clara",
+            "logo": "https://crests.football-data.org/5530.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567370,
+          "date": "2026-12-06T18:00:00Z",
+          "timestamp": 1796580000,
+          "leagueName": "Primeira Liga",
+          "round": 13,
+          "home": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "away": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "logo": "https://crests.football-data.org/5543.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 567336,
+          "date": "2026-10-25T15:30:00Z",
+          "timestamp": 1792942200,
+          "leagueName": "Primeira Liga",
+          "round": 9,
+          "home": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "away": {
+            "id": 583,
+            "name": "Moreirense FC",
+            "logo": "https://crests.football-data.org/583.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3
+        },
+        {
+          "id": 567319,
+          "date": "2026-09-20T17:00:00Z",
+          "timestamp": 1789923600,
+          "leagueName": "Primeira Liga",
+          "round": 7,
+          "home": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "away": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "logo": "https://crests.football-data.org/6618.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567295,
+          "date": "2026-09-07T19:15:00Z",
+          "timestamp": 1788808500,
+          "leagueName": "Primeira Liga",
+          "round": 5,
+          "home": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "logo": "https://crests.football-data.org/582.png"
+          },
+          "away": {
+            "id": 712,
+            "name": "FC Arouca",
+            "logo": "https://crests.football-data.org/712.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 0.8,
+        "goalsAgainst": 1,
+        "pointsPerGame": 1
+      }
+    },
+    "away": {
+      "teamId": 7822,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 567378,
+          "date": "2026-12-13T18:00:00Z",
+          "timestamp": 1797184800,
+          "leagueName": "Primeira Liga",
+          "round": 14,
+          "home": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "logo": "https://crests.football-data.org/5543.png"
+          },
+          "away": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 567364,
+          "date": "2026-11-28T18:00:00Z",
+          "timestamp": 1795888800,
+          "leagueName": "Primeira Liga",
+          "round": 12,
+          "home": {
+            "id": 5527,
+            "name": "Académico de Viseu FC",
+            "logo": "https://crests.football-data.org/5527.png"
+          },
+          "away": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567342,
+          "date": "2026-11-02T20:15:00Z",
+          "timestamp": 1793650500,
+          "leagueName": "Primeira Liga",
+          "round": 10,
+          "home": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "logo": "https://crests.football-data.org/1903.png"
+          },
+          "away": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567325,
+          "date": "2026-10-12T19:15:00Z",
+          "timestamp": 1791832500,
+          "leagueName": "Primeira Liga",
+          "round": 8,
+          "home": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "logo": "https://crests.football-data.org/5531.png"
+          },
+          "away": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 567306,
+          "date": "2026-09-12T14:30:00Z",
+          "timestamp": 1789223400,
+          "leagueName": "Primeira Liga",
+          "round": 6,
+          "home": {
+            "id": 5529,
+            "name": "CD Nacional",
+            "logo": "https://crests.football-data.org/5529.png"
+          },
+          "away": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "logo": "https://crests.football-data.org/7822.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 2,
+        "goalsAgainst": 1.2,
+        "pointsPerGame": 1.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 18,
+      "points": 6,
+      "played": 14,
+      "win": 1,
+      "draw": 3,
+      "lose": 10,
+      "goalsFor": 9,
+      "goalsAgainst": 26,
+      "goalsDiff": -17,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "away": {
+      "rank": 9,
+      "points": 18,
+      "played": 15,
+      "win": 5,
+      "draw": 3,
+      "lose": 7,
+      "goalsFor": 21,
+      "goalsAgainst": 21,
+      "goalsDiff": 0,
+      "form": null,
+      "group": "Primeira Liga"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}
