@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": 562049,
+  "generatedAt": "2026-12-30T06:02:18.835Z",
+  "status": "ready",
+  "fixture": {
+    "id": 562049,
+    "date": "2027-01-01T15:00:00Z",
+    "timestamp": 1798815600,
+    "league": {
+      "id": 2016,
+      "name": "Championship",
+      "country": "England",
+      "logo": "https://crests.football-data.org/ELC.png",
+      "flag": "https://crests.football-data.org/770.svg",
+      "round": 25,
+      "season": 2509
+    },
+    "teams": {
+      "home": {
+        "id": 343,
+        "name": "Middlesbrough FC",
+        "logo": "https://crests.football-data.org/343.png",
+        "winner": null
+      },
+      "away": {
+        "id": 1081,
+        "name": "Preston North End FC",
+        "logo": "https://crests.football-data.org/1081.png",
+        "winner": null
+      }
+    },
+    "venue": null
+  },
+  "formula": {
+    "version": "1.0",
+    "lambdaHome": 1.2,
+    "lambdaAway": 1.7000000000000002,
+    "lambdaTotal": 2.9000000000000004,
+    "homeGoalsFor": 1.8,
+    "homeGoalsAgainst": 0.8,
+    "awayGoalsFor": 2.6,
+    "awayGoalsAgainst": 0.6,
+    "homeSample": 5,
+    "awaySample": 5
+  },
+  "probabilities": {
+    "homeWin": 0.2698259759577957,
+    "draw": 0.2392899360283616,
+    "awayWin": 0.49088220205211197,
+    "gg": 0.5711454840914705,
+    "noGoal": 0.4288545159085295,
+    "over3": 0.5540368014428195,
+    "under3": 0.4459631985571805,
+    "over2": 0.7854094417800119,
+    "under2": 0.21459055821998807,
+    "home1Plus": 0.6988057880877979,
+    "home2Plus": 0.33737273379315535,
+    "homeUnder2": 0.6626272662068446,
+    "away1Plus": 0.8173164759472653,
+    "away2Plus": 0.5067544850576164,
+    "awayUnder2": 0.49324551494238356,
+    "htHome": 0.24085146604817034,
+    "htDraw": 0.3703465215622985,
+    "htAway": 0.3888020104094287,
+    "htOver1": 0.7654297119062023,
+    "htUnder1": 0.23457028809379765
+  },
+  "prediction": {
+    "score": {
+      "home": 1,
+      "away": 1,
+      "prob": 0.11224736891507076
+    },
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "prob": 0.11224736891507076
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "prob": 0.09541026357781014
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "prob": 0.09353947409589229
+      }
+    ],
+    "expectedGoals": {
+      "home": 1.2,
+      "away": 1.7000000000000002,
+      "total": 2.9000000000000004
+    },
+    "flow": {
+      "headline": "Gost favorit",
+      "detail": "Umereno otvorena; obe ekipe mogu da daju gol.",
+      "favoriteLabel": "Gost favorit"
+    }
+  },
+  "tips": [
+    {
+      "key": "1x2",
+      "group": "Glavni ishod i golovi",
+      "label": "Glavni ishod (1X2)",
+      "selection": "Preston North End FC pobedi (2)",
+      "selectionCode": "2",
+      "probability": 0.49088220205211197,
+      "confidence": "low",
+      "reason": "Najveća procenjena verovatnoća ishoda prema Poasonovoj raspodeli.",
+      "id": "562049:1x2",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "gg",
+      "group": "Glavni ishod i golovi",
+      "label": "Oba tima daju gol (GG)",
+      "selection": "GG",
+      "selectionCode": "GG",
+      "probability": 0.5711454840914705,
+      "confidence": "medium",
+      "reason": "Verovatnoća da oba tima daju gol je iznad 50%.",
+      "id": "562049:gg",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "3plus",
+      "group": "Glavni ishod i golovi",
+      "label": "3+ gola u utakmici",
+      "selection": "3+ (3 ili više)",
+      "selectionCode": "3+",
+      "probability": 0.5540368014428195,
+      "confidence": "medium",
+      "reason": "Formula za 3+ daje verovatnoću iznad 50%.",
+      "id": "562049:3plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "2plus",
+      "group": "Glavni ishod i golovi",
+      "label": "2+ gola u utakmici",
+      "selection": "2+ (2 ili više)",
+      "selectionCode": "2+",
+      "probability": 0.7854094417800119,
+      "confidence": "high",
+      "reason": "Procena ukupnog broja golova prelazi 2.",
+      "id": "562049:2plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_1plus",
+      "group": "Golovi timova",
+      "label": "Middlesbrough FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.6988057880877979,
+      "confidence": "medium",
+      "reason": "λ domaćina = 1.20.",
+      "id": "562049:home_1plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "home_2plus",
+      "group": "Golovi timova",
+      "label": "Middlesbrough FC daje 2+ gola",
+      "selection": "NE",
+      "selectionCode": "NE",
+      "probability": 0.6626272662068446,
+      "confidence": "medium",
+      "reason": "Verovatnoća da domaćin postigne bar 2 gola.",
+      "id": "562049:home_2plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_1plus",
+      "group": "Golovi timova",
+      "label": "Preston North End FC daje 1+ gol",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.8173164759472653,
+      "confidence": "high",
+      "reason": "λ gosta = 1.70.",
+      "id": "562049:away_1plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "away_2plus",
+      "group": "Golovi timova",
+      "label": "Preston North End FC daje 2+ gola",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.5067544850576164,
+      "confidence": "low",
+      "reason": "Verovatnoća da gost postigne bar 2 gola.",
+      "id": "562049:away_2plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1x2",
+      "group": "Prvo poluvreme",
+      "label": "Ishod prvog poluvremena (1X2)",
+      "selection": "Preston North End FC vodi na poluvremenu (2)",
+      "selectionCode": "2",
+      "probability": 0.3888020104094287,
+      "confidence": "low",
+      "reason": "Procena na osnovu λ/2 za oba tima.",
+      "id": "562049:ht_1x2",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "ht_1plus",
+      "group": "Prvo poluvreme",
+      "label": "1+ gol u prvom poluvremenu",
+      "selection": "DA",
+      "selectionCode": "DA",
+      "probability": 0.7654297119062023,
+      "confidence": "high",
+      "reason": "Procena da u prvom poluvremenu padne bar jedan gol.",
+      "id": "562049:ht_1plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_x2_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: X2 + GG",
+      "selection": "Preston North End FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.4170345192740761,
+      "confidence": "low",
+      "reason": "Gost ne gubi i oba tima daju gol.",
+      "id": "562049:combo_x2_gg",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_gg",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + GG",
+      "selection": "Middlesbrough FC ne gubi + oba tima daju gol",
+      "selectionCode": "DA",
+      "probability": 0.29077925401000426,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi i oba tima daju gol.",
+      "id": "562049:combo_1x_gg",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    },
+    {
+      "key": "combo_1x_3plus",
+      "group": "Kombinacije",
+      "label": "Kombinacija: 1X + 3+",
+      "selection": "Middlesbrough FC ne gubi + 3+ gola",
+      "selectionCode": "DA",
+      "probability": 0.28206895144045463,
+      "confidence": "low",
+      "reason": "Domaćin ne gubi uz najmanje 3 gola.",
+      "id": "562049:combo_1x_3plus",
+      "fixtureId": 562049,
+      "kickoff": "2027-01-01T15:00:00Z",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "league": "Championship",
+      "status": "pending"
+    }
+  ],
+  "form": {
+    "home": {
+      "teamId": 343,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562046,
+          "date": "2026-12-29T19:45:00Z",
+          "timestamp": 1798573500,
+          "leagueName": "Championship",
+          "round": 24,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 60,
+            "name": "Bolton Wanderers FC",
+            "logo": "https://crests.football-data.org/60.png"
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2
+        },
+        {
+          "id": 562013,
+          "date": "2026-12-19T15:00:00Z",
+          "timestamp": 1797692400,
+          "leagueName": "Championship",
+          "round": 22,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 325,
+            "name": "Portsmouth FC",
+            "logo": "https://crests.football-data.org/325.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561988,
+          "date": "2026-12-05T12:30:00Z",
+          "timestamp": 1796473800,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 342,
+            "name": "Derby County FC",
+            "logo": "https://crests.football-data.org/342.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561954,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561943,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "logo": "https://crests.football-data.org/343.png"
+          },
+          "away": {
+            "id": 387,
+            "name": "Bristol City FC",
+            "logo": "https://crests.football-data.org/387.png"
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0
+        }
+      ],
+      "averages": {
+        "goalsFor": 1.8,
+        "goalsAgainst": 0.8,
+        "pointsPerGame": 2.6
+      }
+    },
+    "away": {
+      "teamId": 1081,
+      "sampleSize": 5,
+      "required": 5,
+      "matches": [
+        {
+          "id": 562037,
+          "date": "2026-12-29T19:45:00Z",
+          "timestamp": 1798573500,
+          "leagueName": "Championship",
+          "round": 24,
+          "home": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "logo": "https://crests.football-data.org/74.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 6
+          },
+          "goalsFor": 6,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 562023,
+          "date": "2026-12-19T12:30:00Z",
+          "timestamp": 1797683400,
+          "leagueName": "Championship",
+          "round": 22,
+          "home": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "logo": "https://crests.football-data.org/72.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561987,
+          "date": "2026-12-06T12:00:00Z",
+          "timestamp": 1796558400,
+          "leagueName": "Championship",
+          "round": 19,
+          "home": {
+            "id": 328,
+            "name": "Burnley FC",
+            "logo": "https://crests.football-data.org/328.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        },
+        {
+          "id": 561953,
+          "date": "2026-11-24T19:45:00Z",
+          "timestamp": 1795549500,
+          "leagueName": "Championship",
+          "round": 17,
+          "home": {
+            "id": 715,
+            "name": "Cardiff City FC",
+            "logo": "https://crests.football-data.org/715.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0
+        },
+        {
+          "id": 561951,
+          "date": "2026-11-21T15:00:00Z",
+          "timestamp": 1795273200,
+          "leagueName": "Championship",
+          "round": 16,
+          "home": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "logo": "https://crests.football-data.org/563.png"
+          },
+          "away": {
+            "id": 1081,
+            "name": "Preston North End FC",
+            "logo": "https://crests.football-data.org/1081.png"
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1
+        }
+      ],
+      "averages": {
+        "goalsFor": 2.6,
+        "goalsAgainst": 0.6,
+        "pointsPerGame": 1.8
+      }
+    }
+  },
+  "h2h": {
+    "sampleSize": 0,
+    "matches": [],
+    "summary": {
+      "homeWins": 0,
+      "draws": 0,
+      "awayWins": 0,
+      "totalGoals": 0
+    }
+  },
+  "injuries": {
+    "available": false,
+    "home": [],
+    "away": []
+  },
+  "table": {
+    "available": true,
+    "home": {
+      "rank": 1,
+      "points": 48,
+      "played": 24,
+      "win": 14,
+      "draw": 6,
+      "lose": 4,
+      "goalsFor": 44,
+      "goalsAgainst": 27,
+      "goalsDiff": 17,
+      "form": null,
+      "group": "Championship"
+    },
+    "away": {
+      "rank": 24,
+      "points": 19,
+      "played": 24,
+      "win": 4,
+      "draw": 7,
+      "lose": 13,
+      "goalsFor": 29,
+      "goalsAgainst": 39,
+      "goalsDiff": -10,
+      "form": null,
+      "group": "Championship"
+    },
+    "note": null
+  },
+  "dataSources": [
+    "Football-Data.org: fixtures",
+    "Football-Data.org: standings",
+    "Football-Data.org: team matches"
+  ],
+  "limitations": [
+    "Formula koristi samo ligaške utakmice i prosečne golove.",
+    "Prvo poluvreme je model (λ/2), ne stvarni poluvremenski podatak.",
+    "Transferi, finansije, treneri, taktika, motivacija i vesti nisu dostupni u besplatnoj verziji."
+  ]
+}

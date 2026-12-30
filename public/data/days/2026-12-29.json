@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T23:27:51.227Z",
+  "updatedAt": "2026-12-30T06:11:06.111Z",
   "rawCount": 17,
   "fixtures": [
     {
@@ -10,8 +10,8 @@
       "timestamp": 1798572600,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -29,22 +29,28 @@
           "id": 322,
           "name": "Hull City AFC",
           "logo": "https://crests.football-data.org/322.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 341,
           "name": "Leeds United FC",
           "logo": "https://crests.football-data.org/341.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 5
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 3
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 5
+        },
         "extratime": null,
         "penalty": null
       },
@@ -58,8 +64,8 @@
       "timestamp": 1798572600,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -87,12 +93,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": null,
         "penalty": null
       },
@@ -106,8 +118,8 @@
       "timestamp": 1798575300,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -135,12 +147,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
         "extratime": null,
         "penalty": null
       },
@@ -154,8 +172,8 @@
       "timestamp": 1798569900,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -183,12 +201,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
         "extratime": null,
         "penalty": null
       },
@@ -202,8 +226,8 @@
       "timestamp": 1798577100,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -221,22 +245,28 @@
           "id": 1903,
           "name": "Sport Lisboa e Benfica",
           "logo": "https://crests.football-data.org/1903.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 498,
           "name": "Sporting Clube de Portugal",
           "logo": "https://crests.football-data.org/498.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
         "extratime": null,
         "penalty": null
       },
@@ -250,8 +280,8 @@
       "timestamp": 1798567200,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -269,22 +299,28 @@
           "id": 404,
           "name": "Wrexham AFC",
           "logo": "https://crests.football-data.org/404.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 59,
           "name": "Blackburn Rovers FC",
           "logo": "https://crests.football-data.org/59.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": null,
         "penalty": null
       },
@@ -298,8 +334,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -317,22 +353,28 @@
           "id": 74,
           "name": "West Bromwich Albion FC",
           "logo": "https://crests.football-data.org/74.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 1081,
           "name": "Preston North End FC",
           "logo": "https://crests.football-data.org/1081.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 6
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 4
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 6
+        },
         "extratime": null,
         "penalty": null
       },
@@ -346,8 +388,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -375,12 +417,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
         "extratime": null,
         "penalty": null
       },
@@ -394,8 +442,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -423,12 +471,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
         "extratime": null,
         "penalty": null
       },
@@ -442,8 +496,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -471,12 +525,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
         "extratime": null,
         "penalty": null
       },
@@ -490,8 +550,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -509,22 +569,28 @@
           "id": 68,
           "name": "Norwich City FC",
           "logo": "https://crests.football-data.org/68.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 348,
           "name": "Charlton Athletic FC",
           "logo": "https://crests.football-data.org/348.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": null,
         "penalty": null
       },
@@ -538,8 +604,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -557,22 +623,28 @@
           "id": 328,
           "name": "Burnley FC",
           "logo": "https://crests.football-data.org/328.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 1126,
           "name": "Lincoln City FC",
           "logo": "https://crests.football-data.org/1126.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": null,
         "penalty": null
       },
@@ -586,8 +658,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -605,22 +677,28 @@
           "id": 343,
           "name": "Middlesbrough FC",
           "logo": "https://crests.football-data.org/343.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 60,
           "name": "Bolton Wanderers FC",
           "logo": "https://crests.football-data.org/60.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
         "extratime": null,
         "penalty": null
       },
@@ -634,8 +712,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -653,22 +731,28 @@
           "id": 387,
           "name": "Bristol City FC",
           "logo": "https://crests.football-data.org/387.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 70,
           "name": "Stoke City FC",
           "logo": "https://crests.football-data.org/70.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 3
+        },
         "extratime": null,
         "penalty": null
       },
@@ -682,8 +766,8 @@
       "timestamp": 1798573500,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -701,22 +785,28 @@
           "id": 384,
           "name": "Millwall FC",
           "logo": "https://crests.football-data.org/384.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 325,
           "name": "Portsmouth FC",
           "logo": "https://crests.football-data.org/325.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 2
+        },
         "extratime": null,
         "penalty": null
       },
@@ -730,8 +820,8 @@
       "timestamp": 1798574400,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -749,22 +839,28 @@
           "id": 332,
           "name": "Birmingham City FC",
           "logo": "https://crests.football-data.org/332.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 715,
           "name": "Cardiff City FC",
           "logo": "https://crests.football-data.org/715.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 4
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 4
+        },
         "extratime": null,
         "penalty": null
       },
@@ -778,8 +874,8 @@
       "timestamp": 1798575300,
       "timezone": "UTC",
       "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
+        "short": "FINISHED",
+        "long": "FINISHED",
         "elapsed": null,
         "extra": null
       },
@@ -797,22 +893,28 @@
           "id": 340,
           "name": "Southampton FC",
           "logo": "https://crests.football-data.org/340.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 563,
           "name": "West Ham United FC",
           "logo": "https://crests.football-data.org/563.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 3
+        },
         "extratime": null,
         "penalty": null
       },
@@ -1507,6 +1609,202 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-661331453f11",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_6_national-league-north",
+        "name": "National League North",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "24. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "South Shields",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Darlington",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-51c1957d7be9",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_7_northern-premier-league",
+        "name": "Northern Premier League",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "19. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Leek",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Alfreton",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-322317b6a825",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_5_national-league",
+        "name": "National League",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Boston United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Harrogate Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-425f3ba6675d",
+      "date": "2026-12-29T19:45:00.000Z",
+      "timestamp": 1798573500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_5_national-league",
+        "name": "National League",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wealdstone",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Eastleigh",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-5fee11d246f3",
       "date": "2026-12-29T19:45:00.000Z",
       "timestamp": 1798573500,
@@ -2046,202 +2344,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-322317b6a825",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_5_national-league",
-        "name": "National League",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Boston United",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Harrogate Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-425f3ba6675d",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_5_national-league",
-        "name": "National League",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wealdstone",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Eastleigh",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-661331453f11",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_6_national-league-north",
-        "name": "National League North",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "24. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "South Shields",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Darlington",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-51c1957d7be9",
-      "date": "2026-12-29T19:45:00.000Z",
-      "timestamp": 1798573500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_7_northern-premier-league",
-        "name": "Northern Premier League",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "19. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Leek",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Alfreton",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-f018fbea05ba",
       "date": "2026-12-29T20:00:00.000Z",
       "timestamp": 1798574400,
@@ -2308,16 +2410,6 @@
       "top": 0.5768099188731565
     },
     {
-      "fixtureId": 567393,
-      "status": "ready",
-      "top": 0.5768099188731565
-    },
-    {
-      "fixtureId": 567397,
-      "status": "ready",
-      "top": 0.4561868841166705
-    },
-    {
       "fixtureId": 562044,
       "status": "ready",
       "top": 0.5305463165333173
@@ -2376,6 +2468,16 @@
       "fixtureId": 562041,
       "status": "ready",
       "top": 0.5768099188731565
+    },
+    {
+      "fixtureId": 567393,
+      "status": "ready",
+      "top": 0.5768099188731565
+    },
+    {
+      "fixtureId": 567397,
+      "status": "ready",
+      "top": 0.4561868841166705
     }
   ],
   "openMatchdayCount": 30
