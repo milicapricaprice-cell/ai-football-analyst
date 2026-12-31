@@ -6,12 +6,46 @@ const TEAM_STOPWORDS = new Set([
   'gd', 'gk', 'fk', 'sk', 'sv', 'tsg', 'vfb', 'fsv', 'ofk', 'nk', 'hnk', 'bk', 'ce',
 ]);
 
+// Common short names used by API-Football and other sources.
+const TEAM_ALIASES = {
+  'wolves': 'wolverhampton wanderers',
+  'qpr': 'queens park rangers',
+  'west brom': 'west bromwich albion',
+  'man utd': 'manchester united',
+  'man united': 'manchester united',
+  'man city': 'manchester city',
+  'spurs': 'tottenham hotspur',
+  'nottm forest': 'nottingham forest',
+  'forest': 'nottingham forest',
+  'newcastle': 'newcastle united',
+  'brighton': 'brighton hove albion',
+  'west ham': 'west ham united',
+  'stoke': 'stoke city',
+  'swansea': 'swansea city',
+  'hull': 'hull city',
+  'cardiff': 'cardiff city',
+  'norwich': 'norwich city',
+  'leeds': 'leeds united',
+  'coventry': 'coventry city',
+  'ipswich': 'ipswich town',
+  'derby': 'derby county',
+  'preston': 'preston north end',
+  'blackburn': 'blackburn rovers',
+  'birmingham': 'birmingham city',
+  'lincoln': 'lincoln city',
+  'palace': 'crystal palace',
+  'villa': 'aston villa',
+  'leicester': 'leicester city',
+  'sheffield utd': 'sheffield united',
+  'sheffield wed': 'sheffield wednesday',
+};
+
 export function stripDiacritics(value) {
   return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
 export function teamKey(name) {
-  return stripDiacritics(name)
+  const key = stripDiacritics(name)
     .toLowerCase()
     .replace(/&/g, ' and ')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -20,6 +54,7 @@ export function teamKey(name) {
     .filter((token) => token && !TEAM_STOPWORDS.has(token))
     .join(' ')
     .trim();
+  return TEAM_ALIASES[key] || key;
 }
 
 // Short display name for third-party event search (e.g. "CD Santa Clara" -> "Santa Clara").
