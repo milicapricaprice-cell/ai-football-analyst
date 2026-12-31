@@ -4,7 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { FootballApi, sleep, apiDateKey } from './lib/api.mjs';
 import { leaguePriority, groupForFixture, isPriorityFixture, FREE_TIER } from './lib/leagues.mjs';
 import { computeLambdas, analyzeMatch, buildTips, FORMULA_VERSION } from './lib/formula.mjs';
-import { settleTip, normalizeResult, summarizeTips } from './lib/settle.mjs';
+import { settleTip, normalizeResult, summarizeTips, mapStatus } from './lib/settle.mjs';
+import { apiFootballKeyValid } from './lib/apiFootball.mjs';
 import * as store from './lib/store.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -13,14 +14,16 @@ const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : pat
 const STATE_FILE = path.join(DATA_DIR, 'state.json');
 const STANDINGS_CACHE_DIR = path.join(ROOT, 'pipeline', 'cache', 'standings');
 const SYNC_NOW = process.env.SYNC_NOW ? new Date(process.env.SYNC_NOW) : new Date();
-const API_KEY = process.env.FOOTBALL_DATA_KEY || process.env.API_FOOTBALL_KEY || '';
+const API_KEY = process.env.FOOTBALL_DATA_KEY || '';
 const API_KEY_VALID = API_KEY.length > 0 && !/[^A-Za-z0-9]/.test(API_KEY);
+const AF_KEY_VALID = apiFootballKeyValid(process.env.API_FOOTBALL_KEY || '');
 const DAILY_API_BUDGET = Number(process.env.API_DAILY_BUDGET || 96);
 const DAILY_ANALYSIS_CAP = Number(process.env.ANALYSIS_DAILY_CAP || 10);
 const MIN_INTERVAL_MS = Number(process.env.API_MIN_INTERVAL_MS || 6500);
 const API_BASE_URL = process.env.API_BASE_URL || 'https://api.football-data.org/v4';
 const BELGRADE_TZ = 'Europe/Belgrade';
 const HORIZON_DAYS = Number(process.env.SYNC_HORIZON_DAYS || 3);
+const BACKFILL_DAYS = Number(process.env.RESULTS_BACKFILL_DAYS || 12);
 
 function log(...args) { console.log('[sync]', ...args); }
 
@@ -86,6 +89,7 @@ function normalizeFixture(raw, state, analysisIndex) {
   const area = raw.area || {};
   const season = raw.season || {};
   const status = raw.status || 'SCHEDULED';
+  const statusShort = mapStatus(status);
   const score = raw.score || {};
   const ft = score.fullTime || {};
   const ht = score.halfTime || {};
@@ -94,11 +98,12 @@ function normalizeFixture(raw, state, analysisIndex) {
   const league = { id: competition.id, name: competition.name, country: area.name, logo: competition.emblem, flag: area.flag, round: raw.matchday, season: season.id };
   const fixture = {
     id: raw.id,
+    source: 'football-data',
     date: raw.utcDate,
     timestamp: raw.utcDate ? Math.floor(new Date(raw.utcDate).getTime() / 1000) : null,
     timezone: 'UTC',
     status: {
-      short: status,
+      short: statusShort,
       long: status,
       elapsed: raw.minute ?? null,
       extra: raw.injuryTime ?? null,
@@ -123,15 +128,6 @@ function normalizeFixture(raw, state, analysisIndex) {
   else if (existingAnalysis?.status === 'unavailable') fixture.analysisStatus = 'insufficient';
   else fixture.analysisStatus = 'unknown';
   return fixture;
-}
-
-function hasAnalysisFile(analysis) {
-  return !!analysis;
-}
-
-function isFreePlanDateError(error) {
-  const message = String(error?.message || error || '');
-  return /free plan/i.test(message) && /access to this date/i.test(message);
 }
 
 async function main() {
@@ -173,106 +169,92 @@ async function main() {
   }
 
   if (!API_KEY) {
-    log('FOOTBALL_DATA_KEY nije podešen. Preskačem ažuriranje podataka.');
+    log('FOOTBALL_DATA_KEY nije podešen. Preskačem Football-Data.org ažuriranje.');
     await finalizeMeta(state, api, analysisIndex);
     await writeState(state);
     return;
   }
 
   if (!API_KEY_VALID) {
-    log('API_FOOTBALL_KEY nije ispravan. Ključ sme da sadrži samo engleska slova (A-Z, a-z) i brojeve (0-9), bez razmaka i naših slova (š, đ, č, ć, ž). Preskačem ažuriranje podataka.');
+    log('FOOTBALL_DATA_KEY nije ispravan. Ključ sme da sadrži samo engleska slova (A-Z, a-z) i brojeve (0-9), bez razmaka i naših slova (š, đ, č, ć, ž). Preskačem Football-Data.org ažuriranje.');
     await finalizeMeta(state, api, analysisIndex);
     await writeState(state);
     return;
   }
 
-  // Calendar window
-  const datesToFetch = [];
-  const fetchRules = {};
-  // always today
-  datesToFetch.push(todayKey);
-  fetchRules[todayKey] = 'always';
-  // yesterday..+horizon
-  for (let delta = -1; delta <= HORIZON_DAYS; delta += 1) {
-    if (delta === 0) continue;
-    const key = addDays(todayKey, delta);
-    datesToFetch.push(key);
-  }
-
+  // Calendar + results window: today-BACKFILL_DAYS .. today+HORIZON_DAYS.
+  // One call per competition covers all days (calendar and finished results).
+  const windowDates = [];
+  for (let delta = -BACKFILL_DAYS; delta <= HORIZON_DAYS; delta += 1) windowDates.push(addDays(todayKey, delta));
   const lastFetch = state.lastCalendarFetch || {};
   const dayFiles = {};
   const allFixturesByDate = {};
+  const existingByDate = {};
+  for (const date of windowDates) {
+    existingByDate[date] = await store.readJson(store.dayFilePath(DATA_DIR, date), null);
+  }
 
-  for (const date of [...new Set(datesToFetch)]) {
-    const previous = lastFetch[date];
-    let shouldFetch = false;
-    if (!previous) shouldFetch = true;
-    else {
-      const previousDate = String(previous).slice(0, 10);
-      const ageHours = (SYNC_NOW.getTime() - new Date(previous).getTime()) / 3600000;
-      if (date === todayKey) shouldFetch = ageHours >= 1.5;
-      else if (date === addDays(todayKey, -1)) shouldFetch = previousDate !== todayKey;
-      else if (date === addDays(todayKey, 1)) shouldFetch = ageHours >= 8;
-      else shouldFetch = previousDate !== todayKey;
+  const freshFdByDate = {};
+  let fdFetchOk = false;
+  let fdFetchedComps = 0;
+  let fdFailedComps = 0;
+  if (api.usedToday + FREE_TIER.size + 6 <= DAILY_API_BUDGET) {
+    const rangeFrom = addDays(todayKey, -BACKFILL_DAYS);
+    const rangeTo = addDays(todayKey, HORIZON_DAYS);
+    for (const compId of FREE_TIER) {
+      try {
+        log(`Dohvatam Football-Data.org takmičenje ${compId} (${rangeFrom}..${rangeTo})...`);
+        const cjson = await api.request(`/competitions/${compId}/matches`, { dateFrom: rangeFrom, dateTo: rangeTo });
+        const matches = cjson?.matches || [];
+        fdFetchedComps += 1;
+        for (const match of matches) {
+          const key = isoDayKey(match.utcDate);
+          if (!key) continue;
+          if (!freshFdByDate[key]) freshFdByDate[key] = [];
+          freshFdByDate[key].push(match);
+        }
+      } catch (e) {
+        fdFailedComps += 1;
+        log(`  comp ${compId}: ${e?.message || e}`);
+        if (/invalid|token|forbidden|unauthori[sz]ed|HTTP 401|HTTP 403/i.test(String(e?.message || e))) break;
+      }
     }
-    // Budget guard
-    if (shouldFetch && api.usedToday + 1 > DAILY_API_BUDGET - 4) {
-      shouldFetch = false;
-      log(`Preskačem ${date}: premalo budžeta.`);
-    }
+    fdFetchOk = fdFetchedComps > 0;
+  } else {
+    log('Premalo Football-Data.org budžeta za kalendar; koristim postojeće dane.');
+  }
+  log(`Football-Data.org: ${fdFetchedComps}/${FREE_TIER.size} takmičenja, greške ${fdFailedComps}.`);
 
-    const existing = await store.readJson(store.dayFilePath(DATA_DIR, date), null);
-    if (existing && !shouldFetch) {
-      dayFiles[date] = existing;
-      allFixturesByDate[date] = existing.fixtures || [];
-      continue;
-    }
-
-    if (!shouldFetch) {
+  for (const date of windowDates) {
+    const existing = existingByDate[date];
+    const previous = existing?.fixtures || [];
+    if (!fdFetchOk) {
+      // Fallback: keep existing day data (open-matchday + API-Football + cached F-D).
       if (existing) {
         dayFiles[date] = existing;
-        allFixturesByDate[date] = existing.fixtures || [];
+        allFixturesByDate[date] = previous;
       }
       continue;
     }
-
-    try {
-      log(`Dohvatam kalendar za ${date}...`);
-      const rawFixtures = [];
-      for (const compId of FREE_TIER) {
-        try {
-          const cjson = await api.request(`/competitions/${compId}/matches`, { dateFrom: date, dateTo: date });
-          const cm = cjson?.matches || [];
-          rawFixtures.push(...cm);
-        } catch (e) {
-          log(`  comp ${compId}: ${e?.message || e}`);
-        }
-      }
-      log(`Datum ${date}: sirovo ${rawFixtures.length} utakmica`);
-      const selected = rawFixtures.filter((f) => isPriorityFixture(f));
-      const normalized = selected.map((f) => normalizeFixture(f, state, analysisIndex));
-      // assign analysis status later
-      const dayData = {
-        schemaVersion: 1,
-        date,
-        updatedAt: SYNC_NOW.toISOString(),
-        rawCount: rawFixtures.length,
-        fixtures: normalized,
-        analyses: [],
-      };
-      dayFiles[date] = dayData;
-      allFixturesByDate[date] = normalized;
-      lastFetch[date] = SYNC_NOW.toISOString();
-      state.planUnavailableDates = state.planUnavailableDates.filter((d) => d !== date);
-      await store.writeJson(store.dayFilePath(DATA_DIR, date), dayData);
-    } catch (error) {
-      log(`Greška za ${date}: ${error?.message || error}`);
-      const errData = { schemaVersion: 1, date, updatedAt: SYNC_NOW.toISOString(), rawCount: 0, error: String(error?.message || error), fixtures: [], analyses: [] };
-      dayFiles[date] = errData;
-      allFixturesByDate[date] = [];
-      await store.writeJson(store.dayFilePath(DATA_DIR, date), errData);
-      if (existing) { /* keep existing fixtures as fallback */ }
-    }
+    const keepOthers = previous.filter((f) => f.source === 'open-matchday' || f.source === 'api-football');
+    const rawFixtures = freshFdByDate[date] || [];
+    const selected = rawFixtures.filter((f) => isPriorityFixture(f));
+    const normalized = selected.map((f) => normalizeFixture(f, state, analysisIndex));
+    const merged = sortFixtures([...keepOthers, ...normalized]);
+    if (!existing && merged.length === 0) continue;
+    const dayData = {
+      schemaVersion: 1,
+      date,
+      updatedAt: SYNC_NOW.toISOString(),
+      rawCount: rawFixtures.length,
+      fixtures: merged,
+      analyses: existing?.analyses || [],
+    };
+    dayFiles[date] = dayData;
+    allFixturesByDate[date] = merged;
+    lastFetch[date] = SYNC_NOW.toISOString();
+    state.planUnavailableDates = state.planUnavailableDates.filter((d) => d !== date);
+    await store.writeJson(store.dayFilePath(DATA_DIR, date), dayData);
   }
 
   state.lastCalendarFetch = lastFetch;
@@ -322,8 +304,6 @@ async function main() {
   }
 
   // Form fetcher
-  const formFrom = addDays(todayKey, -150);
-  const formTo = todayKey;
   async function fetchTeamForm(teamId, leagueId, side) {
     if (api.usedToday + 1 > DAILY_API_BUDGET - 2) throw new Error('Budget');
     const json = await api.request(`/teams/${teamId}/matches`, { status: 'FINISHED', limit: 15 });
@@ -352,12 +332,31 @@ async function main() {
     });
   }
 
-  async function fetchH2H(homeId, awayId) {
-    return [];
-  }
-
-  async function fetchInjuries(fixtureId) {
-    return null;
+  async function fetchH2H(homeId, awayId, fixtureId) {
+    if (!fixtureId) return [];
+    if (api.usedToday + 1 > DAILY_API_BUDGET - 2) return [];
+    try {
+      const json = await api.request(`/matches/${fixtureId}/head2head`, { limit: 10 });
+      const raw = json?.matches || [];
+      return raw
+        .filter((m) => m?.homeTeam?.id && m?.awayTeam?.id)
+        .sort((a, b) => new Date(b.utcDate).getTime() - new Date(a.utcDate).getTime())
+        .slice(0, 10)
+        .map((m) => ({
+          id: m.id,
+          date: m.utcDate,
+          league: { name: m.competition?.name || null },
+          home: { id: m.homeTeam.id, name: m.homeTeam.name, logo: m.homeTeam.crest || null },
+          away: { id: m.awayTeam.id, name: m.awayTeam.name, logo: m.awayTeam.crest || null },
+          goals: {
+            home: m.score?.fullTime?.home ?? null,
+            away: m.score?.fullTime?.away ?? null,
+          },
+        }));
+    } catch (error) {
+      log(`H2H ${fixtureId}: ${error?.message || error}`);
+      return [];
+    }
   }
 
   // Candidate selection
@@ -404,7 +403,7 @@ async function main() {
       log(`Analiziram ${fixture.teams.home.name} vs ${fixture.teams.away.name} (${date})...`);
       const homeForm = await fetchTeamForm(homeId, leagueId, 'home');
       const awayForm = await fetchTeamForm(awayId, leagueId, 'away');
-      const h2h = await fetchH2H(homeId, awayId);
+      const h2h = await fetchH2H(homeId, awayId, fixture.id);
       const standings = await getStandings(leagueId, season).catch(() => null);
 
       const homeStats = homeForm.map((m) => ({ goalsFor: m.goalsFor, goalsAgainst: m.goalsAgainst }));
@@ -580,9 +579,10 @@ async function main() {
         f.analysisStatus = 'insufficient';
         analysesForDay.push({ fixtureId: f.id, status: 'unavailable' });
       } else {
-        const kickoff = new Date(f.date).getTime();
         const dayOffset = Math.round((new Date(`${date}T12:00:00Z`).getTime() - new Date(`${todayKey}T12:00:00Z`).getTime()) / 86400000);
-        if (f.status?.short === 'NS' || f.status?.short === 'TBD' || f.status?.short === 'SCHEDULED' || f.status?.short === 'TIMED') {
+        if (f.source === 'open-matchday' || f.source === 'api-football') {
+          f.analysisStatus = 'no_coverage';
+        } else if (f.status?.short === 'NS' || f.status?.short === 'TBD') {
           if (dayOffset > 1) f.analysisStatus = 'upcoming';
           else f.analysisStatus = 'limit';
         } else {
@@ -595,8 +595,8 @@ async function main() {
     await store.writeJson(store.dayFilePath(DATA_DIR, date), dayData);
   }
 
-  // Settle tips using fresh day files
-  await settlePendingTips(dayFiles, analysisIndex);
+  // Settle tips using fresh and cached day files
+  await settlePendingTips(dayFiles);
 
   // Prune old files
   await store.deleteOlderThan(path.join(DATA_DIR, 'days'), 14, SYNC_NOW);
@@ -620,12 +620,17 @@ function pointsPerGame(matches, teamId) {
   return matches.length ? points / matches.length : 0;
 }
 
-async function settlePendingTips(dayFiles, analysisIndex) {
+async function settlePendingTips(dayFiles) {
   const tipsFile = store.tipsFilePath(DATA_DIR);
   const tipsData = await store.readJson(tipsFile, { schemaVersion: 1, updatedAt: null, tips: [], summary: {} });
   if (!tipsData.tips?.length) return;
 
   const fixtureMap = new Map();
+  const diskFiles = await store.listFiles(path.join(DATA_DIR, 'days'));
+  for (const file of diskFiles) {
+    const diskDay = await store.readJson(file, null);
+    for (const f of diskDay?.fixtures || []) fixtureMap.set(String(f.id), f);
+  }
   for (const dayData of Object.values(dayFiles)) {
     for (const f of dayData?.fixtures || []) fixtureMap.set(String(f.id), f);
   }
@@ -665,9 +670,10 @@ async function finalizeMeta(state, api, analysisIndex, dayFiles = {}) {
 
   const meta = {
     schemaVersion: 1,
-    configured: API_KEY_VALID,
-    source: 'Football-Data.org',
-    sourceUrl: 'https://www.football-data.org/',
+    configured: API_KEY_VALID || AF_KEY_VALID,
+    source: 'API-Football + Football-Data.org',
+    sourceUrl: 'https://www.api-football.com/',
+    footballData: { configured: API_KEY_VALID, usedToday: api.usedToday, dailyBudget: DAILY_API_BUDGET },
     updatedAt: SYNC_NOW.toISOString(),
     apiDate: api.apiDate || state.apiDate,
     apiUsedToday: api.usedToday ?? state.apiUsedToday,
