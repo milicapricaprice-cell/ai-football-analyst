@@ -1,303 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T02:37:44.948Z",
+  "updatedAt": "2026-12-31T12:12:26.234Z",
   "rawCount": 0,
   "fixtures": [
-    {
-      "id": "omd-3bd3871043c2",
-      "date": "2026-12-31T02:00:00.000Z",
-      "timestamp": 1798682400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:CRC_1_primera-division",
-        "name": "Primera Division",
-        "country": "Kostarika",
-        "logo": null,
-        "flag": null,
-        "round": "21. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Cartagines",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Saprissa",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-402e91ed10c2",
-      "date": "2026-12-31T08:00:00.000Z",
-      "timestamp": 1798704000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:AUS_1_a-league",
-        "name": "A League",
-        "country": "Australija",
-        "logo": null,
-        "flag": null,
-        "round": "11. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Central Coast Mariners FC",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Melbourne City FC",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-0f7b0ca05b95",
-      "date": "2026-12-31T11:00:00.000Z",
-      "timestamp": 1798714800,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:POR_CUP_taca-de-portugal",
-        "name": "Taça de Portugal",
-        "country": "Portugal",
-        "logo": null,
-        "flag": null,
-        "round": "1. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Felgueiras",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Estrela",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d8ee9f87aaa6",
-      "date": "2026-12-31T11:15:00.000Z",
-      "timestamp": 1798715700,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:IRQ_1_stars-league",
-        "name": "Stars League",
-        "country": "Irak",
-        "logo": null,
-        "flag": null,
-        "round": "19. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Al Karkh",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Zakho",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-4e1782eb6250",
-      "date": "2026-12-31T11:15:00.000Z",
-      "timestamp": 1798715700,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:IRQ_1_stars-league",
-        "name": "Stars League",
-        "country": "Irak",
-        "logo": null,
-        "flag": null,
-        "round": "19. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Duhok",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Al Kahraba",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-1a97b5366e61",
-      "date": "2026-12-31T12:00:00.000Z",
-      "timestamp": 1798718400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:JOR_1_premier-league",
-        "name": "Premier League",
-        "country": "Jordan",
-        "logo": null,
-        "flag": null,
-        "round": "13. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Doqarah",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Al Ramtha",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
     {
       "id": "omd-10ae840fe92d",
       "date": "2026-12-31T12:30:00.000Z",
@@ -446,7 +152,7 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-74a5862c5ddb",
+      "id": "omd-c3bb7615585f",
       "date": "2026-12-31T13:00:00.000Z",
       "timestamp": 1798722000,
       "timezone": "UTC",
@@ -468,13 +174,13 @@
       "teams": {
         "home": {
           "id": null,
-          "name": "Coastal Union",
+          "name": "Polisi Tanzania",
           "logo": null,
           "winner": null
         },
         "away": {
           "id": null,
-          "name": "Mbeya City",
+          "name": "Simba",
           "logo": null,
           "winner": null
         }
@@ -524,55 +230,6 @@
         "away": {
           "id": null,
           "name": "Al Fayha",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-8f27b3ab483d",
-      "date": "2026-12-31T13:15:00.000Z",
-      "timestamp": 1798722900,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:TAN_1_ligi-kuu-bara",
-        "name": "Ligi Kuu Bara",
-        "country": "Tanzanija",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Polisi Tanzania",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Simba",
           "logo": null,
           "winner": null
         }
@@ -789,55 +446,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-1dad41e30429",
-      "date": "2026-12-31T16:00:00.000Z",
-      "timestamp": 1798732800,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:TAN_1_ligi-kuu-bara",
-        "name": "Ligi Kuu Bara",
-        "country": "Tanzanija",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "JKT Tanzania",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Mashujaa",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-9ef9573f7847",
       "date": "2026-12-31T17:00:00.000Z",
       "timestamp": 1798736400,
@@ -885,8 +493,253 @@
       "group": "ostalo",
       "analysisStatus": "no_coverage",
       "source": "open-matchday"
+    },
+    {
+      "id": "omd-1e0f7c611e65",
+      "date": "2026-12-31T17:15:00.000Z",
+      "timestamp": 1798737300,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:TAN_1_ligi-kuu-bara",
+        "name": "Ligi Kuu Bara",
+        "country": "Tanzanija",
+        "logo": null,
+        "flag": null,
+        "round": "16. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "JKT Tanzania",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Mashujaa",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-a7c37a9529b6",
+      "date": "2026-12-31T20:00:00.000Z",
+      "timestamp": 1798747200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:JAM_1_premier-league",
+        "name": "Premier League",
+        "country": "Jamajka",
+        "logo": null,
+        "flag": null,
+        "round": "17. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Cavalier",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Mount Pleasant",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-bbd7f93b412e",
+      "date": "2026-12-31T20:00:00.000Z",
+      "timestamp": 1798747200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:JAM_1_premier-league",
+        "name": "Premier League",
+        "country": "Jamajka",
+        "logo": null,
+        "flag": null,
+        "round": "17. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Portmore",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Arnett Gardens",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7145e9cb6ad0",
+      "date": "2026-12-31T20:00:00.000Z",
+      "timestamp": 1798747200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:JAM_1_premier-league",
+        "name": "Premier League",
+        "country": "Jamajka",
+        "logo": null,
+        "flag": null,
+        "round": "17. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Racing United",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Molynes",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-f403d4ccbc78",
+      "date": "2026-12-31T20:00:00.000Z",
+      "timestamp": 1798747200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:JAM_1_premier-league",
+        "name": "Premier League",
+        "country": "Jamajka",
+        "logo": null,
+        "flag": null,
+        "round": "17. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Tivoli",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Tru-Juice",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
     }
   ],
   "analyses": [],
-  "openMatchdayCount": 18
+  "openMatchdayCount": 15
 }
