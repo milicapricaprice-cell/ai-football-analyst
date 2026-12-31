@@ -4,7 +4,7 @@
   "analysisDate": "2026-12-31",
   "processedToday": 0,
   "analyzedToday": 0,
-  "lastRunAt": "2026-12-31T16:50:02.377Z",
+  "lastRunAt": "2026-12-31T17:58:43.111Z",
   "availableDates": [],
   "lastCalendarFetch": {
     "2026-12-24": "2026-12-25T00:25:52.524Z",
@@ -21,5 +21,69 @@
     "2027-01-03": "2026-12-31T02:31:20.344Z"
   },
   "standingsCache": {},
-  "planUnavailableDates": []
+  "planUnavailableDates": [],
+  "afDateCache": {
+    "2026-12-30": "2026-12-31T17:58:44.417Z",
+    "2026-12-31": "2026-12-31T17:58:44.417Z",
+    "2027-01-01": "2026-12-31T17:58:44.417Z"
+  },
+  "tsdbCache": {
+    "560703": {
+      "statusShort": "FT",
+      "home90": 2,
+      "away90": 0,
+      "htHome": null,
+      "htAway": null,
+      "source": "thesportsdb",
+      "sourceEvent": "Manchester United vs Nottingham Forest",
+      "fetchedAt": "2026-12-31T17:58:44.417Z"
+    },
+    "560704": {
+      "statusShort": "FT",
+      "home90": 1,
+      "away90": 1,
+      "htHome": null,
+      "htAway": null,
+      "source": "thesportsdb",
+      "sourceEvent": "Crystal Palace vs Arsenal",
+      "fetchedAt": "2026-12-31T17:58:44.417Z"
+    },
+    "560706": {
+      "statusShort": "FT",
+      "home90": 1,
+      "away90": 3,
+      "htHome": null,
+      "htAway": null,
+      "source": "thesportsdb",
+      "sourceEvent": "Coventry City vs Chelsea",
+      "fetchedAt": "2026-12-31T17:58:44.417Z"
+    },
+    "567395": {
+      "statusShort": "FT",
+      "home90": 4,
+      "away90": 0,
+      "htHome": null,
+      "htAway": null,
+      "source": "thesportsdb",
+      "sourceEvent": "Santa Clara vs Estrela Amadora",
+      "fetchedAt": "2026-12-31T17:58:44.417Z"
+    }
+  },
+  "afDate": "2026-12-31",
+  "afUsedToday": 4,
+  "afStatus": {
+    "plan": "Free",
+    "accessibleDates": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "usedToday": 4,
+    "limit": 100,
+    "active": true,
+    "requestsLimitDay": 100,
+    "checkedAt": "2026-12-31T17:58:44.417Z",
+    "updatedAt": "2026-12-31T17:58:44.417Z"
+  },
+  "lastResultsRunAt": "2026-12-31T17:58:44.417Z"
 }

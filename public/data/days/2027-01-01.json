@@ -1,9 +1,548 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2026-12-31T16:51:14.606Z",
+  "updatedAt": "2026-12-31T17:58:44.417Z",
   "rawCount": 0,
   "fixtures": [
+    {
+      "id": 560724,
+      "source": "football-data",
+      "date": "2027-01-01T20:00:00Z",
+      "timestamp": 1798833600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 19,
+        "season": 2502
+      },
+      "teams": {
+        "home": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "logo": "https://crests.football-data.org/341.png",
+          "winner": null
+        },
+        "away": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
+    {
+      "id": 562059,
+      "source": "football-data",
+      "date": "2027-01-01T12:30:00Z",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 384,
+          "name": "Millwall FC",
+          "logo": "https://crests.football-data.org/384.png",
+          "winner": null
+        },
+        "away": {
+          "id": 76,
+          "name": "Wolverhampton Wanderers FC",
+          "logo": "https://crests.football-data.org/76.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready"
+    },
+    {
+      "id": 562049,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 343,
+          "name": "Middlesbrough FC",
+          "logo": "https://crests.football-data.org/343.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1081,
+          "name": "Preston North End FC",
+          "logo": "https://crests.football-data.org/1081.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
+    {
+      "id": 562050,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 340,
+          "name": "Southampton FC",
+          "logo": "https://crests.football-data.org/340.png",
+          "winner": null
+        },
+        "away": {
+          "id": 715,
+          "name": "Cardiff City FC",
+          "logo": "https://crests.football-data.org/715.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
+    {
+      "id": 562051,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 346,
+          "name": "Watford FC",
+          "logo": "https://crests.football-data.org/346.png",
+          "winner": null
+        },
+        "away": {
+          "id": 69,
+          "name": "Queens Park Rangers FC",
+          "logo": "https://crests.football-data.org/69.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready"
+    },
+    {
+      "id": 562053,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 342,
+          "name": "Derby County FC",
+          "logo": "https://crests.football-data.org/342.png",
+          "winner": null
+        },
+        "away": {
+          "id": 59,
+          "name": "Blackburn Rovers FC",
+          "logo": "https://crests.football-data.org/59.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
+    {
+      "id": 562054,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 332,
+          "name": "Birmingham City FC",
+          "logo": "https://crests.football-data.org/332.png",
+          "winner": null
+        },
+        "away": {
+          "id": 325,
+          "name": "Portsmouth FC",
+          "logo": "https://crests.football-data.org/325.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
+    {
+      "id": 562055,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "SCHEDULED",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 74,
+          "name": "West Bromwich Albion FC",
+          "logo": "https://crests.football-data.org/74.png",
+          "winner": null
+        },
+        "away": {
+          "id": 70,
+          "name": "Stoke City FC",
+          "logo": "https://crests.football-data.org/70.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready"
+    },
+    {
+      "id": 562056,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 68,
+          "name": "Norwich City FC",
+          "logo": "https://crests.football-data.org/68.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1126,
+          "name": "Lincoln City FC",
+          "logo": "https://crests.football-data.org/1126.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
+    {
+      "id": 562057,
+      "source": "football-data",
+      "date": "2027-01-01T15:00:00Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "round": 25,
+        "season": 2509
+      },
+      "teams": {
+        "home": {
+          "id": 72,
+          "name": "Swansea City AFC",
+          "logo": "https://crests.football-data.org/72.png",
+          "winner": null
+        },
+        "away": {
+          "id": 348,
+          "name": "Charlton Athletic FC",
+          "logo": "https://crests.football-data.org/348.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": null,
+      "group": "top",
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
+    },
     {
       "id": "omd-c70e91db5253",
       "date": "2027-01-01T04:00:00.000Z",
@@ -11,7 +550,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -45,13 +584,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-3db5a64ef0a5",
@@ -60,7 +606,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -94,13 +640,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-bbbfeb9c2dd0",
@@ -109,7 +662,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -143,13 +696,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-73b0e7a3b0e9",
@@ -158,7 +718,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -192,13 +752,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-c6fc67c38d3f",
@@ -256,7 +823,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -290,13 +857,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-86d4468c0e4a",
@@ -305,7 +879,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -339,13 +913,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-f58344821fa9",
@@ -354,7 +935,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -388,13 +969,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-e9f366d1b845",
@@ -403,7 +991,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -437,13 +1025,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-f2d49279baad",
@@ -501,7 +1096,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -535,13 +1130,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-d48097b06f5b",
@@ -550,7 +1152,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -584,13 +1186,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-c710ae916a65",
@@ -599,7 +1208,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -633,13 +1242,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-8cf2b2fe3c74",
@@ -648,7 +1264,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -682,13 +1298,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-ffb5f1e0720c",
@@ -697,7 +1320,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -731,13 +1354,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-695762d122e0",
@@ -795,7 +1425,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -829,13 +1459,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-326cb9b23237",
@@ -844,7 +1481,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -878,13 +1515,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-1c095b50f268",
@@ -893,7 +1537,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -927,13 +1571,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-4072662d0687",
@@ -991,7 +1642,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1025,13 +1676,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-8d4a52c38c94",
@@ -1040,7 +1698,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1074,13 +1732,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-41fd5dac1e11",
@@ -1089,7 +1754,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1123,13 +1788,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-619256144d8b",
@@ -1138,7 +1810,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1172,13 +1844,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-893dbadefdbd",
@@ -1187,7 +1866,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1221,13 +1900,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-c42dd42b6d2c",
@@ -1236,7 +1922,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1270,13 +1956,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-92682624257f",
@@ -1285,7 +1978,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1319,13 +2012,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-17540a23e726",
@@ -1334,7 +2034,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1368,13 +2068,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-769e2021170b",
@@ -1383,7 +2090,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1417,13 +2124,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-07193cd48e4d",
@@ -1432,7 +2146,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1466,13 +2180,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-70a9586bb0a0",
@@ -1481,7 +2202,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1515,15 +2236,4496 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
+    },
+    {
+      "id": "af-1667380",
+      "apiFootballId": 1667380,
+      "source": "api-football",
+      "date": "2027-01-01T05:45:00+01:00",
+      "timestamp": 1798778700,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:102",
+        "apiFootballId": 102,
+        "name": "Emperor Cup",
+        "country": "Japan",
+        "logo": "https://media.api-sports.io/football/leagues/102.png",
+        "flag": "https://media.api-sports.io/flags/jp.svg",
+        "round": "Final",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:290",
+          "apiFootballId": 290,
+          "name": "Kashima",
+          "logo": "https://media.api-sports.io/football/teams/290.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:293",
+          "apiFootballId": 293,
+          "name": "Gamba Osaka",
+          "logo": "https://media.api-sports.io/football/teams/293.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Mercari Stadium",
+        "city": "Kashima"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1632148",
+      "apiFootballId": 1632148,
+      "source": "api-football",
+      "date": "2027-01-01T07:00:00+01:00",
+      "timestamp": 1798783200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:190",
+        "apiFootballId": 190,
+        "name": "A-League Women",
+        "country": "Australia",
+        "logo": "https://media.api-sports.io/football/leagues/190.png",
+        "flag": "https://media.api-sports.io/flags/au.svg",
+        "round": "Regular Season - 10",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:1975",
+          "apiFootballId": 1975,
+          "name": "Newcastle Jets FC W",
+          "logo": "https://media.api-sports.io/football/teams/1975.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:17905",
+          "apiFootballId": 17905,
+          "name": "Wellington Phoenix W",
+          "logo": "https://media.api-sports.io/football/teams/17905.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Maitland Sports Ground",
+        "city": "Maitland"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1640155",
+      "apiFootballId": 1640155,
+      "source": "api-football",
+      "date": "2027-01-01T09:30:00+01:00",
+      "timestamp": 1798792200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:398",
+        "apiFootballId": 398,
+        "name": "Premier League",
+        "country": "Bangladesh",
+        "logo": "https://media.api-sports.io/football/leagues/398.png",
+        "flag": "https://media.api-sports.io/flags/bd.svg",
+        "round": "Regular Season - 11",
+        "season": 2027
+      },
+      "teams": {
+        "home": {
+          "id": "af:5011",
+          "apiFootballId": 5011,
+          "name": "Arambagh",
+          "logo": "https://media.api-sports.io/football/teams/5011.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:26882",
+          "apiFootballId": 26882,
+          "name": "PWD Sports Club",
+          "logo": "https://media.api-sports.io/football/teams/26882.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1640156",
+      "apiFootballId": 1640156,
+      "source": "api-football",
+      "date": "2027-01-01T09:30:00+01:00",
+      "timestamp": 1798792200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:398",
+        "apiFootballId": 398,
+        "name": "Premier League",
+        "country": "Bangladesh",
+        "logo": "https://media.api-sports.io/football/leagues/398.png",
+        "flag": "https://media.api-sports.io/flags/bd.svg",
+        "round": "Regular Season - 11",
+        "season": 2027
+      },
+      "teams": {
+        "home": {
+          "id": "af:10106",
+          "apiFootballId": 10106,
+          "name": "Bangladesh Police",
+          "logo": "https://media.api-sports.io/football/teams/10106.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:5012",
+          "apiFootballId": 5012,
+          "name": "Bashundhara Kings",
+          "logo": "https://media.api-sports.io/football/teams/5012.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Rafiq Uddin Bhuiyan Stadium",
+        "city": "Mymensingh"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1640157",
+      "apiFootballId": 1640157,
+      "source": "api-football",
+      "date": "2027-01-01T09:30:00+01:00",
+      "timestamp": 1798792200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:398",
+        "apiFootballId": 398,
+        "name": "Premier League",
+        "country": "Bangladesh",
+        "logo": "https://media.api-sports.io/football/leagues/398.png",
+        "flag": "https://media.api-sports.io/flags/bd.svg",
+        "round": "Regular Season - 11",
+        "season": 2027
+      },
+      "teams": {
+        "home": {
+          "id": "af:25416",
+          "apiFootballId": 25416,
+          "name": "Fakirerpool",
+          "logo": "https://media.api-sports.io/football/teams/25416.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:28428",
+          "apiFootballId": 28428,
+          "name": "Chattogram",
+          "logo": "https://media.api-sports.io/football/teams/28428.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 22702,
+        "name": "Shahid Barkat Stadium",
+        "city": "Gazipur"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1640158",
+      "apiFootballId": 1640158,
+      "source": "api-football",
+      "date": "2027-01-01T09:30:00+01:00",
+      "timestamp": 1798792200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:398",
+        "apiFootballId": 398,
+        "name": "Premier League",
+        "country": "Bangladesh",
+        "logo": "https://media.api-sports.io/football/leagues/398.png",
+        "flag": "https://media.api-sports.io/flags/bd.svg",
+        "round": "Regular Season - 11",
+        "season": 2027
+      },
+      "teams": {
+        "home": {
+          "id": "af:5014",
+          "apiFootballId": 5014,
+          "name": "Mohammedan Dhaka",
+          "logo": "https://media.api-sports.io/football/teams/5014.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:5013",
+          "apiFootballId": 5013,
+          "name": "Brothers Union",
+          "logo": "https://media.api-sports.io/football/teams/5013.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Rafiq Uddin Bhuiyan Stadium",
+        "city": "Mymensingh"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1667388",
+      "apiFootballId": 1667388,
+      "source": "api-football",
+      "date": "2027-01-01T10:00:00+01:00",
+      "timestamp": 1798794000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:588",
+        "apiFootballId": 588,
+        "name": "National League",
+        "country": "Myanmar",
+        "logo": "https://media.api-sports.io/football/leagues/588.png",
+        "flag": "https://media.api-sports.io/flags/mm.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:12528",
+          "apiFootballId": 12528,
+          "name": "Sagaing United",
+          "logo": "https://media.api-sports.io/football/teams/12528.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:8013",
+          "apiFootballId": 8013,
+          "name": "Yangon United",
+          "logo": "https://media.api-sports.io/football/teams/8013.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1621729",
+      "apiFootballId": 1621729,
+      "source": "api-football",
+      "date": "2027-01-01T11:00:00+01:00",
+      "timestamp": 1798797600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:496",
+        "apiFootballId": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "South - 17",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:6146",
+          "apiFootballId": 6146,
+          "name": "Hapoel Azor",
+          "logo": "https://media.api-sports.io/football/teams/6146.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:6201",
+          "apiFootballId": 6201,
+          "name": "Nordia Jerusalem",
+          "logo": "https://media.api-sports.io/football/teams/6201.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1621734",
+      "apiFootballId": 1621734,
+      "source": "api-football",
+      "date": "2027-01-01T11:20:00+01:00",
+      "timestamp": 1798798800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:496",
+        "apiFootballId": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "South - 17",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4500",
+          "apiFootballId": 4500,
+          "name": "Hapoel Hadera",
+          "logo": "https://media.api-sports.io/football/teams/4500.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:6171",
+          "apiFootballId": 6171,
+          "name": "Holon Yermiyahu",
+          "logo": "https://media.api-sports.io/football/teams/6171.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 11941,
+        "name": "Netanya Stadium",
+        "city": "Netanya"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1621445",
+      "apiFootballId": 1621445,
+      "source": "api-football",
+      "date": "2027-01-01T11:25:00+01:00",
+      "timestamp": 1798799100,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:496",
+        "apiFootballId": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "North - 17",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:6210",
+          "apiFootballId": 6210,
+          "name": "Tira",
+          "logo": "https://media.api-sports.io/football/teams/6210.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:20291",
+          "apiFootballId": 20291,
+          "name": "Maccabi K. Ata Bialik",
+          "logo": "https://media.api-sports.io/football/teams/20291.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1621447",
+      "apiFootballId": 1621447,
+      "source": "api-football",
+      "date": "2027-01-01T11:30:00+01:00",
+      "timestamp": 1798799400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:496",
+        "apiFootballId": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "North - 17",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4487",
+          "apiFootballId": 4487,
+          "name": "Hapoel Nazareth Illit",
+          "logo": "https://media.api-sports.io/football/teams/4487.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:4502",
+          "apiFootballId": 4502,
+          "name": "Ironi Nesher",
+          "logo": "https://media.api-sports.io/football/teams/4502.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1621442",
+      "apiFootballId": 1621442,
+      "source": "api-football",
+      "date": "2027-01-01T12:00:00+01:00",
+      "timestamp": 1798801200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:496",
+        "apiFootballId": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "North - 17",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:20101",
+          "apiFootballId": 20101,
+          "name": "Hapoel Ironi Karmiel",
+          "logo": "https://media.api-sports.io/football/teams/20101.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:22334",
+          "apiFootballId": 22334,
+          "name": "Hapoel Ironi Arraba",
+          "logo": "https://media.api-sports.io/football/teams/22334.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1621448",
+      "apiFootballId": 1621448,
+      "source": "api-football",
+      "date": "2027-01-01T12:00:00+01:00",
+      "timestamp": 1798801200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:496",
+        "apiFootballId": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "North - 17",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:20110",
+          "apiFootballId": 20110,
+          "name": "Tzeirey Tamra",
+          "logo": "https://media.api-sports.io/football/teams/20110.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:6197",
+          "apiFootballId": 6197,
+          "name": "Maccabi Neve Sha'anan",
+          "logo": "https://media.api-sports.io/football/teams/6197.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634530",
+      "apiFootballId": 1634530,
+      "source": "api-football",
+      "date": "2027-01-01T13:00:00+01:00",
+      "timestamp": 1798804800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:2990",
+          "apiFootballId": 2990,
+          "name": "Al Safa",
+          "logo": "https://media.api-sports.io/football/teams/2990.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:2926",
+          "apiFootballId": 2926,
+          "name": "Al Baten",
+          "logo": "https://media.api-sports.io/football/teams/2926.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1645742",
+      "apiFootballId": 1645742,
+      "source": "api-football",
+      "date": "2027-01-01T13:00:00+01:00",
+      "timestamp": 1798804800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:425",
+        "apiFootballId": 425,
+        "name": "Premier League",
+        "country": "Syria",
+        "logo": "https://media.api-sports.io/football/leagues/425.png",
+        "flag": "https://media.api-sports.io/flags/sy.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:9117",
+          "apiFootballId": 9117,
+          "name": "Tishreen",
+          "logo": "https://media.api-sports.io/football/teams/9117.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:8035",
+          "apiFootballId": 8035,
+          "name": "Al Wahda",
+          "logo": "https://media.api-sports.io/football/teams/8035.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634531",
+      "apiFootballId": 1634531,
+      "source": "api-football",
+      "date": "2027-01-01T13:15:00+01:00",
+      "timestamp": 1798805700,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:2957",
+          "apiFootballId": 2957,
+          "name": "Al Shoalah",
+          "logo": "https://media.api-sports.io/football/teams/2957.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:10505",
+          "apiFootballId": 10505,
+          "name": "Al Entesar",
+          "logo": "https://media.api-sports.io/football/teams/10505.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634532",
+      "apiFootballId": 1634532,
+      "source": "api-football",
+      "date": "2027-01-01T13:25:00+01:00",
+      "timestamp": 1798806300,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28335",
+          "apiFootballId": 28335,
+          "name": "Al Qwarah",
+          "logo": "https://media.api-sports.io/football/teams/28335.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:27482",
+          "apiFootballId": 27482,
+          "name": "Mudhar Club",
+          "logo": "https://media.api-sports.io/football/teams/27482.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563376",
+      "apiFootballId": 1563376,
+      "source": "api-football",
+      "date": "2027-01-01T13:30:00+01:00",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:40",
+        "apiFootballId": 40,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/40.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 25",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:58",
+          "apiFootballId": 58,
+          "name": "Millwall",
+          "logo": "https://media.api-sports.io/football/teams/58.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:39",
+          "apiFootballId": 39,
+          "name": "Wolves",
+          "logo": "https://media.api-sports.io/football/teams/39.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 559,
+        "name": "The Den",
+        "city": "London"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634533",
+      "apiFootballId": 1634533,
+      "source": "api-football",
+      "date": "2027-01-01T13:30:00+01:00",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:27475",
+          "apiFootballId": 27475,
+          "name": "Al Gottah",
+          "logo": "https://media.api-sports.io/football/teams/27475.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:10520",
+          "apiFootballId": 10520,
+          "name": "Al Nairyah",
+          "logo": "https://media.api-sports.io/football/teams/10520.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634534",
+      "apiFootballId": 1634534,
+      "source": "api-football",
+      "date": "2027-01-01T13:30:00+01:00",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:27479",
+          "apiFootballId": 27479,
+          "name": "Al Rayan",
+          "logo": "https://media.api-sports.io/football/teams/27479.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:13170",
+          "apiFootballId": 13170,
+          "name": "Al-Ain",
+          "logo": "https://media.api-sports.io/football/teams/13170.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634535",
+      "apiFootballId": 1634535,
+      "source": "api-football",
+      "date": "2027-01-01T13:30:00+01:00",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:2973",
+          "apiFootballId": 2973,
+          "name": "Arar",
+          "logo": "https://media.api-sports.io/football/teams/2973.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:15362",
+          "apiFootballId": 15362,
+          "name": "Al Sahel",
+          "logo": "https://media.api-sports.io/football/teams/15362.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1641408",
+      "apiFootballId": 1641408,
+      "source": "api-football",
+      "date": "2027-01-01T13:30:00+01:00",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:363",
+        "apiFootballId": 363,
+        "name": "Premier League",
+        "country": "Ethiopia",
+        "logo": "https://media.api-sports.io/football/leagues/363.png",
+        "flag": "https://media.api-sports.io/flags/et.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4120",
+          "apiFootballId": 4120,
+          "name": "Mekelakeya",
+          "logo": "https://media.api-sports.io/football/teams/4120.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:4110",
+          "apiFootballId": 4110,
+          "name": "Adama Kenema",
+          "logo": "https://media.api-sports.io/football/teams/4110.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 608,
+        "name": "Addis Ababa Stadium",
+        "city": "Addis Ababa"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1649387",
+      "apiFootballId": 1649387,
+      "source": "api-football",
+      "date": "2027-01-01T13:30:00+01:00",
+      "timestamp": 1798806600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:584",
+        "apiFootballId": 584,
+        "name": "Premier League",
+        "country": "Libya",
+        "logo": "https://media.api-sports.io/football/leagues/584.png",
+        "flag": "https://media.api-sports.io/flags/ly.svg",
+        "round": "Regular season",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28679",
+          "apiFootballId": 28679,
+          "name": "Al Batnan",
+          "logo": "https://media.api-sports.io/football/teams/28679.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:12447",
+          "apiFootballId": 12447,
+          "name": "Al-Sharara",
+          "logo": "https://media.api-sports.io/football/teams/12447.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634536",
+      "apiFootballId": 1634536,
+      "source": "api-football",
+      "date": "2027-01-01T13:35:00+01:00",
+      "timestamp": 1798806900,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:2970",
+          "apiFootballId": 2970,
+          "name": "Afif",
+          "logo": "https://media.api-sports.io/football/teams/2970.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:2991",
+          "apiFootballId": 2991,
+          "name": "Al Taraji",
+          "logo": "https://media.api-sports.io/football/teams/2991.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634537",
+      "apiFootballId": 1634537,
+      "source": "api-football",
+      "date": "2027-01-01T13:35:00+01:00",
+      "timestamp": 1798806900,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:27477",
+          "apiFootballId": 27477,
+          "name": "Al Qalah",
+          "logo": "https://media.api-sports.io/football/teams/27477.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:28336",
+          "apiFootballId": 28336,
+          "name": "Baish",
+          "logo": "https://media.api-sports.io/football/teams/28336.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1634538",
+      "apiFootballId": 1634538,
+      "source": "api-football",
+      "date": "2027-01-01T13:50:00+01:00",
+      "timestamp": 1798807800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:309",
+        "apiFootballId": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/309.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "round": "Regular Season - 15",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:2965",
+          "apiFootballId": 2965,
+          "name": "Al-Wajj",
+          "logo": "https://media.api-sports.io/football/teams/2965.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:2978",
+          "apiFootballId": 2978,
+          "name": "Hetten FC",
+          "logo": "https://media.api-sports.io/football/teams/2978.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1555243",
+      "apiFootballId": 1555243,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:382",
+        "apiFootballId": 382,
+        "name": "Liga Leumit",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/382.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "Regular Season - 18",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4508",
+          "apiFootballId": 4508,
+          "name": "Bnei Yehuda",
+          "logo": "https://media.api-sports.io/football/teams/4508.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:4482",
+          "apiFootballId": 4482,
+          "name": "Hapoel Acre",
+          "logo": "https://media.api-sports.io/football/teams/4482.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1555244",
+      "apiFootballId": 1555244,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:382",
+        "apiFootballId": 382,
+        "name": "Liga Leumit",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/382.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "Regular Season - 18",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4497",
+          "apiFootballId": 4497,
+          "name": "Hapoel Kfar Saba",
+          "logo": "https://media.api-sports.io/football/teams/4497.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:4503",
+          "apiFootballId": 4503,
+          "name": "Maccabi Herzliya",
+          "logo": "https://media.api-sports.io/football/teams/4503.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1555245",
+      "apiFootballId": 1555245,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:382",
+        "apiFootballId": 382,
+        "name": "Liga Leumit",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/382.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "Regular Season - 18",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4509",
+          "apiFootballId": 4509,
+          "name": "Hapoel Ra'anana",
+          "logo": "https://media.api-sports.io/football/teams/4509.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:4483",
+          "apiFootballId": 4483,
+          "name": "Hapoel Afula",
+          "logo": "https://media.api-sports.io/football/teams/4483.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1555246",
+      "apiFootballId": 1555246,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:382",
+        "apiFootballId": 382,
+        "name": "Liga Leumit",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/382.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "Regular Season - 18",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:6194",
+          "apiFootballId": 6194,
+          "name": "Maccabi Kiryat Gat",
+          "logo": "https://media.api-sports.io/football/teams/6194.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:6179",
+          "apiFootballId": 6179,
+          "name": "Ironi Modi'in",
+          "logo": "https://media.api-sports.io/football/teams/6179.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1555248",
+      "apiFootballId": 1555248,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:382",
+        "apiFootballId": 382,
+        "name": "Liga Leumit",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/382.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "round": "Regular Season - 18",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:4494",
+          "apiFootballId": 4494,
+          "name": "Maccabi Ahi Nazareth",
+          "logo": "https://media.api-sports.io/football/teams/4494.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:6192",
+          "apiFootballId": 6192,
+          "name": "Maccabi Kabilio Jaffa",
+          "logo": "https://media.api-sports.io/football/teams/6192.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1641407",
+      "apiFootballId": 1641407,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:363",
+        "apiFootballId": 363,
+        "name": "Premier League",
+        "country": "Ethiopia",
+        "logo": "https://media.api-sports.io/football/leagues/363.png",
+        "flag": "https://media.api-sports.io/flags/et.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28446",
+          "apiFootballId": 28446,
+          "name": "Halaba Ketema",
+          "logo": "https://media.api-sports.io/football/teams/28446.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:4111",
+          "apiFootballId": 4111,
+          "name": "Awassa Kenema",
+          "logo": "https://media.api-sports.io/football/teams/4111.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1645740",
+      "apiFootballId": 1645740,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:425",
+        "apiFootballId": 425,
+        "name": "Premier League",
+        "country": "Syria",
+        "logo": "https://media.api-sports.io/football/leagues/425.png",
+        "flag": "https://media.api-sports.io/flags/sy.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:9112",
+          "apiFootballId": 9112,
+          "name": "Al Nawaeir",
+          "logo": "https://media.api-sports.io/football/teams/9112.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:28525",
+          "apiFootballId": 28525,
+          "name": "Qamishli",
+          "logo": "https://media.api-sports.io/football/teams/28525.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1645744",
+      "apiFootballId": 1645744,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:425",
+        "apiFootballId": 425,
+        "name": "Premier League",
+        "country": "Syria",
+        "logo": "https://media.api-sports.io/football/leagues/425.png",
+        "flag": "https://media.api-sports.io/flags/sy.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:9114",
+          "apiFootballId": 9114,
+          "name": "Foutoua",
+          "logo": "https://media.api-sports.io/football/teams/9114.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:9113",
+          "apiFootballId": 9113,
+          "name": "Al Taliya",
+          "logo": "https://media.api-sports.io/football/teams/9113.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1645745",
+      "apiFootballId": 1645745,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:425",
+        "apiFootballId": 425,
+        "name": "Premier League",
+        "country": "Syria",
+        "logo": "https://media.api-sports.io/football/leagues/425.png",
+        "flag": "https://media.api-sports.io/flags/sy.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:9118",
+          "apiFootballId": 9118,
+          "name": "Homs Al Fidaa",
+          "logo": "https://media.api-sports.io/football/teams/9118.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:9111",
+          "apiFootballId": 9111,
+          "name": "Al Karama",
+          "logo": "https://media.api-sports.io/football/teams/9111.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1645746",
+      "apiFootballId": 1645746,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:425",
+        "apiFootballId": 425,
+        "name": "Premier League",
+        "country": "Syria",
+        "logo": "https://media.api-sports.io/football/leagues/425.png",
+        "flag": "https://media.api-sports.io/flags/sy.svg",
+        "round": "Regular Season - 12",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:15301",
+          "apiFootballId": 15301,
+          "name": "Horriya",
+          "logo": "https://media.api-sports.io/football/teams/15301.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:8040",
+          "apiFootballId": 8040,
+          "name": "Jaish",
+          "logo": "https://media.api-sports.io/football/teams/8040.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1649341",
+      "apiFootballId": 1649341,
+      "source": "api-football",
+      "date": "2027-01-01T14:00:00+01:00",
+      "timestamp": 1798808400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:584",
+        "apiFootballId": 584,
+        "name": "Premier League",
+        "country": "Libya",
+        "logo": "https://media.api-sports.io/football/leagues/584.png",
+        "flag": "https://media.api-sports.io/flags/ly.svg",
+        "round": "Regular season",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:12427",
+          "apiFootballId": 12427,
+          "name": "Al-Akhdar",
+          "logo": "https://media.api-sports.io/football/teams/12427.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:12426",
+          "apiFootballId": 12426,
+          "name": "Al Ta'awon",
+          "logo": "https://media.api-sports.io/football/teams/12426.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Al Bayda Stadium",
+        "city": "Bayda"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1660322",
+      "apiFootballId": 1660322,
+      "source": "api-football",
+      "date": "2027-01-01T14:15:00+01:00",
+      "timestamp": 1798809300,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:824",
+        "apiFootballId": 824,
+        "name": "Emir Cup",
+        "country": "Qatar",
+        "logo": "https://media.api-sports.io/football/leagues/824.png",
+        "flag": "https://media.api-sports.io/flags/qa.svg",
+        "round": "Round of 32",
+        "season": 2027
+      },
+      "teams": {
+        "home": {
+          "id": "af:2902",
+          "apiFootballId": 2902,
+          "name": "Muaither SC",
+          "logo": "https://media.api-sports.io/football/teams/2902.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:2915",
+          "apiFootballId": 2915,
+          "name": "Al Mesaimeer",
+          "logo": "https://media.api-sports.io/football/teams/2915.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 20419,
+        "name": "Hamad bin Khalifa Stadium",
+        "city": "Doha"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1564984",
+      "apiFootballId": 1564984,
+      "source": "api-football",
+      "date": "2027-01-01T14:30:00+01:00",
+      "timestamp": 1798810200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:407",
+        "apiFootballId": 407,
+        "name": "Championship",
+        "country": "Northern-Ireland",
+        "logo": "https://media.api-sports.io/football/leagues/407.png",
+        "flag": "https://media.api-sports.io/flags/gb-nir.svg",
+        "round": "Regular Season - 23",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:5343",
+          "apiFootballId": 5343,
+          "name": "H&W Welders",
+          "logo": "https://media.api-sports.io/football/teams/5343.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:2275",
+          "apiFootballId": 2275,
+          "name": "Glenavon FC",
+          "logo": "https://media.api-sports.io/football/teams/2275.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1649336",
+      "apiFootballId": 1649336,
+      "source": "api-football",
+      "date": "2027-01-01T14:30:00+01:00",
+      "timestamp": 1798810200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:584",
+        "apiFootballId": 584,
+        "name": "Premier League",
+        "country": "Libya",
+        "logo": "https://media.api-sports.io/football/leagues/584.png",
+        "flag": "https://media.api-sports.io/flags/ly.svg",
+        "round": "Regular season",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:8053",
+          "apiFootballId": 8053,
+          "name": "Al-Ittihad",
+          "logo": "https://media.api-sports.io/football/teams/8053.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:25454",
+          "apiFootballId": 25454,
+          "name": "Al Watan",
+          "logo": "https://media.api-sports.io/football/teams/25454.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Tripoli International Stadium",
+        "city": "Tripoli"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1576058",
+      "apiFootballId": 1576058,
+      "source": "api-football",
+      "date": "2027-01-01T15:30:00+01:00",
+      "timestamp": 1798813800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:110",
+        "apiFootballId": 110,
+        "name": "Premier League",
+        "country": "Wales",
+        "logo": "https://media.api-sports.io/football/leagues/110.png",
+        "flag": "https://media.api-sports.io/flags/gb-wls.svg",
+        "round": "Regular Season - 22",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:2191",
+          "apiFootballId": 2191,
+          "name": "Penybont",
+          "logo": "https://media.api-sports.io/football/teams/2191.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:2202",
+          "apiFootballId": 2202,
+          "name": "Cambrian & Clydach",
+          "logo": "https://media.api-sports.io/football/teams/2202.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Bryntirion Park",
+        "city": "Bridgend"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563372",
+      "apiFootballId": 1563372,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:40",
+        "apiFootballId": 40,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/40.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 25",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:56",
+          "apiFootballId": 56,
+          "name": "Bristol City",
+          "logo": "https://media.api-sports.io/football/teams/56.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:48",
+          "apiFootballId": 48,
+          "name": "West Ham",
+          "logo": "https://media.api-sports.io/football/teams/48.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 20106,
+        "name": "Ashton Gate Stadium",
+        "city": "Bristol"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563380",
+      "apiFootballId": 1563380,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:40",
+        "apiFootballId": 40,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/40.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 25",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:38",
+          "apiFootballId": 38,
+          "name": "Watford",
+          "logo": "https://media.api-sports.io/football/teams/38.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:72",
+          "apiFootballId": 72,
+          "name": "QPR",
+          "logo": "https://media.api-sports.io/football/teams/72.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 596,
+        "name": "Vicarage Road",
+        "city": "Watford"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563381",
+      "apiFootballId": 1563381,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:40",
+        "apiFootballId": 40,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/40.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 25",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:60",
+          "apiFootballId": 60,
+          "name": "West Brom",
+          "logo": "https://media.api-sports.io/football/teams/60.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:75",
+          "apiFootballId": 75,
+          "name": "Stoke City",
+          "logo": "https://media.api-sports.io/football/teams/75.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 597,
+        "name": "The Hawthorns",
+        "city": "West Bromwich"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563382",
+      "apiFootballId": 1563382,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:40",
+        "apiFootballId": 40,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/40.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 25",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:1837",
+          "apiFootballId": 1837,
+          "name": "Wrexham",
+          "logo": "https://media.api-sports.io/football/teams/1837.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:68",
+          "apiFootballId": 68,
+          "name": "Bolton",
+          "logo": "https://media.api-sports.io/football/teams/68.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 19926,
+        "name": "Racecourse Ground",
+        "city": "Wrexham"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563947",
+      "apiFootballId": 1563947,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:42",
+        "apiFootballId": 42,
+        "name": "League Two",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/42.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 23",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:1360",
+          "apiFootballId": 1360,
+          "name": "Accrington ST",
+          "logo": "https://media.api-sports.io/football/teams/1360.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:1352",
+          "apiFootballId": 1352,
+          "name": "Shrewsbury",
+          "logo": "https://media.api-sports.io/football/teams/1352.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 490,
+        "name": "The Crown Ground",
+        "city": "Accrington"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1564506",
+      "apiFootballId": 1564506,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:41",
+        "apiFootballId": 41,
+        "name": "League One",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/41.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 23",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:53",
+          "apiFootballId": 53,
+          "name": "Reading",
+          "logo": "https://media.api-sports.io/football/teams/53.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:1348",
+          "apiFootballId": 1348,
+          "name": "Milton Keynes Dons",
+          "logo": "https://media.api-sports.io/football/teams/1348.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 12052,
+        "name": "Madejski Stadium",
+        "city": "Reading"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1564987",
+      "apiFootballId": 1564987,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:407",
+        "apiFootballId": 407,
+        "name": "Championship",
+        "country": "Northern-Ireland",
+        "logo": "https://media.api-sports.io/football/leagues/407.png",
+        "flag": "https://media.api-sports.io/flags/gb-nir.svg",
+        "round": "Regular Season - 23",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:11118",
+          "apiFootballId": 11118,
+          "name": "Newington Youth",
+          "logo": "https://media.api-sports.io/football/teams/11118.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:11110",
+          "apiFootballId": 11110,
+          "name": "Armagh City",
+          "logo": "https://media.api-sports.io/football/teams/11110.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1631092",
+      "apiFootballId": 1631092,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:1196",
+        "apiFootballId": 1196,
+        "name": "Division One League",
+        "country": "Ghana",
+        "logo": "https://media.api-sports.io/football/leagues/1196.png",
+        "flag": "https://media.api-sports.io/flags/gh.svg",
+        "round": "Regular Season - 14",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28281",
+          "apiFootballId": 28281,
+          "name": "7th Wave",
+          "logo": "https://media.api-sports.io/football/teams/28281.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:22761",
+          "apiFootballId": 22761,
+          "name": "Attram de Visser",
+          "logo": "https://media.api-sports.io/football/teams/22761.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1631096",
+      "apiFootballId": 1631096,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:1196",
+        "apiFootballId": 1196,
+        "name": "Division One League",
+        "country": "Ghana",
+        "logo": "https://media.api-sports.io/football/leagues/1196.png",
+        "flag": "https://media.api-sports.io/flags/gh.svg",
+        "round": "Regular Season - 14",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28283",
+          "apiFootballId": 28283,
+          "name": "Ebiemo FC",
+          "logo": "https://media.api-sports.io/football/teams/28283.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:21089",
+          "apiFootballId": 21089,
+          "name": "Sefwi All Stars",
+          "logo": "https://media.api-sports.io/football/teams/21089.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1631106",
+      "apiFootballId": 1631106,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:1196",
+        "apiFootballId": 1196,
+        "name": "Division One League",
+        "country": "Ghana",
+        "logo": "https://media.api-sports.io/football/leagues/1196.png",
+        "flag": "https://media.api-sports.io/flags/gh.svg",
+        "round": "Regular Season - 14",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:25396",
+          "apiFootballId": 25396,
+          "name": "Nsuopun Fidelity",
+          "logo": "https://media.api-sports.io/football/teams/25396.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:21085",
+          "apiFootballId": 21085,
+          "name": "PAC Academy",
+          "logo": "https://media.api-sports.io/football/teams/21085.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1631111",
+      "apiFootballId": 1631111,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:1196",
+        "apiFootballId": 1196,
+        "name": "Division One League",
+        "country": "Ghana",
+        "logo": "https://media.api-sports.io/football/leagues/1196.png",
+        "flag": "https://media.api-sports.io/flags/gh.svg",
+        "round": "Regular Season - 14",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:21092",
+          "apiFootballId": 21092,
+          "name": "Steadfast",
+          "logo": "https://media.api-sports.io/football/teams/21092.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:22775",
+          "apiFootballId": 22775,
+          "name": "Northern City",
+          "logo": "https://media.api-sports.io/football/teams/22775.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1649987",
+      "apiFootballId": 1649987,
+      "source": "api-football",
+      "date": "2027-01-01T16:00:00+01:00",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:714",
+        "apiFootballId": 714,
+        "name": "Cup",
+        "country": "Egypt",
+        "logo": "https://media.api-sports.io/football/leagues/714.png",
+        "flag": "https://media.api-sports.io/flags/eg.svg",
+        "round": "Round of 16",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:1577",
+          "apiFootballId": 1577,
+          "name": "Al Ahly",
+          "logo": "https://media.api-sports.io/football/teams/1577.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:1041",
+          "apiFootballId": 1041,
+          "name": "Petrojet",
+          "logo": "https://media.api-sports.io/football/teams/1041.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Al Salam Stadium",
+        "city": "Cairo"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1564988",
+      "apiFootballId": 1564988,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:407",
+        "apiFootballId": 407,
+        "name": "Championship",
+        "country": "Northern-Ireland",
+        "logo": "https://media.api-sports.io/football/leagues/407.png",
+        "flag": "https://media.api-sports.io/flags/gb-nir.svg",
+        "round": "Regular Season - 23",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:5346",
+          "apiFootballId": 5346,
+          "name": "Newry City AFC",
+          "logo": "https://media.api-sports.io/football/teams/5346.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:17241",
+          "apiFootballId": 17241,
+          "name": "Rathfriland",
+          "logo": "https://media.api-sports.io/football/teams/17241.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 4038,
+        "name": "The Showgrounds",
+        "city": "Newry"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628099",
+      "apiFootballId": 1628099,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28222",
+          "apiFootballId": 28222,
+          "name": "Al-Jolan SC",
+          "logo": "https://media.api-sports.io/football/teams/28222.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:26600",
+          "apiFootballId": 26600,
+          "name": "Gharraf",
+          "logo": "https://media.api-sports.io/football/teams/26600.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628100",
+      "apiFootballId": 1628100,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:25063",
+          "apiFootballId": 25063,
+          "name": "Al-Karma",
+          "logo": "https://media.api-sports.io/football/teams/25063.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:11064",
+          "apiFootballId": 11064,
+          "name": "Al Kahrabaa",
+          "logo": "https://media.api-sports.io/football/teams/11064.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628101",
+      "apiFootballId": 1628101,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:11065",
+          "apiFootballId": 11065,
+          "name": "Al Minaa Basra",
+          "logo": "https://media.api-sports.io/football/teams/11065.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:8010",
+          "apiFootballId": 8010,
+          "name": "Al Zawra'a",
+          "logo": "https://media.api-sports.io/football/teams/8010.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628102",
+      "apiFootballId": 1628102,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:11071",
+          "apiFootballId": 11071,
+          "name": "Naft",
+          "logo": "https://media.api-sports.io/football/teams/11071.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:26598",
+          "apiFootballId": 26598,
+          "name": "Mosul",
+          "logo": "https://media.api-sports.io/football/teams/26598.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628103",
+      "apiFootballId": 1628103,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:11067",
+          "apiFootballId": 11067,
+          "name": "Al Talaba",
+          "logo": "https://media.api-sports.io/football/teams/11067.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:11074",
+          "apiFootballId": 11074,
+          "name": "Naft Maysan",
+          "logo": "https://media.api-sports.io/football/teams/11074.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Al Talaba Stadium",
+        "city": "Baghdad"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628104",
+      "apiFootballId": 1628104,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:25061",
+          "apiFootballId": 25061,
+          "name": "Diyala",
+          "logo": "https://media.api-sports.io/football/teams/25061.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:8009",
+          "apiFootballId": 8009,
+          "name": "Al Quwa Al Jawiya",
+          "logo": "https://media.api-sports.io/football/teams/8009.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628105",
+      "apiFootballId": 1628105,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:20463",
+          "apiFootballId": 20463,
+          "name": "Duhok",
+          "logo": "https://media.api-sports.io/football/teams/20463.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:25062",
+          "apiFootballId": 25062,
+          "name": "Newroz",
+          "logo": "https://media.api-sports.io/football/teams/25062.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Duhok Stadium",
+        "city": "Duhok"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628106",
+      "apiFootballId": 1628106,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:11070",
+          "apiFootballId": 11070,
+          "name": "Erbil",
+          "logo": "https://media.api-sports.io/football/teams/11070.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:15544",
+          "apiFootballId": 15544,
+          "name": "Al Karkh",
+          "logo": "https://media.api-sports.io/football/teams/15544.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Franso Hariri Stadium",
+        "city": "Arbil"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628107",
+      "apiFootballId": 1628107,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:28223",
+          "apiFootballId": 28223,
+          "name": "Ghaz Al Shamal",
+          "logo": "https://media.api-sports.io/football/teams/28223.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:15547",
+          "apiFootballId": 15547,
+          "name": "Zakho",
+          "logo": "https://media.api-sports.io/football/teams/15547.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1628108",
+      "apiFootballId": 1628108,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:542",
+        "apiFootballId": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "round": "Regular Season - 20",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:20464",
+          "apiFootballId": 20464,
+          "name": "Karbala",
+          "logo": "https://media.api-sports.io/football/teams/20464.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:28571",
+          "apiFootballId": 28571,
+          "name": "Al Shorta",
+          "logo": "https://media.api-sports.io/football/teams/28571.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1649343",
+      "apiFootballId": 1649343,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:584",
+        "apiFootballId": 584,
+        "name": "Premier League",
+        "country": "Libya",
+        "logo": "https://media.api-sports.io/football/leagues/584.png",
+        "flag": "https://media.api-sports.io/flags/ly.svg",
+        "round": "Regular season",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:6410",
+          "apiFootballId": 6410,
+          "name": "Al-Nasr",
+          "logo": "https://media.api-sports.io/football/teams/6410.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:12437",
+          "apiFootballId": 12437,
+          "name": "Darnes",
+          "logo": "https://media.api-sports.io/football/teams/12437.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Martyrs of February Stadium",
+        "city": "Benghazi"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1660321",
+      "apiFootballId": 1660321,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:824",
+        "apiFootballId": 824,
+        "name": "Emir Cup",
+        "country": "Qatar",
+        "logo": "https://media.api-sports.io/football/leagues/824.png",
+        "flag": "https://media.api-sports.io/flags/qa.svg",
+        "round": "Round of 32",
+        "season": 2027
+      },
+      "teams": {
+        "home": {
+          "id": "af:2894",
+          "apiFootballId": 2894,
+          "name": "Al Kharaitiyat",
+          "logo": "https://media.api-sports.io/football/teams/2894.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:7577",
+          "apiFootballId": 7577,
+          "name": "Al Waab",
+          "logo": "https://media.api-sports.io/football/teams/7577.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": "Al Khor Stadium",
+        "city": "Al Khor"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1660725",
+      "apiFootballId": 1660725,
+      "source": "api-football",
+      "date": "2027-01-01T17:00:00+01:00",
+      "timestamp": 1798819200,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:762",
+        "apiFootballId": 762,
+        "name": "Premier League",
+        "country": "Mauritania",
+        "logo": "https://media.api-sports.io/football/leagues/762.png",
+        "flag": "https://media.api-sports.io/flags/mr.svg",
+        "round": "Regular Season - 13",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:21987",
+          "apiFootballId": 21987,
+          "name": "Pompiers",
+          "logo": "https://media.api-sports.io/football/teams/21987.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:16169",
+          "apiFootballId": 16169,
+          "name": "Kaédi",
+          "logo": "https://media.api-sports.io/football/teams/16169.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1649339",
+      "apiFootballId": 1649339,
+      "source": "api-football",
+      "date": "2027-01-01T17:30:00+01:00",
+      "timestamp": 1798821000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:584",
+        "apiFootballId": 584,
+        "name": "Premier League",
+        "country": "Libya",
+        "logo": "https://media.api-sports.io/football/leagues/584.png",
+        "flag": "https://media.api-sports.io/flags/ly.svg",
+        "round": "Regular season",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:22703",
+          "apiFootballId": 22703,
+          "name": "Al Malaab El Libby",
+          "logo": "https://media.api-sports.io/football/teams/22703.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:22727",
+          "apiFootballId": 22727,
+          "name": "Al Bashaer Club",
+          "logo": "https://media.api-sports.io/football/teams/22727.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1563373",
+      "apiFootballId": 1563373,
+      "source": "api-football",
+      "date": "2027-01-01T18:30:00+01:00",
+      "timestamp": 1798824600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:40",
+        "apiFootballId": 40,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/40.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "round": "Regular Season - 25",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:44",
+          "apiFootballId": 44,
+          "name": "Burnley",
+          "logo": "https://media.api-sports.io/football/teams/44.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:62",
+          "apiFootballId": 62,
+          "name": "Sheffield Utd",
+          "logo": "https://media.api-sports.io/football/teams/62.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 512,
+        "name": "Turf Moor",
+        "city": "Burnley"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1660726",
+      "apiFootballId": 1660726,
+      "source": "api-football",
+      "date": "2027-01-01T18:30:00+01:00",
+      "timestamp": 1798824600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:762",
+        "apiFootballId": 762,
+        "name": "Premier League",
+        "country": "Mauritania",
+        "logo": "https://media.api-sports.io/football/leagues/762.png",
+        "flag": "https://media.api-sports.io/flags/mr.svg",
+        "round": "Regular Season - 13",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:16172",
+          "apiFootballId": 16172,
+          "name": "Nouakchott King's",
+          "logo": "https://media.api-sports.io/football/teams/16172.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:15521",
+          "apiFootballId": 15521,
+          "name": "Tevragh-Zeïne",
+          "logo": "https://media.api-sports.io/football/teams/15521.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": null,
+        "name": null,
+        "city": null
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
+    },
+    {
+      "id": "af-1564985",
+      "apiFootballId": 1564985,
+      "source": "api-football",
+      "date": "2027-01-01T20:45:00+01:00",
+      "timestamp": 1798832700,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Not Started",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "af:407",
+        "apiFootballId": 407,
+        "name": "Championship",
+        "country": "Northern-Ireland",
+        "logo": "https://media.api-sports.io/football/leagues/407.png",
+        "flag": "https://media.api-sports.io/flags/gb-nir.svg",
+        "round": "Regular Season - 23",
+        "season": 2026
+      },
+      "teams": {
+        "home": {
+          "id": "af:5345",
+          "apiFootballId": 5345,
+          "name": "Loughgall",
+          "logo": "https://media.api-sports.io/football/teams/5345.png",
+          "winner": null
+        },
+        "away": {
+          "id": "af:5349",
+          "apiFootballId": 5349,
+          "name": "Queen's University",
+          "logo": "https://media.api-sports.io/football/teams/5349.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "venue": {
+        "id": 4037,
+        "name": "Lakeview Park",
+        "city": "Loughgall"
+      },
+      "group": "ostalo",
+      "analysisStatus": "no_coverage"
     }
   ],
   "analyses": [],
-  "openMatchdayCount": 31
+  "openMatchdayCount": 31,
+  "scheduleCount": 112
 }

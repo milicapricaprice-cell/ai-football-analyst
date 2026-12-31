@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-28T16:24:15.688Z",
+  "updatedAt": "2026-12-31T17:58:44.417Z",
   "rawCount": 4,
   "fixtures": [
     {
@@ -10,8 +10,8 @@
       "timestamp": 1798380000,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FT",
+        "long": "FT",
         "elapsed": null,
         "extra": null
       },
@@ -39,18 +39,22 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "score": {
         "halftime": null,
-        "fulltime": null,
+        "fulltime": {
+          "home": 1,
+          "away": 3
+        },
         "extratime": null,
         "penalty": null
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "thesportsdb"
     },
     {
       "id": 560703,
@@ -58,8 +62,8 @@
       "timestamp": 1798389000,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FT",
+        "long": "FT",
         "elapsed": null,
         "extra": null
       },
@@ -87,18 +91,22 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "halftime": null,
-        "fulltime": null,
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": null,
         "penalty": null
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "thesportsdb"
     },
     {
       "id": 560704,
@@ -106,8 +114,8 @@
       "timestamp": 1798398000,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FT",
+        "long": "FT",
         "elapsed": null,
         "extra": null
       },
@@ -135,18 +143,22 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "halftime": null,
-        "fulltime": null,
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": null,
         "penalty": null
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "thesportsdb"
     },
     {
       "id": 567395,
@@ -154,8 +166,8 @@
       "timestamp": 1798385400,
       "timezone": "UTC",
       "status": {
-        "short": "TIMED",
-        "long": "TIMED",
+        "short": "FT",
+        "long": "FT",
         "elapsed": null,
         "extra": null
       },
@@ -183,18 +195,22 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "score": {
         "halftime": null,
-        "fulltime": null,
+        "fulltime": {
+          "home": 4,
+          "away": 0
+        },
         "extratime": null,
         "penalty": null
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "thesportsdb"
     }
   ],
   "analyses": [
@@ -218,5 +234,6 @@
       "status": "ready",
       "top": 0.5540368014428193
     }
-  ]
+  ],
+  "scheduleCount": 4
 }
