@@ -47,6 +47,10 @@ jobs:
         run: node pipeline/sync.mjs
       - name: Run open-matchday schedule merge
         run: node pipeline/openmatchday.mjs
+      - name: Run API-Football merge and results
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: node pipeline/apifootball.mjs
       - name: Probe API-Football
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.probe == 'true' }}
         env:

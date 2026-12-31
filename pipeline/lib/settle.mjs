@@ -1,10 +1,32 @@
+// Maps Football-Data.org and other source status names to short status codes.
+const STATUS_MAP = {
+  SCHEDULED: 'NS',
+  TIMED: 'NS',
+  IN_PLAY: 'LIVE',
+  PAUSED: 'HT',
+  FINISHED: 'FT',
+  POSTPONED: 'PST',
+  SUSPENDED: 'SUSP',
+  CANCELLED: 'CANC',
+  AWARDED: 'AWD',
+};
+
+export function mapStatus(raw) {
+  const value = String(raw || '').toUpperCase();
+  if (!value) return 'NS';
+  return STATUS_MAP[value] || value;
+}
+
 export function normalizeResult(fixture) {
   if (!fixture) return null;
-  const status = fixture.status?.short || '';
+  const status = mapStatus(fixture.status?.short || fixture.status?.long || '');
   const score = fixture.score || {};
   const goals = fixture.goals || {};
-  const home90 = score.fulltime?.home ?? (status === 'FT' ? goals.home ?? null : null);
-  const away90 = score.fulltime?.away ?? (status === 'FT' ? goals.away ?? null : null);
+  const ftHome = score.fulltime?.home;
+  const ftAway = score.fulltime?.away;
+  const useGoals = status === 'FT' && Number.isFinite(goals.home) && Number.isFinite(goals.away);
+  const home90 = Number.isFinite(ftHome) ? ftHome : (useGoals ? goals.home : null);
+  const away90 = Number.isFinite(ftAway) ? ftAway : (useGoals ? goals.away : null);
   return {
     statusShort: status,
     home90: Number.isFinite(home90) ? home90 : null,
@@ -16,7 +38,7 @@ export function normalizeResult(fixture) {
 
 export function settleTip(tip, result) {
   if (!result) return 'pending';
-  const status = result.statusShort;
+  const status = mapStatus(result.statusShort);
   const finished = ['FT', 'AET', 'PEN'].includes(status);
   const cancelled = ['CANC', 'ABD', 'INT'].includes(status);
   const voided = ['AWD', 'WO'].includes(status);

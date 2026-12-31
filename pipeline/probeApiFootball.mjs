@@ -73,18 +73,14 @@ async function main() {
   }));
 
   const tests = [
-    ['fixtures date 2026-12-31', '/fixtures', { date: '2026-12-31', timezone: 'Europe/Belgrade' }],
-    ['fixtures date 2026-12-26', '/fixtures', { date: '2026-12-26', timezone: 'Europe/Belgrade' }],
-    ['fixtures date 2025-12-31', '/fixtures', { date: '2025-12-31', timezone: 'Europe/Belgrade' }],
-    ['fixtures id 560702', '/fixtures', { id: '560702' }],
-    ['fixtures ids 560702-560703', '/fixtures', { ids: '560702-560703' }],
-    ['fixtures live', '/fixtures', { live: 'all' }],
-    ['standings league 39 season 2026', '/standings', { league: '39', season: '2026' }],
-    ['standings league 39 season 2025', '/standings', { league: '39', season: '2025' }],
-    ['leagues 39 season 2026', '/leagues', { id: '39', season: '2026' }],
-    ['h2h 33-34 last 3', '/fixtures/headtohead', { h2h: '33-34', last: '3' }],
-    ['team 33 season 2026 last 5', '/fixtures', { team: '33', season: '2026', last: '5' }],
-    ['injuries fixture sample', '/injuries', { fixture: '560702' }],
+    ['fixtures date 2026-12-30', '/fixtures', { date: '2026-12-30', timezone: 'Europe/Belgrade' }],
+    ['fixtures date 2027-01-01', '/fixtures', { date: '2027-01-01', timezone: 'Europe/Belgrade' }],
+    ['h2h 33-65 no last', '/fixtures/headtohead', { h2h: '33-65' }],
+    ['teams search Manchester United', '/teams', { search: 'Manchester United' }],
+    ['team 33 date range', '/fixtures', { team: '33', dateFrom: '2026-12-26', dateTo: '2026-12-31' }],
+    ['injuries current fixture', '/injuries', { fixture: '1603121' }],
+    ['fixture id 1557528', '/fixtures', { id: '1557528' }],
+    ['standings league 39 season 2024', '/standings', { league: '39', season: '2024' }],
   ];
   for (const [name, path, params] of tests) {
     const r = await call(path, params);
@@ -98,6 +94,8 @@ async function main() {
       Object.assign(base, summarizeFixtures(r));
     } else if (path === '/injuries') {
       base.summary = (r.json?.response || []).slice(0, 2).map((x) => ({ team: x?.team?.name, player: x?.player?.name, type: x?.player?.type, reason: x?.player?.reason }));
+    } else if (path === '/teams') {
+      base.summary = (r.json?.response || []).slice(0, 3).map((x) => ({ id: x?.team?.id, name: x?.team?.name, country: x?.team?.country }));
     }
     log(name + ':', JSON.stringify(base));
   }
