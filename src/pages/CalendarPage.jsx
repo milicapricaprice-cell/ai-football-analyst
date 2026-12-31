@@ -112,7 +112,17 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
   }, [fixtures, analysesById]);
 
   const dailyTips = useMemo(() => {
-    const list = (tipsData?.tips || []).filter((t) => t.kickoff && dayKeyInBelgrade(t.kickoff) === selectedDate);
+    const all = (tipsData?.tips || []).filter((t) => t.kickoff && dayKeyInBelgrade(t.kickoff));
+    let list = all.filter((t) => dayKeyInBelgrade(t.kickoff) === selectedDate);
+    let shownDate = selectedDate;
+    if (list.length === 0 && all.length > 0) {
+      const dates = [...new Set(all.map((t) => dayKeyInBelgrade(t.kickoff)))].sort();
+      const next = dates.find((d) => d >= selectedDate) || dates[dates.length - 1];
+      if (next) {
+        shownDate = next;
+        list = all.filter((t) => dayKeyInBelgrade(t.kickoff) === next);
+      }
+    }
     const byFixture = new Map();
     for (const tip of list) {
       const id = String(tip.fixtureId);
@@ -124,6 +134,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
       const main = [...group].sort((a, b) => (b.probability || 0) - (a.probability || 0))[0];
       items.push({
         fixtureId,
+        dateKey: dayKeyInBelgrade(main.kickoff),
         kickoff: main.kickoff,
         home: main.home,
         away: main.away,
@@ -132,7 +143,8 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
         counter: counterForTip(main),
       });
     }
-    return items.sort((a, b) => new Date(a.kickoff).getTime() - new Date(b.kickoff).getTime());
+    items.sort((a, b) => new Date(a.kickoff).getTime() - new Date(b.kickoff).getTime());
+    return { items, shownDate };
   }, [tipsData, selectedDate]);
 
   const analyzedCount = fixtures.filter((f) => f.analysisStatus === 'ready').length;
@@ -295,31 +307,34 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
         </section>
       )}
 
-      {dailyTips.length > 0 && (
+      {dailyTips.items.length > 0 && (
         <section className="daily-tips">
           <div className="section-heading">
             <div>
               <h2><ArrowLeftRight size={18} /> Dnevni tipovi — TIP i KONTRA TIP</h2>
-              <p>Svaki tip je označen pre početka meča. Ishodi se unose automatski iz stvarnih rezultata.</p>
+              <p>
+                {dailyTips.shownDate === selectedDate ? '' : `Tipovi za ${dateLabelSr(dailyTips.shownDate, 'short')}. `}
+                Svaki tip je označen pre početka meča. Ishodi se unose automatski iz stvarnih rezultata.
+              </p>
             </div>
             <div className="section-heading__meta">
-              <span className="analysis-badge analysis-badge--ready"><Zap size={13} /> {dailyTips.length} tipova</span>
+              <span className="analysis-badge analysis-badge--ready"><Zap size={13} /> {dailyTips.items.length} tipova</span>
             </div>
           </div>
           <div className="daily-tips__board">
             <div className="daily-tips__col">
               <div className="daily-tips__head daily-tips__head--tip">TIP</div>
               <div className="daily-tips__scroll" tabIndex={0} aria-label="Lista TIP predloga">
-                {dailyTips.map((item) => (
-                  <DailyTipCard key={`tip-${item.fixtureId}`} item={item} side="tip" dateKey={selectedDate} />
+                {dailyTips.items.map((item) => (
+                  <DailyTipCard key={`tip-${item.fixtureId}`} item={item} side="tip" dateKey={item.dateKey} />
                 ))}
               </div>
             </div>
             <div className="daily-tips__col">
               <div className="daily-tips__head daily-tips__head--counter">KONTRA TIP</div>
               <div className="daily-tips__scroll" tabIndex={0} aria-label="Lista KONTRA TIP predloga">
-                {dailyTips.map((item) => (
-                  <DailyTipCard key={`counter-${item.fixtureId}`} item={item} side="counter" dateKey={selectedDate} />
+                {dailyTips.items.map((item) => (
+                  <DailyTipCard key={`counter-${item.fixtureId}`} item={item} side="counter" dateKey={item.dateKey} />
                 ))}
               </div>
             </div>
