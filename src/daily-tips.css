@@ -1,0 +1,52 @@
+/* Daily tips: TIP and KONTRA TIP columns, each scrolls on its own (also on phones) */
+.daily-tips { display: flex; flex-direction: column; gap: 12px; }
+.daily-tips .section-heading h2 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.daily-tips__board { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+.daily-tips__col {
+  display: flex; flex-direction: column; min-width: 0;
+  border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); overflow: hidden;
+}
+.daily-tips__head {
+  padding: 9px 8px; font-family: var(--font-display); font-weight: 700; font-size: 12px;
+  letter-spacing: 0.06em; text-align: center; border-bottom: 1px solid var(--border);
+}
+.daily-tips__head--tip { color: #07110f; background: linear-gradient(135deg, var(--accent), #a8e04a); }
+.daily-tips__head--counter { color: var(--accent-2); background: rgba(45,212,191,0.08); }
+.daily-tips__scroll {
+  display: flex; flex-direction: column; gap: 8px; padding: 8px;
+  max-height: 420px; overflow-y: auto; overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.2) transparent;
+}
+.daily-tips__scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.daily-tip-card {
+  display: flex; flex-direction: column; gap: 4px; padding: 9px 10px; min-width: 0;
+  border-radius: 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.03);
+  transition: border-color 0.2s ease;
+}
+.daily-tip-card--tip { border-color: rgba(200,245,96,0.22); }
+.daily-tip-card--counter { border-color: rgba(45,212,191,0.22); }
+.daily-tip-card:hover { border-color: var(--border-strong); }
+.daily-tip-card__top { display: flex; align-items: center; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 10px; }
+.daily-tip-card__league { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.daily-tip-card__time { display: inline-flex; align-items: center; gap: 3px; flex: 0 0 auto; }
+.daily-tip-card__match { font-weight: 700; font-size: 12px; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+.daily-tip-card__selection { font-weight: 700; font-size: 13px; line-height: 1.25; color: var(--text); overflow-wrap: anywhere; }
+.daily-tip-card--counter .daily-tip-card__selection { color: var(--accent-2); }
+.daily-tip-card__meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+.daily-tip-card__prob { font-family: var(--font-display); font-weight: 700; font-size: 12px; color: var(--accent); }
+.daily-tip-card__meta .outcome-chip { padding: 2px 6px; font-size: 9px; }
+.daily-tip-card__result { font-size: 10px; color: var(--muted); }
+.daily-tip-card__label { font-size: 10px; color: var(--muted-2); line-height: 1.25; }
+@media (min-width: 768px) {
+  .daily-tips__board { gap: 14px; }
+  .daily-tips__head { padding: 11px 12px; font-size: 14px; }
+  .daily-tips__scroll { max-height: 540px; padding: 12px; gap: 10px; }
+  .daily-tip-card { padding: 12px 14px; gap: 5px; }
+  .daily-tip-card__top { font-size: 11px; }
+  .daily-tip-card__match { font-size: 14px; }
+  .daily-tip-card__selection { font-size: 15px; }
+  .daily-tip-card__prob { font-size: 14px; }
+  .daily-tip-card__meta .outcome-chip { font-size: 11px; padding: 3px 8px; }
+  .daily-tip-card__result { font-size: 11px; }
+  .daily-tip-card__label { font-size: 11px; }
+}
