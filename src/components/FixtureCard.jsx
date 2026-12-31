@@ -16,7 +16,7 @@ export default function FixtureCard({ fixture, dateKey, analysis }) {
   const kickoff = timeSr(fixture.date);
   const scoreDisplay = isLive || isFinished ? `${score.home ?? 0} : ${score.away ?? 0}` : kickoff;
   const analysisStatus = fixture.analysisStatus || 'not_eligible';
-  const isScheduleOnly = fixture.source === 'open-matchday' || analysisStatus === 'no_coverage';
+  const isScheduleOnly = fixture.source === 'open-matchday' || fixture.source === 'api-football' || analysisStatus === 'no_coverage';
   const topP3 = analysis?.probabilities?.over3;
   const topTip = analysis?.prediction?.flow?.favoriteLabel;
 

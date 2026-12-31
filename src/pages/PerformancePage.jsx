@@ -17,11 +17,13 @@ export default function PerformancePage() {
   const summary = data?.summary || {};
   const tips = data?.tips || [];
   const filtered = useMemo(() => {
-    if (filter === 'ocenjeni') return tips.filter((t) => t.status === 'won' || t.status === 'lost');
-    if (filter === 'u_toku') return tips.filter((t) => t.status === 'pending');
-    if (filter === 'nevalidni') return tips.filter((t) => t.status === 'void');
-    return tips;
+    const sorted = [...tips].sort((a, b) => new Date(b.kickoff || 0).getTime() - new Date(a.kickoff || 0).getTime());
+    if (filter === 'ocenjeni') return sorted.filter((t) => t.status === 'won' || t.status === 'lost');
+    if (filter === 'u_toku') return sorted.filter((t) => t.status === 'pending');
+    if (filter === 'nevalidni') return sorted.filter((t) => t.status === 'void');
+    return sorted;
   }, [tips, filter]);
+  const unsettledPast = data?.unsettledPast || null;
 
   const hitRate = summary.hitRate;
   const totalSettled = (summary.won || 0) + (summary.lost || 0);
@@ -147,8 +149,11 @@ export default function PerformancePage() {
                     {tip.status === 'lost' && <span className="outcome-chip outcome-lost"><XCircle size={13} /> Promašaj</span>}
                     {tip.status === 'void' && <span className="outcome-chip outcome-void"><CircleDot size={13} /> Nevažeće</span>}
                     {tip.status === 'pending' && <span className="outcome-chip outcome-pending"><Clock size={13} /> Čeka</span>}
-                    {tip.status === 'lost' && tip.result && (
+                    {(tip.status === 'won' || tip.status === 'lost' || tip.status === 'void') && tip.result && (
                       <small className="result-row__result">Rezultat 90': {tip.result.home90}:{tip.result.away90}</small>
+                    )}
+                    {tip.status === 'pending' && tip.kickoff && new Date(tip.kickoff).getTime() < Date.now() - 3 * 60 * 60 * 1000 && (
+                      <small className="result-row__result">Rezultat još nije dostupan iz besplatnih izvora</small>
                     )}
                   </div>
                 </div>
@@ -162,6 +167,16 @@ export default function PerformancePage() {
           </>
         )}
       </section>
+
+      {unsettledPast && unsettledPast.count > 0 && (
+        <section className="panel message-card--limit">
+          <div className="panel__head"><h3>Stari rezultati koji nisu dostupni</h3><span className="panel__meta">{unsettledPast.count} utakmica</span></div>
+          <p className="muted small">Ove utakmice su završene, ali besplatni izvori još nemaju pouzdan rezultat. Tipovi ostaju pošteno u statusu „Čeka“ i ne brišu se.</p>
+          <ul className="notes-list">
+            {(unsettledPast.fixtures || []).map((name) => <li key={name}>{name}</li>)}
+          </ul>
+        </section>
+      )}
 
       <section className="panel panel--notes">
         <div className="panel__head"><h3>Pravila ocenjivanja</h3></div>
