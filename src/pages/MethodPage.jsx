@@ -64,20 +64,23 @@ export default function MethodPage() {
       <section className="panel">
         <div className="panel__head"><h3><Database size={18} /> Podaci</h3></div>
         <ul className="method-list">
-          <li>Glavni izvor je API-Football: raspored, rezultati, timovi, lige, stadioni, povrede/suspenzije i tabela.</li>
+          <li>API-Football (besplatan plan) daje raspored i rezultate za datume koje plan dozvoljava: juče, danas i sutra.</li>
+          <li>Football-Data.org daje podatke za analizu (forma, tabela, rezultati) kada je ključ aktivan. Ako odgovori greškom, sajt zadržava poslednje sačuvane podatke.</li>
+          <li>open-matchday popunjava raspored ostalih liga bez ključa. Te utakmice su u kalendaru bez detaljne analize.</li>
           <li>Forma koristi samo ligaške utakmice: domaćin kod kuće, gost u gostu.</li>
-          <li>H2H prikazuje do 10 poslednjih međusobnih susreta, uključujući različita takmičenja.</li>
+          <li>H2H i povrede se prikazuju samo ako su stvarno dostupni iz izvora. Inače piše „Nije dostupno“.</li>
           <li>Analiza se pravi pre početka utakmice, na osnovu podataka dostupnih u tom trenutku.</li>
-          <li>Ako podatak nema, sistem prikazuje „Nije dostupno“ umesto da nagađa.</li>
+          <li>Rezultati završenih utakmica se upisuju automatski, a tipovi se ocenjuju bez brisanja istorije.</li>
         </ul>
       </section>
 
       <section className="panel">
         <div className="panel__head"><h3><Clock size={18} /> Ograničenja besplatne verzije</h3></div>
         <ul className="method-list">
-          <li>Besplatan plan API-Footballa dozvoljava oko 100 poziva dnevno, pa se priprema oko 10 kompletnih analiza dnevno.</li>
-          <li>Prioritet: srpska Super Liga, pa Lige petice i Liga šampiona, pa ostale utakmice.</li>
-          <li>Keširane analize se ne troše ponovo.</li>
+          <li>Besplatan plan API-Footballa dozvoljava 100 poziva dnevno i pristup samo datumima od juče do sutra. Sezonska statistika (tabela, forma, H2H po sezoni) za tekuću sezonu nije dostupna na besplatnom planu.</li>
+          <li>Zato se detaljne analize prave samo kada Football-Data.org podaci stignu; ostale utakmice imaju raspored i stvarne rezultate.</li>
+          <li>Keširane analize se ne troše ponovo i ne brišu se.</li>
+          <li>Postoji dnevni limit analiza (trenutno 10 dnevno) da se ne pređe budžet poziva.</li>
           <li>Nema kvota, pa nema profit/ROI obračuna.</li>
           <li>Nema plaćenih vesti, transfera, finansija, trenera, taktike, motivacije i značaja bodova.</li>
           <li>Prvo poluvreme je model, ne stvarni poluvremenski podatak.</li>
