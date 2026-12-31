@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2026-12-31T18:13:25.079Z",
+  "updatedAt": "2026-12-31T20:53:39.209Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -6400,5 +6400,5 @@
     }
   ],
   "openMatchdayCount": 31,
-  "scheduleCount": 112
+  "scheduleCount": 109
 }

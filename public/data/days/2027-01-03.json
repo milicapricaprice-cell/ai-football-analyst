@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "updatedAt": "2026-12-31T18:13:24.479Z",
+  "updatedAt": "2026-12-31T20:53:39.209Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -2455,6 +2455,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-19983b81e07c",
+      "date": "2027-01-03T16:00:00.000Z",
+      "timestamp": 1798992000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:POR_3_liga-3",
+        "name": "Liga 3",
+        "country": "Portugal",
+        "logo": null,
+        "flag": null,
+        "round": "14. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Santarem",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Louletano",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-25a826a3358b",
       "date": "2027-01-03T16:00:00.000Z",
       "timestamp": 1798992000,
@@ -2533,55 +2582,6 @@
         "away": {
           "id": null,
           "name": "Ben Aknoun",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-19983b81e07c",
-      "date": "2027-01-03T16:00:00.000Z",
-      "timestamp": 1798992000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:POR_3_liga-3",
-        "name": "Liga 3",
-        "country": "Portugal",
-        "logo": null,
-        "flag": null,
-        "round": "14. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Santarem",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Louletano",
           "logo": null,
           "winner": null
         }
