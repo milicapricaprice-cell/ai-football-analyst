@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { CalendarDays, Search, Filter, Zap, TrendingUp, Clock, KeyRound } from 'lucide-react';
-import { fetchMeta, fetchDay } from '../lib/api.js';
-import { BELGRADE_TZ, addDaysKey, dateLabelSr, weekdayLongSr, todayKeyInBelgrade, formatPct } from '../lib/format.js';
+import { CalendarDays, Search, Filter, Zap, TrendingUp, Clock, KeyRound, ArrowLeftRight } from 'lucide-react';
+import { fetchMeta, fetchDay, fetchTips } from '../lib/api.js';
+import { BELGRADE_TZ, addDaysKey, dateLabelSr, weekdayLongSr, todayKeyInBelgrade, formatPct, dayKeyInBelgrade, timeSr } from '../lib/format.js';
+import { counterForTip } from '../lib/tips.js';
 import FixtureCard from '../components/FixtureCard.jsx';
 import EmptyState from '../components/EmptyState.jsx';
 import TeamLogo from '../components/TeamLogo.jsx';
@@ -22,6 +23,13 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
   const [filter, setFilter] = useState('sve');
   const [onlyAnalyzed, setOnlyAnalyzed] = useState(false);
   const [query, setQuery] = useState('');
+  const [tipsData, setTipsData] = useState(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchTips().then((d) => { if (!cancelled) setTipsData(d); });
+    return () => { cancelled = true; };
+  }, []);
 
   useEffect(() => {
     if (route.params?.date && route.params.date !== selectedDate) setSelectedDate(route.params.date);
@@ -102,6 +110,30 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
       .sort((a, b) => (b.analysis.probabilities.over3 || 0) - (a.analysis.probabilities.over3 || 0))
       .slice(0, 3);
   }, [fixtures, analysesById]);
+
+  const dailyTips = useMemo(() => {
+    const list = (tipsData?.tips || []).filter((t) => t.kickoff && dayKeyInBelgrade(t.kickoff) === selectedDate);
+    const byFixture = new Map();
+    for (const tip of list) {
+      const id = String(tip.fixtureId);
+      if (!byFixture.has(id)) byFixture.set(id, []);
+      byFixture.get(id).push(tip);
+    }
+    const items = [];
+    for (const [fixtureId, group] of byFixture) {
+      const main = [...group].sort((a, b) => (b.probability || 0) - (a.probability || 0))[0];
+      items.push({
+        fixtureId,
+        kickoff: main.kickoff,
+        home: main.home,
+        away: main.away,
+        league: main.league,
+        tip: main,
+        counter: counterForTip(main),
+      });
+    }
+    return items.sort((a, b) => new Date(a.kickoff).getTime() - new Date(b.kickoff).getTime());
+  }, [tipsData, selectedDate]);
 
   const analyzedCount = fixtures.filter((f) => f.analysisStatus === 'ready').length;
   const isToday = selectedDate === todayKeyInBelgrade();
@@ -263,6 +295,38 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
         </section>
       )}
 
+      {dailyTips.length > 0 && (
+        <section className="daily-tips">
+          <div className="section-heading">
+            <div>
+              <h2><ArrowLeftRight size={18} /> Dnevni tipovi — TIP i KONTRA TIP</h2>
+              <p>Svaki tip je označen pre početka meča. Ishodi se unose automatski iz stvarnih rezultata.</p>
+            </div>
+            <div className="section-heading__meta">
+              <span className="analysis-badge analysis-badge--ready"><Zap size={13} /> {dailyTips.length} tipova</span>
+            </div>
+          </div>
+          <div className="daily-tips__board">
+            <div className="daily-tips__col">
+              <div className="daily-tips__head daily-tips__head--tip">TIP</div>
+              <div className="daily-tips__scroll" tabIndex={0} aria-label="Lista TIP predloga">
+                {dailyTips.map((item) => (
+                  <DailyTipCard key={`tip-${item.fixtureId}`} item={item} side="tip" dateKey={selectedDate} />
+                ))}
+              </div>
+            </div>
+            <div className="daily-tips__col">
+              <div className="daily-tips__head daily-tips__head--counter">KONTRA TIP</div>
+              <div className="daily-tips__scroll" tabIndex={0} aria-label="Lista KONTRA TIP predloga">
+                {dailyTips.map((item) => (
+                  <DailyTipCard key={`counter-${item.fixtureId}`} item={item} side="counter" dateKey={selectedDate} />
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="match-list-section">
         <div className="section-heading">
           <div>
@@ -326,7 +390,7 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
       <section className="info-strip">
         <div className="info-card">
           <h3>Kako radi</h3>
-          <p>API-Football daje rezultate i statistiku. Sistem bira prioritete, računa formu i verovatnoće, a zatim automatski prati uspešnost.</p>
+          <p>API-Football daje raspored i rezultate za tekuće dane. Football-Data.org daje podatke za analizu kada je ključ aktivan, a open-matchday popunjava raspored. Sistem računa formu, verovatnoće i automatski prati uspešnost.</p>
         </div>
         <div className="info-card">
           <h3>Formula za 3+</h3>
@@ -334,9 +398,37 @@ export default function CalendarPage({ route, go, meta: metaProp }) {
         </div>
         <div className="info-card">
           <h3>Limiti besplatne verzije</h3>
-          <p>Besplatan plan dozvoljava oko 100 poziva dnevno, dovoljno za oko 10 kompletnih analiza. Ostale utakmice ostaju klikabilne.</p>
+          <p>Besplatan plan API-Footballa dozvoljava oko 100 poziva dnevno i pristup samo datumima oko današnjeg dana. Zato sve utakmice nemaju detaljnu analizu. Utakmice bez analize ostaju u rasporedu sa pravim rezultatom.</p>
         </div>
       </section>
     </div>
+  );
+}
+
+function DailyTipCard({ item, side, dateKey }) {
+  const data = side === 'tip' ? item.tip : item.counter;
+  if (!data) return null;
+  const status = data.status || 'pending';
+  const isTip = side === 'tip';
+  return (
+    <a className={isTip ? 'daily-tip-card daily-tip-card--tip' : 'daily-tip-card daily-tip-card--counter'} href={`#/utakmica/${dateKey}/${item.fixtureId}`}>
+      <div className="daily-tip-card__top">
+        <span className="daily-tip-card__league">{item.league}</span>
+        <span className="daily-tip-card__time"><Clock size={11} /> {timeSr(item.kickoff)}</span>
+      </div>
+      <div className="daily-tip-card__match">{item.home} — {item.away}</div>
+      <div className="daily-tip-card__selection">{data.selection}</div>
+      <div className="daily-tip-card__meta">
+        <span className="daily-tip-card__prob">{formatPct(data.probability, 0)}</span>
+        {status === 'won' && <span className="outcome-chip outcome-won">Pogodak</span>}
+        {status === 'lost' && <span className="outcome-chip outcome-lost">Promašaj</span>}
+        {status === 'void' && <span className="outcome-chip outcome-void">Nevažeće</span>}
+        {(status === 'pending' || !status) && <span className="outcome-chip outcome-pending">Čeka</span>}
+      </div>
+      {data.result && (status === 'won' || status === 'lost') && (
+        <div className="daily-tip-card__result">Rezultat 90': {data.result.home90}:{data.result.away90}</div>
+      )}
+      <div className="daily-tip-card__label">{data.label}</div>
+    </a>
   );
 }
