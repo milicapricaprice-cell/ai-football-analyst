@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T17:58:44.417Z",
+  "updatedAt": "2026-12-31T18:13:24.479Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -7006,7 +7006,48 @@
       "analysisStatus": "no_coverage"
     }
   ],
-  "analyses": [],
+  "analyses": [
+    {
+      "fixtureId": 560712,
+      "status": "ready",
+      "top": 0.4561868841166705
+    },
+    {
+      "fixtureId": 560713,
+      "status": "ready",
+      "top": 0.5988368526853677
+    },
+    {
+      "fixtureId": 560715,
+      "status": "ready",
+      "top": 0.4302912533424894
+    },
+    {
+      "fixtureId": 560717,
+      "status": "ready",
+      "top": 0.5768099188731565
+    },
+    {
+      "fixtureId": 560721,
+      "status": "ready",
+      "top": 0.5988368526853677
+    },
+    {
+      "fixtureId": 560714,
+      "status": "ready",
+      "top": 0.506375508926538
+    },
+    {
+      "fixtureId": 560718,
+      "status": "ready",
+      "top": 0.5768099188731565
+    },
+    {
+      "fixtureId": 567400,
+      "status": "ready",
+      "top": 0.4561868841166705
+    }
+  ],
   "openMatchdayCount": 0,
   "scheduleCount": 103
 }

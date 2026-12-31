@@ -4,7 +4,7 @@
   "analysisDate": "2026-12-31",
   "processedToday": 0,
   "analyzedToday": 0,
-  "lastRunAt": "2026-12-31T17:58:43.111Z",
+  "lastRunAt": "2026-12-31T18:13:22.298Z",
   "availableDates": [],
   "lastCalendarFetch": {
     "2026-12-24": "2026-12-25T00:25:52.524Z",
@@ -70,20 +70,16 @@
     }
   },
   "afDate": "2026-12-31",
-  "afUsedToday": 4,
+  "afUsedToday": 5,
   "afStatus": {
     "plan": "Free",
-    "accessibleDates": [
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-01"
-    ],
-    "usedToday": 4,
+    "accessibleDates": [],
+    "usedToday": 5,
     "limit": 100,
     "active": true,
     "requestsLimitDay": 100,
-    "checkedAt": "2026-12-31T17:58:44.417Z",
-    "updatedAt": "2026-12-31T17:58:44.417Z"
+    "checkedAt": "2026-12-31T18:13:24.479Z",
+    "updatedAt": "2026-12-31T18:13:24.479Z"
   },
-  "lastResultsRunAt": "2026-12-31T17:58:44.417Z"
+  "lastResultsRunAt": "2026-12-31T18:13:24.479Z"
 }
