@@ -33,6 +33,15 @@ export function weekdayLongSr(key) {
   return d.toLocaleDateString('sr-Latn-RS', { timeZone: BELGRADE_TZ, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 }
 
+export function dayKeyInBelgrade(iso) {
+  if (!iso) return null;
+  try {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: BELGRADE_TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
+  } catch {
+    return null;
+  }
+}
+
 export function timeSr(iso) {
   if (!iso) return '—';
   return new Date(iso).toLocaleTimeString('sr-Latn-RS', { timeZone: BELGRADE_TZ, hour: '2-digit', minute: '2-digit' });
