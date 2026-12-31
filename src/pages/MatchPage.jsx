@@ -82,7 +82,7 @@ export default function MatchPage({ route, go, meta }) {
   const isFinished = ['FT', 'AET', 'PEN', 'AWD', 'WO'].includes(status);
   const score = fixture.goals || {};
   const analysisStatus = analysis?.status || fixture.analysisStatus || (analysis ? 'ready' : 'not_eligible');
-  const isScheduleOnly = fixture.source === 'open-matchday' || analysisStatus === 'no_coverage';
+  const isScheduleOnly = fixture.source === 'open-matchday' || fixture.source === 'api-football' || analysisStatus === 'no_coverage';
   const updated = analysis?.generatedAt ? dateTimeSr(analysis.generatedAt) : null;
 
   return (
@@ -179,8 +179,8 @@ export default function MatchPage({ route, go, meta }) {
       {isScheduleOnly && (
         <section className="message-card">
           <div className="message-card__icon"><Clock size={34} /></div>
-          <h2>Analiza nije dostupna za ovu ligu</h2>
-          <p>Ova utakmica je u rasporedu iz besplatnog izvora open-matchday. Automatska analiza koristi Football-Data.org i pokriva 12 takmičenja iz besplatnog plana, pa za ovu ligu nema analize.</p>
+          <h2>Analiza nije dostupna za ovu utakmicu</h2>
+          <p>Ova utakmica je u rasporedu iz besplatnog izvora (API-Football ili open-matchday). Detaljna analiza zahteva sezonsku statistiku timova, koju besplatan plan API-Footballa ne daje za ovu sezonu, pa analiza za ovu utakmicu nije dostupna.</p>
           <div className="message-card__actions">
             <button className="btn btn--primary" onClick={() => go('calendar', { date: dateKey })}>Nazad na kalendar</button>
           </div>
@@ -393,7 +393,7 @@ function H2HSection({ analysis, home, away }) {
         <span className="panel__meta">{h2h.sampleSize || matches.length} od max 10</span>
       </div>
       {matches.length === 0 ? (
-        <p className="muted">Nema dovoljno H2H podataka za ovu utakmicu.</p>
+        <p className="muted">Međusobni susreti (H2H): nije dostupno za ovu utakmicu.</p>
       ) : (
         <>
           <div className="h2h-summary">
@@ -462,7 +462,7 @@ function InjuryCard({ title, items, available }) {
     <div className="deep-card">
       <h4>{title}</h4>
       {!available ? (
-        <p className="muted">Povrede i suspenzije nisu dostupne za ovu utakmicu.</p>
+        <p className="muted">Povrede i suspenzije: nije dostupno za ovu utakmicu.</p>
       ) : items.length === 0 ? (
         <p className="muted">Nema prijavljenih povreda ni suspenzija.</p>
       ) : (
@@ -486,7 +486,7 @@ function TableCard({ title, data, available }) {
     return (
       <div className="deep-card">
         <h4>{title} — tabela</h4>
-        <p className="muted">Tabelarni podaci nisu dostupni.</p>
+        <p className="muted">Tabela: nije dostupno.</p>
       </div>
     );
   }
@@ -504,7 +504,7 @@ function TableCard({ title, data, available }) {
   );
 }
 
-function NotesSection({ analysis }) {
+function NotesSection() {
   return (
     <section className="panel panel--notes">
       <div className="panel__head">
