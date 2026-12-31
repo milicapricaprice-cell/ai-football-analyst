@@ -1,633 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2026-12-30T20:44:54.754Z",
-  "rawCount": 13,
+  "updatedAt": "2026-12-31T02:37:44.948Z",
+  "rawCount": 0,
   "fixtures": [
-    {
-      "id": 560724,
-      "date": "2027-01-01T20:00:00Z",
-      "timestamp": 1798833600,
-      "timezone": "UTC",
-      "status": {
-        "short": "TIMED",
-        "long": "TIMED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2021,
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 19,
-        "season": 2502
-      },
-      "teams": {
-        "home": {
-          "id": 341,
-          "name": "Leeds United FC",
-          "logo": "https://crests.football-data.org/341.png",
-          "winner": null
-        },
-        "away": {
-          "id": 62,
-          "name": "Everton FC",
-          "logo": "https://crests.football-data.org/62.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "top",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562059,
-      "date": "2027-01-01T12:30:00Z",
-      "timestamp": 1798806600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 384,
-          "name": "Millwall FC",
-          "logo": "https://crests.football-data.org/384.png",
-          "winner": null
-        },
-        "away": {
-          "id": 76,
-          "name": "Wolverhampton Wanderers FC",
-          "logo": "https://crests.football-data.org/76.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562049,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 343,
-          "name": "Middlesbrough FC",
-          "logo": "https://crests.football-data.org/343.png",
-          "winner": null
-        },
-        "away": {
-          "id": 1081,
-          "name": "Preston North End FC",
-          "logo": "https://crests.football-data.org/1081.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562050,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 340,
-          "name": "Southampton FC",
-          "logo": "https://crests.football-data.org/340.png",
-          "winner": null
-        },
-        "away": {
-          "id": 715,
-          "name": "Cardiff City FC",
-          "logo": "https://crests.football-data.org/715.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562051,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 346,
-          "name": "Watford FC",
-          "logo": "https://crests.football-data.org/346.png",
-          "winner": null
-        },
-        "away": {
-          "id": 69,
-          "name": "Queens Park Rangers FC",
-          "logo": "https://crests.football-data.org/69.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562053,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 342,
-          "name": "Derby County FC",
-          "logo": "https://crests.football-data.org/342.png",
-          "winner": null
-        },
-        "away": {
-          "id": 59,
-          "name": "Blackburn Rovers FC",
-          "logo": "https://crests.football-data.org/59.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562054,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 332,
-          "name": "Birmingham City FC",
-          "logo": "https://crests.football-data.org/332.png",
-          "winner": null
-        },
-        "away": {
-          "id": 325,
-          "name": "Portsmouth FC",
-          "logo": "https://crests.football-data.org/325.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562055,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 74,
-          "name": "West Bromwich Albion FC",
-          "logo": "https://crests.football-data.org/74.png",
-          "winner": null
-        },
-        "away": {
-          "id": 70,
-          "name": "Stoke City FC",
-          "logo": "https://crests.football-data.org/70.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562056,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 68,
-          "name": "Norwich City FC",
-          "logo": "https://crests.football-data.org/68.png",
-          "winner": null
-        },
-        "away": {
-          "id": 1126,
-          "name": "Lincoln City FC",
-          "logo": "https://crests.football-data.org/1126.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562057,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 72,
-          "name": "Swansea City AFC",
-          "logo": "https://crests.football-data.org/72.png",
-          "winner": null
-        },
-        "away": {
-          "id": 348,
-          "name": "Charlton Athletic FC",
-          "logo": "https://crests.football-data.org/348.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "ready"
-    },
-    {
-      "id": 562058,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 404,
-          "name": "Wrexham AFC",
-          "logo": "https://crests.football-data.org/404.png",
-          "winner": null
-        },
-        "away": {
-          "id": 60,
-          "name": "Bolton Wanderers FC",
-          "logo": "https://crests.football-data.org/60.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "upcoming"
-    },
-    {
-      "id": 562060,
-      "date": "2027-01-01T15:00:00Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 387,
-          "name": "Bristol City FC",
-          "logo": "https://crests.football-data.org/387.png",
-          "winner": null
-        },
-        "away": {
-          "id": 563,
-          "name": "West Ham United FC",
-          "logo": "https://crests.football-data.org/563.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "upcoming"
-    },
-    {
-      "id": 562052,
-      "date": "2027-01-01T17:30:00Z",
-      "timestamp": 1798824600,
-      "timezone": "UTC",
-      "status": {
-        "short": "SCHEDULED",
-        "long": "SCHEDULED",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "country": "England",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "round": 25,
-        "season": 2509
-      },
-      "teams": {
-        "home": {
-          "id": 328,
-          "name": "Burnley FC",
-          "logo": "https://crests.football-data.org/328.png",
-          "winner": null
-        },
-        "away": {
-          "id": 356,
-          "name": "Sheffield United FC",
-          "logo": "https://crests.football-data.org/356.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "upcoming"
-    },
     {
       "id": "omd-c70e91db5253",
       "date": "2027-01-01T04:00:00.000Z",
@@ -1050,447 +426,6 @@
         "away": {
           "id": null,
           "name": "Cambrian United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-c265a60ebf1b",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "AFC Wimbledon",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Peterborough United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-d48097b06f5b",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Barnsley",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Notts County",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-c710ae916a65",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Blackpool",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Doncaster Rovers",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-8cf2b2fe3c74",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Bromley",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Stevenage",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-ffb5f1e0720c",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Leyton Orient",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Oxford United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-695762d122e0",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Reading",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "MK Dons",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-7ed7019cb8c7",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Sheffield Wednesday",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Huddersfield Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-326cb9b23237",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wigan Athletic",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Bradford City",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-1c095b50f268",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wycombe Wanderers",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leicester City",
           "logo": null,
           "winner": null
         }
@@ -2001,6 +936,447 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-c265a60ebf1b",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "AFC Wimbledon",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Peterborough United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d48097b06f5b",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Barnsley",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Notts County",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-c710ae916a65",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Blackpool",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Doncaster Rovers",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-8cf2b2fe3c74",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Bromley",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Stevenage",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-ffb5f1e0720c",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Leyton Orient",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Oxford United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-695762d122e0",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Reading",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "MK Dons",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7ed7019cb8c7",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Sheffield Wednesday",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Huddersfield Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-326cb9b23237",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wigan Athletic",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Bradford City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-1c095b50f268",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wycombe Wanderers",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leicester City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-07193cd48e4d",
       "date": "2027-01-01T16:30:00.000Z",
       "timestamp": 1798821000,
@@ -2099,57 +1475,6 @@
       "source": "open-matchday"
     }
   ],
-  "analyses": [
-    {
-      "fixtureId": 560724,
-      "status": "ready",
-      "top": 0.48157042406394956
-    },
-    {
-      "fixtureId": 562059,
-      "status": "ready",
-      "top": 0.3503686481179309
-    },
-    {
-      "fixtureId": 562049,
-      "status": "ready",
-      "top": 0.5540368014428195
-    },
-    {
-      "fixtureId": 562050,
-      "status": "ready",
-      "top": 0.6602601118038807
-    },
-    {
-      "fixtureId": 562051,
-      "status": "ready",
-      "top": 0.3233235838169365
-    },
-    {
-      "fixtureId": 562053,
-      "status": "ready",
-      "top": 0.5305463165333173
-    },
-    {
-      "fixtureId": 562054,
-      "status": "ready",
-      "top": 0.6791528011378659
-    },
-    {
-      "fixtureId": 562055,
-      "status": "ready",
-      "top": 0.5540368014428193
-    },
-    {
-      "fixtureId": 562056,
-      "status": "ready",
-      "top": 0.506375508926538
-    },
-    {
-      "fixtureId": 562057,
-      "status": "ready",
-      "top": 0.4561868841166705
-    }
-  ],
+  "analyses": [],
   "openMatchdayCount": 30
 }
