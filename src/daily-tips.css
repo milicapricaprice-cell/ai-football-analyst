@@ -50,3 +50,16 @@
   .daily-tip-card__result { font-size: 11px; }
   .daily-tip-card__label { font-size: 11px; }
 }
+
+/* Mobile header: brand, time and menu button stay inside the screen */
+@media (max-width: 767px) {
+  .site-header__inner { gap: 8px; }
+  .header-meta { min-width: 0; gap: 6px; overflow: hidden; margin-left: auto; }
+  .header-meta .free-pill, .header-meta .partner-link { display: none; }
+  .header-meta > span:not(.live-dot) { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .brand { min-width: 0; }
+  .brand__text { min-width: 0; overflow: hidden; }
+  .brand__text strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .brand__text small { display: none; }
+  .mobile-menu-btn { flex: 0 0 auto; }
+}
