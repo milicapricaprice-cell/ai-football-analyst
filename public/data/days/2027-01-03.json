@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "updatedAt": "2026-12-31T12:12:26.234Z",
+  "updatedAt": "2026-12-31T16:51:14.606Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -1328,6 +1328,104 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-afe28c8e7de5",
+      "date": "2027-01-03T15:00:00.000Z",
+      "timestamp": 1798988400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ESP_3_primera-federacion-group-2",
+        "name": "Primera Federacion Group 2",
+        "country": "Španija",
+        "logo": null,
+        "flag": null,
+        "round": "18. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Algeciras",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Zaragoza",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-53d98fc414c4",
+      "date": "2027-01-03T15:00:00.000Z",
+      "timestamp": 1798988400,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ESP_3_primera-federacion-group-2",
+        "name": "Primera Federacion Group 2",
+        "country": "Španija",
+        "logo": null,
+        "flag": null,
+        "round": "18. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Teruel",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Antequera",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-fc7b4cbf4ae5",
       "date": "2027-01-03T15:00:00.000Z",
       "timestamp": 1798988400,
@@ -1455,104 +1553,6 @@
         "away": {
           "id": null,
           "name": "Cacereno",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-afe28c8e7de5",
-      "date": "2027-01-03T15:00:00.000Z",
-      "timestamp": 1798988400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ESP_3_primera-federacion-group-2",
-        "name": "Primera Federacion Group 2",
-        "country": "Španija",
-        "logo": null,
-        "flag": null,
-        "round": "18. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Algeciras",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Zaragoza",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-53d98fc414c4",
-      "date": "2027-01-03T15:00:00.000Z",
-      "timestamp": 1798988400,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ESP_3_primera-federacion-group-2",
-        "name": "Primera Federacion Group 2",
-        "country": "Španija",
-        "logo": null,
-        "flag": null,
-        "round": "18. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Teruel",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Antequera",
           "logo": null,
           "winner": null
         }
@@ -2455,6 +2455,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-19983b81e07c",
+      "date": "2027-01-03T16:00:00.000Z",
+      "timestamp": 1798992000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:POR_3_liga-3",
+        "name": "Liga 3",
+        "country": "Portugal",
+        "logo": null,
+        "flag": null,
+        "round": "14. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Santarem",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Louletano",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-25a826a3358b",
       "date": "2027-01-03T16:00:00.000Z",
       "timestamp": 1798992000,
@@ -2533,55 +2582,6 @@
         "away": {
           "id": null,
           "name": "Ben Aknoun",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-19983b81e07c",
-      "date": "2027-01-03T16:00:00.000Z",
-      "timestamp": 1798992000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:POR_3_liga-3",
-        "name": "Liga 3",
-        "country": "Portugal",
-        "logo": null,
-        "flag": null,
-        "round": "14. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Santarem",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Louletano",
           "logo": null,
           "winner": null
         }
@@ -2994,104 +2994,6 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-5e7c276565b6",
-      "date": "2027-01-03T17:15:00.000Z",
-      "timestamp": 1798996500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ESP_3_primera-federacion-group-1",
-        "name": "Primera Federacion Group 1",
-        "country": "Španija",
-        "logo": null,
-        "flag": null,
-        "round": "18. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "CD Extremadura",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "UD Ourense",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-2b61bcaa2384",
-      "date": "2027-01-03T17:15:00.000Z",
-      "timestamp": 1798996500,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ESP_3_primera-federacion-group-1",
-        "name": "Primera Federacion Group 1",
-        "country": "Španija",
-        "logo": null,
-        "flag": null,
-        "round": "18. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Zamora",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "R. Union",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
       "id": "omd-19f856f99dea",
       "date": "2027-01-03T17:15:00.000Z",
       "timestamp": 1798996500,
@@ -3170,6 +3072,104 @@
         "away": {
           "id": null,
           "name": "Jaen",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-5e7c276565b6",
+      "date": "2027-01-03T17:15:00.000Z",
+      "timestamp": 1798996500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ESP_3_primera-federacion-group-1",
+        "name": "Primera Federacion Group 1",
+        "country": "Španija",
+        "logo": null,
+        "flag": null,
+        "round": "18. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "CD Extremadura",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "UD Ourense",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-2b61bcaa2384",
+      "date": "2027-01-03T17:15:00.000Z",
+      "timestamp": 1798996500,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ESP_3_primera-federacion-group-1",
+        "name": "Primera Federacion Group 1",
+        "country": "Španija",
+        "logo": null,
+        "flag": null,
+        "round": "18. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Zamora",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "R. Union",
           "logo": null,
           "winner": null
         }
