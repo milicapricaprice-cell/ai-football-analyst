@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-04",
-  "updatedAt": "2027-01-01T12:39:10.165Z",
+  "updatedAt": "2027-01-01T21:16:34.351Z",
   "rawCount": 0,
   "openMatchdayCount": 25,
   "fixtures": [
@@ -349,6 +349,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-f57aa4901c5c",
+      "date": "2027-01-04T18:00:00.000Z",
+      "timestamp": 1799085600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:POR_2_liga-portugal-2",
+        "name": "Liga Portugal 2",
+        "country": "Portugal",
+        "logo": null,
+        "flag": null,
+        "round": "16. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Vizela",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leixoes",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-c181b2ab6892",
       "date": "2027-01-04T18:00:00.000Z",
       "timestamp": 1799085600,
@@ -427,55 +476,6 @@
         "away": {
           "id": null,
           "name": "Wadi Degla",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-f57aa4901c5c",
-      "date": "2027-01-04T18:00:00.000Z",
-      "timestamp": 1799085600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:POR_2_liga-portugal-2",
-        "name": "Liga Portugal 2",
-        "country": "Portugal",
-        "logo": null,
-        "flag": null,
-        "round": "16. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Vizela",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leixoes",
           "logo": null,
           "winner": null
         }

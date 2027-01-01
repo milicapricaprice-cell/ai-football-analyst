@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T12:39:10.165Z",
+  "updatedAt": "2027-01-01T21:16:34.351Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -11,9 +11,9 @@
       "timestamp": 1798833600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "2H",
+        "long": "Second Half",
+        "elapsed": 56,
         "extra": null
       },
       "league": {
@@ -40,11 +40,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       },
       "score": {
-        "halftime": null,
+        "halftime": {
+          "home": 3,
+          "away": 0
+        },
         "fulltime": null,
         "extratime": {
           "home": null,
@@ -67,9 +70,9 @@
       "timestamp": 1798806600,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 9,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -96,15 +99,18 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -126,9 +132,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -155,12 +161,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 7,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 4,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 7,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -182,9 +194,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -211,12 +223,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -238,9 +256,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -267,12 +285,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -294,9 +318,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -323,12 +347,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -350,9 +380,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -379,12 +409,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -406,9 +442,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -435,12 +471,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -462,9 +504,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -491,12 +533,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -518,9 +566,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -547,12 +595,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 3,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -697,9 +751,9 @@
       "timestamp": 1798807800,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -726,12 +780,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -753,9 +813,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -782,12 +842,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -809,9 +875,9 @@
       "timestamp": 1798810200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -838,12 +904,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 3
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -865,9 +937,9 @@
       "timestamp": 1798812000,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -894,12 +966,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -921,9 +999,9 @@
       "timestamp": 1798813800,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -950,12 +1028,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -977,9 +1061,9 @@
       "timestamp": 1798813800,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1006,12 +1090,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1131,8 +1221,8 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
+        "short": "PST",
+        "long": "Match Postponed",
         "elapsed": null,
         "extra": null
       },
@@ -1187,9 +1277,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1216,12 +1306,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1243,9 +1339,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1272,12 +1368,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1299,9 +1401,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1328,12 +1430,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1355,9 +1463,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1384,12 +1492,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1411,9 +1525,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1440,12 +1554,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1467,8 +1587,8 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
+        "short": "PST",
+        "long": "Match Postponed",
         "elapsed": null,
         "extra": null
       },
@@ -1523,9 +1643,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1552,12 +1672,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1579,9 +1705,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1608,12 +1734,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1635,9 +1767,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1664,12 +1796,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 3
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1691,9 +1829,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1720,12 +1858,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1747,9 +1891,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1776,12 +1920,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1803,9 +1953,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1832,12 +1982,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1859,9 +2015,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1888,12 +2044,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -1964,9 +2126,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -1993,12 +2155,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -2020,9 +2188,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -2049,12 +2217,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -2076,9 +2250,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -2105,12 +2279,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -2132,9 +2312,9 @@
       "timestamp": 1798821000,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -2161,12 +2341,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -2188,9 +2374,9 @@
       "timestamp": 1798823700,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -2217,12 +2403,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -2305,7 +2497,8 @@
         "city": "Auckland"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1667380",
@@ -3079,9 +3272,9 @@
       "timestamp": 1798801200,
       "timezone": "UTC",
       "status": {
-        "short": "2H",
-        "long": "Second Half",
-        "elapsed": 83,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3111,7 +3304,7 @@
         }
       },
       "goals": {
-        "home": 4,
+        "home": 5,
         "away": 0
       },
       "score": {
@@ -3119,7 +3312,10 @@
           "home": 2,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 5,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3146,9 +3342,9 @@
       "timestamp": 1798801200,
       "timezone": "UTC",
       "status": {
-        "short": "2H",
-        "long": "Second Half",
-        "elapsed": 83,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3186,7 +3382,10 @@
           "home": 0,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3213,9 +3412,9 @@
       "timestamp": 1798801200,
       "timezone": "UTC",
       "status": {
-        "short": "2H",
-        "long": "Second Half",
-        "elapsed": 81,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3246,14 +3445,17 @@
       },
       "goals": {
         "home": 0,
-        "away": 3
+        "away": 4
       },
       "score": {
         "halftime": {
           "home": 0,
           "away": 3
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 0,
+          "away": 4
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3269,7 +3471,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634530",
@@ -3279,9 +3482,9 @@
       "timestamp": 1798804800,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3311,12 +3514,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3343,9 +3552,9 @@
       "timestamp": 1798804800,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 34,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3375,7 +3584,7 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "score": {
@@ -3383,7 +3592,10 @@
           "home": 0,
           "away": 1
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3410,9 +3622,9 @@
       "timestamp": 1798805700,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3442,12 +3654,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3474,9 +3692,9 @@
       "timestamp": 1798806300,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3506,12 +3724,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3538,9 +3762,9 @@
       "timestamp": 1798806600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3570,12 +3794,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3602,9 +3832,9 @@
       "timestamp": 1798806600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3634,12 +3864,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3666,9 +3902,9 @@
       "timestamp": 1798806600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3698,12 +3934,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 6
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 6
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3730,9 +3972,9 @@
       "timestamp": 1798806600,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 9,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3762,15 +4004,18 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "score": {
         "halftime": {
-          "home": 1,
+          "home": 2,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3797,9 +4042,9 @@
       "timestamp": 1798806600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3829,12 +4074,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3861,9 +4112,9 @@
       "timestamp": 1798806900,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3893,12 +4144,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3925,9 +4182,9 @@
       "timestamp": 1798806900,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -3957,12 +4214,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -3989,9 +4252,9 @@
       "timestamp": 1798807800,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4021,12 +4284,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4053,9 +4322,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4085,12 +4354,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4117,9 +4392,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4149,12 +4424,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4181,9 +4462,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4213,12 +4494,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4245,9 +4532,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4277,12 +4564,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4309,9 +4602,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4341,12 +4634,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4373,9 +4672,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "TBD",
-        "long": "Time To Be Defined",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4405,12 +4704,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4437,9 +4742,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 39,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4469,15 +4774,18 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 3,
+        "away": 2
       },
       "score": {
         "halftime": {
           "home": 0,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4504,9 +4812,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 38,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4544,7 +4852,10 @@
           "home": 1,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4571,9 +4882,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 38,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4611,7 +4922,10 @@
           "home": 0,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4638,9 +4952,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 39,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4670,7 +4984,7 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "score": {
@@ -4678,7 +4992,10 @@
           "home": 0,
           "away": 0
         },
-        "fulltime": null,
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4705,9 +5022,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4737,12 +5054,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4769,9 +5092,9 @@
       "timestamp": 1798809300,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4801,12 +5124,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 4
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4833,9 +5162,9 @@
       "timestamp": 1798810200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4865,12 +5194,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4897,9 +5232,9 @@
       "timestamp": 1798810200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4929,12 +5264,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -4961,9 +5302,9 @@
       "timestamp": 1798813800,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -4993,12 +5334,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 3,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -5025,9 +5372,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -5057,12 +5404,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -5089,9 +5442,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -5121,12 +5474,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -5153,9 +5512,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -5185,12 +5544,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -5217,9 +5582,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -5249,12 +5614,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -5281,9 +5652,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -5313,12 +5684,15 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
         "halftime": null,
-        "fulltime": null,
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -5598,9 +5972,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "AET",
+        "long": "Match Finished",
+        "elapsed": 120,
         "extra": null
       },
       "league": {
@@ -5630,15 +6004,21 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
         "extratime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "penalty": {
           "home": null,
@@ -5662,9 +6042,9 @@
       "timestamp": 1798819200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -5694,12 +6074,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -6366,9 +6752,9 @@
       "timestamp": 1798819200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -6398,12 +6784,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -6430,9 +6822,9 @@
       "timestamp": 1798819200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -6462,12 +6854,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -6494,9 +6892,9 @@
       "timestamp": 1798819200,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -6526,12 +6924,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 3,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 0
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -6558,9 +6962,9 @@
       "timestamp": 1798821000,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -6590,12 +6994,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -6622,9 +7032,9 @@
       "timestamp": 1798824600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -6654,12 +7064,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 2
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 2
+        },
         "extratime": {
           "home": null,
           "away": null
@@ -6686,9 +7102,9 @@
       "timestamp": 1798824600,
       "timezone": "UTC",
       "status": {
-        "short": "NS",
-        "long": "Not Started",
-        "elapsed": null,
+        "short": "FT",
+        "long": "Match Finished",
+        "elapsed": 90,
         "extra": null
       },
       "league": {
@@ -6718,12 +7134,18 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "halftime": null,
-        "fulltime": null,
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
         "extratime": {
           "home": null,
           "away": null

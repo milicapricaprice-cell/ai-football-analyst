@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:39:10.165Z",
+  "updatedAt": "2027-01-01T21:16:34.351Z",
   "tips": [
     {
       "key": "combo_home_gg",
@@ -17,7 +17,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -34,7 +43,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -51,7 +69,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -68,7 +95,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -85,7 +121,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -102,7 +147,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -119,7 +173,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -136,7 +199,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -153,7 +225,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -170,7 +251,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -187,7 +277,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -204,7 +303,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -221,7 +329,16 @@
       "home": "Swansea City AFC",
       "away": "Charlton Athletic FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": 3,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_home_gg",
@@ -238,7 +355,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -255,7 +381,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -272,7 +407,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -289,7 +433,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -306,7 +459,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -323,7 +485,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -340,7 +511,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -357,7 +537,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -374,7 +563,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -391,7 +589,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -408,7 +615,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -425,7 +641,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -442,7 +667,16 @@
       "home": "Norwich City FC",
       "away": "Lincoln City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 0,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -459,7 +693,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -476,7 +719,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_x2_gg",
@@ -493,7 +745,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -510,7 +771,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -527,7 +797,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -544,7 +823,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -561,7 +849,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -578,7 +875,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -595,7 +901,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -612,7 +927,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -629,7 +953,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -646,7 +979,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -663,7 +1005,16 @@
       "home": "West Bromwich Albion FC",
       "away": "Stoke City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 0,
+        "htHome": 0,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -680,7 +1031,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -697,7 +1057,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_x2_gg",
@@ -714,7 +1083,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -731,7 +1109,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -748,7 +1135,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -765,7 +1161,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -782,7 +1187,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -799,7 +1213,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -816,7 +1239,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -833,7 +1265,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -850,7 +1291,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -867,7 +1317,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -884,7 +1343,16 @@
       "home": "Birmingham City FC",
       "away": "Portsmouth FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_home_gg",
@@ -901,7 +1369,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -918,7 +1395,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -935,7 +1421,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -952,7 +1447,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -969,7 +1473,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -986,7 +1499,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -1003,7 +1525,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -1020,7 +1551,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -1037,7 +1577,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -1054,7 +1603,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -1071,7 +1629,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -1088,7 +1655,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -1105,7 +1681,16 @@
       "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 1,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -1122,7 +1707,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_x2_gg",
@@ -1139,7 +1733,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -1156,7 +1759,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -1173,7 +1785,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -1190,7 +1811,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -1207,7 +1837,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -1224,7 +1863,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -1241,7 +1889,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -1258,7 +1915,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -1275,7 +1941,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -1292,7 +1967,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -1309,7 +1993,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -1326,7 +2019,16 @@
       "home": "Watford FC",
       "away": "Queens Park Rangers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 0,
+        "away90": 1,
+        "htHome": 0,
+        "htAway": 1
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_x2_gg",
@@ -1343,7 +2045,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -1360,7 +2071,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -1377,7 +2097,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -1394,7 +2123,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -1411,7 +2149,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -1428,7 +2175,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -1445,7 +2201,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -1462,7 +2227,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -1479,7 +2253,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -1496,7 +2279,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -1513,7 +2305,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -1530,7 +2331,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -1547,7 +2357,16 @@
       "home": "Southampton FC",
       "away": "Cardiff City FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 1,
+        "htHome": 1,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -1564,7 +2383,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -1581,7 +2409,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_x2_gg",
@@ -1598,7 +2435,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -1615,7 +2461,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -1632,7 +2487,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -1649,7 +2513,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -1666,7 +2539,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -1683,7 +2565,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -1700,7 +2591,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -1717,7 +2617,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -1734,7 +2643,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -1751,7 +2669,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -1768,7 +2695,16 @@
       "home": "Middlesbrough FC",
       "away": "Preston North End FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 7,
+        "away90": 1,
+        "htHome": 4,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -1785,7 +2721,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_x2_gg",
@@ -1802,7 +2747,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_1x_gg",
@@ -1819,7 +2773,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1plus",
@@ -1836,7 +2799,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "ht_1x2",
@@ -1853,7 +2825,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_2plus",
@@ -1870,7 +2851,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "away_1plus",
@@ -1887,7 +2877,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_2plus",
@@ -1904,7 +2903,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "home_1plus",
@@ -1921,7 +2929,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "2plus",
@@ -1938,7 +2955,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "3plus",
@@ -1955,7 +2981,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "gg",
@@ -1972,7 +3007,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "1x2",
@@ -1989,7 +3033,16 @@
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
       "league": "Championship",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 2,
+        "away90": 0,
+        "htHome": 2,
+        "htAway": 0
+      },
+      "resultSource": "api-football",
+      "settledAt": "2027-01-01T21:16:34.351Z"
     },
     {
       "key": "combo_home_gg",
@@ -18946,158 +19999,158 @@
   ],
   "summary": {
     "total": 793,
-    "settled": 655,
-    "won": 342,
-    "lost": 313,
+    "settled": 772,
+    "won": 416,
+    "lost": 356,
     "void": 8,
-    "pending": 130,
-    "hitRate": 0.5221374045801527,
+    "pending": 13,
+    "hitRate": 0.538860103626943,
     "byMarket": {
       "combo_home_gg": {
         "label": "Kombinacija: 1 + GG",
         "total": 18,
-        "settled": 14,
-        "won": 3,
-        "lost": 11,
+        "settled": 17,
+        "won": 4,
+        "lost": 13,
         "void": 0,
-        "pending": 4,
-        "hitRate": 0.21428571428571427
+        "pending": 1,
+        "hitRate": 0.23529411764705882
       },
       "combo_1x_3plus": {
         "label": "Kombinacija: 1X + 3+",
         "total": 61,
-        "settled": 51,
-        "won": 13,
-        "lost": 38,
+        "settled": 60,
+        "won": 18,
+        "lost": 42,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.2549019607843137
+        "pending": 1,
+        "hitRate": 0.3
       },
       "combo_1x_gg": {
         "label": "Kombinacija: 1X + GG",
         "total": 61,
-        "settled": 51,
-        "won": 20,
-        "lost": 31,
+        "settled": 60,
+        "won": 25,
+        "lost": 35,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.39215686274509803
+        "pending": 1,
+        "hitRate": 0.4166666666666667
       },
       "ht_1plus": {
         "label": "1+ gol u prvom poluvremenu",
         "total": 61,
-        "settled": 47,
-        "won": 32,
-        "lost": 15,
+        "settled": 56,
+        "won": 40,
+        "lost": 16,
         "void": 4,
-        "pending": 10,
-        "hitRate": 0.6808510638297872
+        "pending": 1,
+        "hitRate": 0.7142857142857143
       },
       "ht_1x2": {
         "label": "Ishod prvog poluvremena (1X2)",
         "total": 61,
-        "settled": 47,
-        "won": 15,
-        "lost": 32,
+        "settled": 56,
+        "won": 20,
+        "lost": 36,
         "void": 4,
-        "pending": 10,
-        "hitRate": 0.3191489361702128
+        "pending": 1,
+        "hitRate": 0.35714285714285715
       },
       "away_2plus": {
         "label": "Charlton Athletic FC daje 2+ gola",
         "total": 61,
-        "settled": 51,
-        "won": 28,
-        "lost": 23,
+        "settled": 60,
+        "won": 35,
+        "lost": 25,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.5490196078431373
+        "pending": 1,
+        "hitRate": 0.5833333333333334
       },
       "away_1plus": {
         "label": "Charlton Athletic FC daje 1+ gol",
         "total": 61,
-        "settled": 51,
-        "won": 29,
-        "lost": 22,
+        "settled": 60,
+        "won": 35,
+        "lost": 25,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.5686274509803921
+        "pending": 1,
+        "hitRate": 0.5833333333333334
       },
       "home_2plus": {
         "label": "Swansea City AFC daje 2+ gola",
         "total": 61,
-        "settled": 51,
-        "won": 34,
-        "lost": 17,
+        "settled": 60,
+        "won": 39,
+        "lost": 21,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.6666666666666666
+        "pending": 1,
+        "hitRate": 0.65
       },
       "home_1plus": {
         "label": "Swansea City AFC daje 1+ gol",
         "total": 61,
-        "settled": 51,
-        "won": 35,
-        "lost": 16,
+        "settled": 60,
+        "won": 43,
+        "lost": 17,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.6862745098039216
+        "pending": 1,
+        "hitRate": 0.7166666666666667
       },
       "2plus": {
         "label": "2+ gola u utakmici",
         "total": 61,
-        "settled": 51,
-        "won": 37,
-        "lost": 14,
+        "settled": 60,
+        "won": 44,
+        "lost": 16,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.7254901960784313
+        "pending": 1,
+        "hitRate": 0.7333333333333333
       },
       "3plus": {
         "label": "3+ gola u utakmici",
         "total": 61,
-        "settled": 51,
-        "won": 30,
-        "lost": 21,
+        "settled": 60,
+        "won": 36,
+        "lost": 24,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.5882352941176471
+        "pending": 1,
+        "hitRate": 0.6
       },
       "gg": {
         "label": "Oba tima daju gol (GG)",
         "total": 61,
-        "settled": 51,
-        "won": 29,
-        "lost": 22,
+        "settled": 60,
+        "won": 36,
+        "lost": 24,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.5686274509803921
+        "pending": 1,
+        "hitRate": 0.6
       },
       "1x2": {
         "label": "Glavni ishod (1X2)",
         "total": 61,
-        "settled": 51,
-        "won": 20,
-        "lost": 31,
+        "settled": 60,
+        "won": 24,
+        "lost": 36,
         "void": 0,
-        "pending": 10,
-        "hitRate": 0.39215686274509803
+        "pending": 1,
+        "hitRate": 0.4
       },
       "combo_x2_gg": {
         "label": "Kombinacija: X2 + GG",
         "total": 43,
-        "settled": 37,
+        "settled": 43,
         "won": 17,
-        "lost": 20,
+        "lost": 26,
         "void": 0,
-        "pending": 6,
-        "hitRate": 0.4594594594594595
+        "pending": 0,
+        "hitRate": 0.3953488372093023
       }
     }
   },
   "unsettledPast": {
     "count": 0,
     "fixtures": [],
-    "checkedAt": "2027-01-01T12:39:10.165Z"
+    "checkedAt": "2027-01-01T21:16:34.351Z"
   }
 }

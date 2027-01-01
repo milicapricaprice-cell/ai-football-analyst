@@ -1,10 +1,10 @@
 {
   "apiDate": "2027-01-01",
-  "apiUsedToday": 2,
+  "apiUsedToday": 3,
   "analysisDate": "2027-01-01",
   "processedToday": 0,
   "analyzedToday": 0,
-  "lastRunAt": "2027-01-01T12:39:07.646Z",
+  "lastRunAt": "2027-01-01T21:16:30.040Z",
   "availableDates": [],
   "lastCalendarFetch": {
     "2026-12-24": "2026-12-25T00:25:52.524Z",
@@ -25,7 +25,7 @@
   "afDateCache": {
     "2026-12-30": "2026-12-31T17:58:44.417Z",
     "2026-12-31": "2026-12-31T20:53:39.209Z",
-    "2027-01-01": "2027-01-01T12:39:10.165Z",
+    "2027-01-01": "2027-01-01T21:16:34.351Z",
     "2027-01-02": "2027-01-01T02:40:28.295Z"
   },
   "tsdbCache": {
@@ -71,18 +71,18 @@
     }
   },
   "afDate": "2027-01-01",
-  "afUsedToday": 5,
+  "afUsedToday": 7,
   "afStatus": {
     "plan": "Free",
     "accessibleDates": [
       "2027-01-01"
     ],
-    "usedToday": 5,
+    "usedToday": 7,
     "limit": 100,
     "active": true,
     "requestsLimitDay": 100,
-    "checkedAt": "2027-01-01T12:39:10.165Z",
-    "updatedAt": "2027-01-01T12:39:10.165Z"
+    "checkedAt": "2027-01-01T21:16:34.351Z",
+    "updatedAt": "2027-01-01T21:16:34.351Z"
   },
-  "lastResultsRunAt": "2027-01-01T12:39:10.165Z"
+  "lastResultsRunAt": "2027-01-01T21:16:34.351Z"
 }
