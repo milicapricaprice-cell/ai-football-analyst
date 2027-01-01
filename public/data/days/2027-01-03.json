@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "updatedAt": "2027-01-01T02:40:28.295Z",
+  "updatedAt": "2027-01-01T12:39:10.165Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -838,6 +838,104 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-a73db9778de6",
+      "date": "2027-01-03T13:30:00.000Z",
+      "timestamp": 1798983000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ITA_3_serie-c-group-b",
+        "name": "Serie C Group B",
+        "country": "Italija",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Atalanta U23",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Vado",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-c57c0f7da4cc",
+      "date": "2027-01-03T13:30:00.000Z",
+      "timestamp": 1798983000,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ITA_3_serie-c-group-b",
+        "name": "Serie C Group B",
+        "country": "Italija",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Gubbio",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Guidonia",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-e684124af0c0",
       "date": "2027-01-03T13:30:00.000Z",
       "timestamp": 1798983000,
@@ -965,104 +1063,6 @@
         "away": {
           "id": null,
           "name": "Folgore Caratese",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-a73db9778de6",
-      "date": "2027-01-03T13:30:00.000Z",
-      "timestamp": 1798983000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ITA_3_serie-c-group-b",
-        "name": "Serie C Group B",
-        "country": "Italija",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Atalanta U23",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Vado",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-c57c0f7da4cc",
-      "date": "2027-01-03T13:30:00.000Z",
-      "timestamp": 1798983000,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ITA_3_serie-c-group-b",
-        "name": "Serie C Group B",
-        "country": "Italija",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Gubbio",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Guidonia",
           "logo": null,
           "winner": null
         }
@@ -2602,6 +2602,55 @@
       "source": "open-matchday"
     },
     {
+      "id": "omd-3660662ae083",
+      "date": "2027-01-03T16:30:00.000Z",
+      "timestamp": 1798993800,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ITA_3_serie-c-group-b",
+        "name": "Serie C Group B",
+        "country": "Italija",
+        "logo": null,
+        "flag": null,
+        "round": "20. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Ravenna",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Reggiana",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
       "id": "omd-d4c459bc6150",
       "date": "2027-01-03T16:30:00.000Z",
       "timestamp": 1798993800,
@@ -2827,55 +2876,6 @@
         "away": {
           "id": null,
           "name": "Trento",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": null,
-        "fulltime": null,
-        "extratime": null,
-        "penalty": null
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday"
-    },
-    {
-      "id": "omd-3660662ae083",
-      "date": "2027-01-03T16:30:00.000Z",
-      "timestamp": 1798993800,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ITA_3_serie-c-group-b",
-        "name": "Serie C Group B",
-        "country": "Italija",
-        "logo": null,
-        "flag": null,
-        "round": "20. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Ravenna",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Reggiana",
           "logo": null,
           "winner": null
         }
