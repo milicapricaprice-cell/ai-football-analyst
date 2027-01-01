@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T20:53:39.209Z",
+  "updatedAt": "2027-01-01T02:40:28.295Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -157,9 +157,9 @@
       "timestamp": 1798722000,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -186,32 +186,19 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-c386ef7124c9",
@@ -219,9 +206,9 @@
       "timestamp": 1798722600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -248,32 +235,19 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-876a6329e5ac",
@@ -281,9 +255,9 @@
       "timestamp": 1798723800,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -310,32 +284,19 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 3
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-77c4dabae8f9",
@@ -343,9 +304,9 @@
       "timestamp": 1798727400,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -372,32 +333,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 3
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-66bef69cfe15",
@@ -552,8 +500,8 @@
       "timestamp": 1798737300,
       "timezone": "UTC",
       "status": {
-        "short": "PST",
-        "long": "Match Postponed",
+        "short": "NS",
+        "long": "Nije počela",
         "elapsed": null,
         "extra": null
       },
@@ -587,20 +535,13 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-a7c37a9529b6",
@@ -608,9 +549,9 @@
       "timestamp": 1798747200,
       "timezone": "UTC",
       "status": {
-        "short": "1H",
-        "long": "First Half",
-        "elapsed": 45,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -637,29 +578,19 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
+        "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-bbd7f93b412e",
@@ -667,9 +598,9 @@
       "timestamp": 1798747200,
       "timezone": "UTC",
       "status": {
-        "short": "HT",
-        "long": "Halftime",
-        "elapsed": 45,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -696,29 +627,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
+        "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-7145e9cb6ad0",
@@ -726,9 +647,9 @@
       "timestamp": 1798747200,
       "timezone": "UTC",
       "status": {
-        "short": "HT",
-        "long": "Halftime",
-        "elapsed": 45,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -755,29 +676,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
+        "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-f403d4ccbc78",
@@ -785,9 +696,9 @@
       "timestamp": 1798747200,
       "timezone": "UTC",
       "status": {
-        "short": "HT",
-        "long": "Halftime",
-        "elapsed": 45,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -814,29 +725,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
+        "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "af-1668226",

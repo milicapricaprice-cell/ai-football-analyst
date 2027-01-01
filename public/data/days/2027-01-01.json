@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2026-12-31T20:53:39.209Z",
+  "updatedAt": "2027-01-01T02:40:28.295Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -68,7 +68,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "SCHEDULED",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -102,12 +102,19 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
     },
     {
       "id": 562049,
@@ -229,7 +236,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "SCHEDULED",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -263,12 +270,19 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
     },
     {
       "id": 562053,
@@ -390,7 +404,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "SCHEDULED",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -424,12 +438,19 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "top",
-      "analysisStatus": "ready"
+      "analysisStatus": "ready",
+      "resultSource": "api-football"
     },
     {
       "id": 562056,
@@ -550,7 +571,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -584,13 +605,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-3db5a64ef0a5",
@@ -599,7 +627,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -633,13 +661,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-bbbfeb9c2dd0",
@@ -648,7 +683,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -682,13 +717,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-73b0e7a3b0e9",
@@ -697,7 +739,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -731,13 +773,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-c6fc67c38d3f",
@@ -746,7 +795,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -780,13 +829,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-310b45255505",
@@ -795,7 +851,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -829,13 +885,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-86d4468c0e4a",
@@ -844,7 +907,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -878,13 +941,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-f58344821fa9",
@@ -893,7 +963,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -927,13 +997,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-e9f366d1b845",
@@ -942,7 +1019,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -976,13 +1053,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-f2d49279baad",
@@ -1040,7 +1124,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1074,13 +1158,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-d48097b06f5b",
@@ -1089,7 +1180,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1123,13 +1214,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-c710ae916a65",
@@ -1138,7 +1236,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1172,13 +1270,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-8cf2b2fe3c74",
@@ -1187,7 +1292,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1221,13 +1326,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-ffb5f1e0720c",
@@ -1236,7 +1348,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1270,13 +1382,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-695762d122e0",
@@ -1334,7 +1453,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1368,13 +1487,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-326cb9b23237",
@@ -1383,7 +1509,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1417,13 +1543,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-1c095b50f268",
@@ -1432,7 +1565,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1466,13 +1599,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-4072662d0687",
@@ -1530,7 +1670,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1564,13 +1704,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-8d4a52c38c94",
@@ -1579,7 +1726,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1613,13 +1760,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-41fd5dac1e11",
@@ -1628,7 +1782,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1662,13 +1816,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-619256144d8b",
@@ -1677,7 +1838,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1711,13 +1872,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-893dbadefdbd",
@@ -1726,7 +1894,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1760,13 +1928,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-c42dd42b6d2c",
@@ -1775,7 +1950,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1809,13 +1984,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-92682624257f",
@@ -1824,7 +2006,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1858,13 +2040,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-17540a23e726",
@@ -1873,7 +2062,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1907,13 +2096,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-769e2021170b",
@@ -1922,7 +2118,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -1956,13 +2152,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-07193cd48e4d",
@@ -1971,7 +2174,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -2005,13 +2208,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "omd-70a9586bb0a0",
@@ -2020,7 +2230,7 @@
       "timezone": "UTC",
       "status": {
         "short": "NS",
-        "long": "Nije počela",
+        "long": "Not Started",
         "elapsed": null,
         "extra": null
       },
@@ -2054,13 +2264,20 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": null,
-        "penalty": null
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday"
+      "source": "open-matchday",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1667380",
@@ -2123,7 +2340,8 @@
         "city": "Kashima"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1632148",
@@ -2186,7 +2404,8 @@
         "city": "Maitland"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1640155",
@@ -2249,7 +2468,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1640156",
@@ -2312,7 +2532,8 @@
         "city": "Mymensingh"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1640157",
@@ -2375,7 +2596,8 @@
         "city": "Gazipur"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1640158",
@@ -2438,7 +2660,8 @@
         "city": "Mymensingh"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1667388",
@@ -2501,7 +2724,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1621729",
@@ -2564,7 +2788,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1621734",
@@ -2627,7 +2852,8 @@
         "city": "Netanya"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1621445",
@@ -2690,7 +2916,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1621447",
@@ -2753,7 +2980,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1621442",
@@ -2816,7 +3044,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1621448",
@@ -2879,7 +3108,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634530",
@@ -2942,7 +3172,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1645742",
@@ -3005,7 +3236,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634531",
@@ -3068,7 +3300,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634532",
@@ -3131,7 +3364,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634533",
@@ -3194,7 +3428,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634534",
@@ -3257,7 +3492,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634535",
@@ -3320,7 +3556,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1641408",
@@ -3383,7 +3620,8 @@
         "city": "Addis Ababa"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1649387",
@@ -3446,7 +3684,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634536",
@@ -3509,7 +3748,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634537",
@@ -3572,7 +3812,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1634538",
@@ -3635,7 +3876,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1555243",
@@ -3698,7 +3940,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1555244",
@@ -3761,7 +4004,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1555245",
@@ -3824,7 +4068,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1555246",
@@ -3887,7 +4132,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1555248",
@@ -3950,7 +4196,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1641407",
@@ -4013,7 +4260,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1645740",
@@ -4076,7 +4324,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1645744",
@@ -4139,7 +4388,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1645745",
@@ -4202,7 +4452,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1645746",
@@ -4265,7 +4516,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1649341",
@@ -4328,7 +4580,8 @@
         "city": "Bayda"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1660322",
@@ -4391,7 +4644,8 @@
         "city": "Doha"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1564984",
@@ -4454,7 +4708,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1649336",
@@ -4517,7 +4772,8 @@
         "city": "Tripoli"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1576058",
@@ -4580,7 +4836,8 @@
         "city": "Bridgend"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1563372",
@@ -4643,7 +4900,8 @@
         "city": "Bristol"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1563382",
@@ -4706,7 +4964,8 @@
         "city": "Wrexham"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1563947",
@@ -4769,7 +5028,8 @@
         "city": "Accrington"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1564506",
@@ -4832,7 +5092,8 @@
         "city": "Reading"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1564987",
@@ -4895,7 +5156,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1631092",
@@ -5084,7 +5346,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1631111",
@@ -5210,7 +5473,8 @@
         "city": "Cairo"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1564988",
@@ -5273,7 +5537,8 @@
         "city": "Newry"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628099",
@@ -5336,7 +5601,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628100",
@@ -5399,7 +5665,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628101",
@@ -5462,7 +5729,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628102",
@@ -5525,7 +5793,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628103",
@@ -5588,7 +5857,8 @@
         "city": "Baghdad"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628104",
@@ -5651,7 +5921,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628105",
@@ -5714,7 +5985,8 @@
         "city": "Duhok"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628106",
@@ -5777,7 +6049,8 @@
         "city": "Arbil"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628107",
@@ -5840,7 +6113,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1628108",
@@ -5903,7 +6177,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1649343",
@@ -5966,7 +6241,8 @@
         "city": "Benghazi"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1660321",
@@ -6029,7 +6305,8 @@
         "city": "Al Khor"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1660725",
@@ -6092,7 +6369,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1649339",
@@ -6155,7 +6433,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1563373",
@@ -6218,7 +6497,8 @@
         "city": "Burnley"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1660726",
@@ -6281,7 +6561,8 @@
         "city": null
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     },
     {
       "id": "af-1564985",
@@ -6344,7 +6625,8 @@
         "city": "Loughgall"
       },
       "group": "ostalo",
-      "analysisStatus": "no_coverage"
+      "analysisStatus": "no_coverage",
+      "resultSource": "api-football"
     }
   ],
   "analyses": [
