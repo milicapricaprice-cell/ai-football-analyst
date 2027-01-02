@@ -1,10 +1,10 @@
 {
-  "apiDate": "2027-01-01",
-  "apiUsedToday": 3,
-  "analysisDate": "2027-01-01",
+  "apiDate": "2027-01-02",
+  "apiUsedToday": 1,
+  "analysisDate": "2027-01-02",
   "processedToday": 0,
   "analyzedToday": 0,
-  "lastRunAt": "2027-01-01T21:16:30.040Z",
+  "lastRunAt": "2027-01-02T02:38:24.582Z",
   "availableDates": [],
   "lastCalendarFetch": {
     "2026-12-24": "2026-12-25T00:25:52.524Z",
@@ -26,7 +26,8 @@
     "2026-12-30": "2026-12-31T17:58:44.417Z",
     "2026-12-31": "2026-12-31T20:53:39.209Z",
     "2027-01-01": "2027-01-01T21:16:34.351Z",
-    "2027-01-02": "2027-01-01T02:40:28.295Z"
+    "2027-01-02": "2027-01-02T02:38:26.394Z",
+    "2027-01-03": "2027-01-02T02:38:26.394Z"
   },
   "tsdbCache": {
     "560703": {
@@ -59,6 +60,16 @@
       "sourceEvent": "Coventry City vs Chelsea",
       "fetchedAt": "2026-12-31T17:58:44.417Z"
     },
+    "560724": {
+      "statusShort": "FT",
+      "home90": 3,
+      "away90": 1,
+      "htHome": null,
+      "htAway": null,
+      "source": "thesportsdb",
+      "sourceEvent": "Leeds United vs Everton",
+      "fetchedAt": "2027-01-02T02:38:26.394Z"
+    },
     "567395": {
       "statusShort": "FT",
       "home90": 4,
@@ -70,19 +81,20 @@
       "fetchedAt": "2026-12-31T17:58:44.417Z"
     }
   },
-  "afDate": "2027-01-01",
-  "afUsedToday": 7,
+  "afDate": "2027-01-02",
+  "afUsedToday": 3,
   "afStatus": {
     "plan": "Free",
     "accessibleDates": [
-      "2027-01-01"
+      "2027-01-02",
+      "2027-01-03"
     ],
-    "usedToday": 7,
+    "usedToday": 3,
     "limit": 100,
     "active": true,
     "requestsLimitDay": 100,
-    "checkedAt": "2027-01-01T21:16:34.351Z",
-    "updatedAt": "2027-01-01T21:16:34.351Z"
+    "checkedAt": "2027-01-02T02:38:26.394Z",
+    "updatedAt": "2027-01-02T02:38:26.394Z"
   },
-  "lastResultsRunAt": "2027-01-01T21:16:34.351Z"
+  "lastResultsRunAt": "2027-01-02T02:38:26.394Z"
 }

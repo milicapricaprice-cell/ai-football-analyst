@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:16:34.351Z",
+  "updatedAt": "2027-01-02T02:38:26.394Z",
   "tips": [
     {
       "key": "combo_home_gg",
@@ -3059,7 +3059,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "combo_1x_gg",
@@ -3076,7 +3085,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -3093,7 +3111,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "ht_1plus",
@@ -3110,7 +3137,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "void",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "ht_1x2",
@@ -3127,7 +3163,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "void",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "away_2plus",
@@ -3144,7 +3189,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "away_1plus",
@@ -3161,7 +3215,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "home_2plus",
@@ -3178,7 +3241,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "home_1plus",
@@ -3195,7 +3267,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "2plus",
@@ -3212,7 +3293,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "3plus",
@@ -3229,7 +3319,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "gg",
@@ -3246,7 +3345,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "lost",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "1x2",
@@ -3263,7 +3371,16 @@
       "home": "Leeds United FC",
       "away": "Everton FC",
       "league": "Premier League",
-      "status": "pending"
+      "status": "won",
+      "result": {
+        "statusShort": "FT",
+        "home90": 3,
+        "away90": 1,
+        "htHome": null,
+        "htAway": null
+      },
+      "resultSource": "thesportsdb",
+      "settledAt": "2027-01-02T02:38:26.394Z"
     },
     {
       "key": "combo_1x_3plus",
@@ -19999,42 +20116,42 @@
   ],
   "summary": {
     "total": 793,
-    "settled": 772,
-    "won": 416,
-    "lost": 356,
-    "void": 8,
-    "pending": 13,
-    "hitRate": 0.538860103626943,
+    "settled": 783,
+    "won": 424,
+    "lost": 359,
+    "void": 10,
+    "pending": 0,
+    "hitRate": 0.541507024265645,
     "byMarket": {
       "combo_home_gg": {
         "label": "Kombinacija: 1 + GG",
         "total": 18,
-        "settled": 17,
-        "won": 4,
+        "settled": 18,
+        "won": 5,
         "lost": 13,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.23529411764705882
+        "pending": 0,
+        "hitRate": 0.2777777777777778
       },
       "combo_1x_3plus": {
         "label": "Kombinacija: 1X + 3+",
         "total": 61,
-        "settled": 60,
-        "won": 18,
+        "settled": 61,
+        "won": 19,
         "lost": 42,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.3
+        "pending": 0,
+        "hitRate": 0.3114754098360656
       },
       "combo_1x_gg": {
         "label": "Kombinacija: 1X + GG",
         "total": 61,
-        "settled": 60,
-        "won": 25,
+        "settled": 61,
+        "won": 26,
         "lost": 35,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.4166666666666667
+        "pending": 0,
+        "hitRate": 0.4262295081967213
       },
       "ht_1plus": {
         "label": "1+ gol u prvom poluvremenu",
@@ -20042,8 +20159,8 @@
         "settled": 56,
         "won": 40,
         "lost": 16,
-        "void": 4,
-        "pending": 1,
+        "void": 5,
+        "pending": 0,
         "hitRate": 0.7142857142857143
       },
       "ht_1x2": {
@@ -20052,89 +20169,89 @@
         "settled": 56,
         "won": 20,
         "lost": 36,
-        "void": 4,
-        "pending": 1,
+        "void": 5,
+        "pending": 0,
         "hitRate": 0.35714285714285715
       },
       "away_2plus": {
         "label": "Charlton Athletic FC daje 2+ gola",
         "total": 61,
-        "settled": 60,
-        "won": 35,
+        "settled": 61,
+        "won": 36,
         "lost": 25,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.5833333333333334
+        "pending": 0,
+        "hitRate": 0.5901639344262295
       },
       "away_1plus": {
         "label": "Charlton Athletic FC daje 1+ gol",
         "total": 61,
-        "settled": 60,
+        "settled": 61,
         "won": 35,
-        "lost": 25,
+        "lost": 26,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.5833333333333334
+        "pending": 0,
+        "hitRate": 0.5737704918032787
       },
       "home_2plus": {
         "label": "Swansea City AFC daje 2+ gola",
         "total": 61,
-        "settled": 60,
-        "won": 39,
+        "settled": 61,
+        "won": 40,
         "lost": 21,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.65
+        "pending": 0,
+        "hitRate": 0.6557377049180327
       },
       "home_1plus": {
         "label": "Swansea City AFC daje 1+ gol",
         "total": 61,
-        "settled": 60,
-        "won": 43,
+        "settled": 61,
+        "won": 44,
         "lost": 17,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.7166666666666667
+        "pending": 0,
+        "hitRate": 0.7213114754098361
       },
       "2plus": {
         "label": "2+ gola u utakmici",
         "total": 61,
-        "settled": 60,
-        "won": 44,
+        "settled": 61,
+        "won": 45,
         "lost": 16,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.7333333333333333
+        "pending": 0,
+        "hitRate": 0.7377049180327869
       },
       "3plus": {
         "label": "3+ gola u utakmici",
         "total": 61,
-        "settled": 60,
+        "settled": 61,
         "won": 36,
-        "lost": 24,
+        "lost": 25,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.6
+        "pending": 0,
+        "hitRate": 0.5901639344262295
       },
       "gg": {
         "label": "Oba tima daju gol (GG)",
         "total": 61,
-        "settled": 60,
+        "settled": 61,
         "won": 36,
-        "lost": 24,
+        "lost": 25,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.6
+        "pending": 0,
+        "hitRate": 0.5901639344262295
       },
       "1x2": {
         "label": "Glavni ishod (1X2)",
         "total": 61,
-        "settled": 60,
-        "won": 24,
+        "settled": 61,
+        "won": 25,
         "lost": 36,
         "void": 0,
-        "pending": 1,
-        "hitRate": 0.4
+        "pending": 0,
+        "hitRate": 0.4098360655737705
       },
       "combo_x2_gg": {
         "label": "Kombinacija: X2 + GG",
@@ -20151,6 +20268,6 @@
   "unsettledPast": {
     "count": 0,
     "fixtures": [],
-    "checkedAt": "2027-01-01T21:16:34.351Z"
+    "checkedAt": "2027-01-02T02:38:26.394Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T21:16:34.351Z",
+  "updatedAt": "2027-01-02T02:38:26.394Z",
   "rawCount": 0,
   "fixtures": [
     {
@@ -11,9 +11,9 @@
       "timestamp": 1798833600,
       "timezone": "UTC",
       "status": {
-        "short": "2H",
-        "long": "Second Half",
-        "elapsed": 56,
+        "short": "FT",
+        "long": "FT",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -41,27 +41,21 @@
       },
       "goals": {
         "home": 3,
-        "away": 0
+        "away": 1
       },
       "score": {
-        "halftime": {
+        "halftime": null,
+        "fulltime": {
           "home": 3,
-          "away": 0
+          "away": 1
         },
-        "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "top",
       "analysisStatus": "ready",
-      "resultSource": "api-football"
+      "resultSource": "thesportsdb"
     },
     {
       "id": 562059,
@@ -627,9 +621,9 @@
       "timestamp": 1798786800,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -656,32 +650,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 0
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-bbbfeb9c2dd0",
@@ -689,9 +670,9 @@
       "timestamp": 1798790400,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -718,32 +699,19 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 2,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-73b0e7a3b0e9",
@@ -751,9 +719,9 @@
       "timestamp": 1798807800,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -780,32 +748,19 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 2,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 0
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-c6fc67c38d3f",
@@ -813,9 +768,9 @@
       "timestamp": 1798808400,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -842,32 +797,19 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 0
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-310b45255505",
@@ -875,9 +817,9 @@
       "timestamp": 1798810200,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -904,32 +846,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 2
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 3
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-86d4468c0e4a",
@@ -937,9 +866,9 @@
       "timestamp": 1798812000,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -966,32 +895,19 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-f58344821fa9",
@@ -999,9 +915,9 @@
       "timestamp": 1798813800,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1028,32 +944,19 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 2,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-e9f366d1b845",
@@ -1061,9 +964,9 @@
       "timestamp": 1798813800,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1090,32 +993,19 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-f2d49279baad",
@@ -1147,6 +1037,447 @@
         "away": {
           "id": null,
           "name": "Cambrian United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-c265a60ebf1b",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "AFC Wimbledon",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Peterborough United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-d48097b06f5b",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Barnsley",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Notts County",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-c710ae916a65",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Blackpool",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Doncaster Rovers",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-8cf2b2fe3c74",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Bromley",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Stevenage",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-ffb5f1e0720c",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Leyton Orient",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Oxford United",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-695762d122e0",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Reading",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "MK Dons",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-7ed7019cb8c7",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Sheffield Wednesday",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Huddersfield Town",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-326cb9b23237",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wigan Athletic",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Bradford City",
+          "logo": null,
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
+      },
+      "venue": null,
+      "group": "ostalo",
+      "analysisStatus": "no_coverage",
+      "source": "open-matchday"
+    },
+    {
+      "id": "omd-1c095b50f268",
+      "date": "2027-01-01T15:00:00.000Z",
+      "timestamp": 1798815600,
+      "timezone": "UTC",
+      "status": {
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
+        "extra": null
+      },
+      "league": {
+        "id": "omd:ENG_3_league-one",
+        "name": "EFL League One",
+        "country": "Engleska",
+        "logo": null,
+        "flag": null,
+        "round": "23. kolo",
+        "season": "2026/27"
+      },
+      "teams": {
+        "home": {
+          "id": null,
+          "name": "Wycombe Wanderers",
+          "logo": null,
+          "winner": null
+        },
+        "away": {
+          "id": null,
+          "name": "Leicester City",
           "logo": null,
           "winner": null
         }
@@ -1221,8 +1552,8 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "PST",
-        "long": "Match Postponed",
+        "short": "NS",
+        "long": "Nije počela",
         "elapsed": null,
         "extra": null
       },
@@ -1256,20 +1587,13 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-8d4a52c38c94",
@@ -1277,9 +1601,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1306,32 +1630,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 2
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-41fd5dac1e11",
@@ -1339,9 +1650,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1368,32 +1679,19 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 2
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-619256144d8b",
@@ -1401,9 +1699,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1430,32 +1728,19 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 0
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-893dbadefdbd",
@@ -1463,9 +1748,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1492,32 +1777,19 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-c42dd42b6d2c",
@@ -1525,9 +1797,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1554,32 +1826,19 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 2
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-92682624257f",
@@ -1587,8 +1846,8 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "PST",
-        "long": "Match Postponed",
+        "short": "NS",
+        "long": "Nije počela",
         "elapsed": null,
         "extra": null
       },
@@ -1622,20 +1881,13 @@
       "score": {
         "halftime": null,
         "fulltime": null,
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-17540a23e726",
@@ -1643,9 +1895,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1672,32 +1924,19 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 2
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-769e2021170b",
@@ -1705,9 +1944,9 @@
       "timestamp": 1798815600,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -1734,378 +1973,6 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
-      },
-      "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-c265a60ebf1b",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "AFC Wimbledon",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Peterborough United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 3
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 3
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-d48097b06f5b",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Barnsley",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Notts County",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 2
-      },
-      "score": {
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-c710ae916a65",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Blackpool",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Doncaster Rovers",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 2
-      },
-      "score": {
-        "halftime": {
-          "home": 2,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-8cf2b2fe3c74",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Bromley",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Stevenage",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 2
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 2
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-ffb5f1e0720c",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Leyton Orient",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Oxford United",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 0
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-695762d122e0",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "NS",
-        "long": "Nije počela",
-        "elapsed": null,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Reading",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "MK Dons",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
         "home": null,
         "away": null
       },
@@ -2121,200 +1988,14 @@
       "source": "open-matchday"
     },
     {
-      "id": "omd-7ed7019cb8c7",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Sheffield Wednesday",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Huddersfield Town",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-326cb9b23237",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wigan Athletic",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Bradford City",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
-      "id": "omd-1c095b50f268",
-      "date": "2027-01-01T15:00:00.000Z",
-      "timestamp": 1798815600,
-      "timezone": "UTC",
-      "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
-        "extra": null
-      },
-      "league": {
-        "id": "omd:ENG_3_league-one",
-        "name": "EFL League One",
-        "country": "Engleska",
-        "logo": null,
-        "flag": null,
-        "round": "23. kolo",
-        "season": "2026/27"
-      },
-      "teams": {
-        "home": {
-          "id": null,
-          "name": "Wycombe Wanderers",
-          "logo": null,
-          "winner": null
-        },
-        "away": {
-          "id": null,
-          "name": "Leicester City",
-          "logo": null,
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 2
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 2
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      },
-      "venue": null,
-      "group": "ostalo",
-      "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
-    },
-    {
       "id": "omd-07193cd48e4d",
       "date": "2027-01-01T16:30:00.000Z",
       "timestamp": 1798821000,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -2341,32 +2022,19 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 1
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "omd-70a9586bb0a0",
@@ -2374,9 +2042,9 @@
       "timestamp": 1798823700,
       "timezone": "UTC",
       "status": {
-        "short": "FT",
-        "long": "Match Finished",
-        "elapsed": 90,
+        "short": "NS",
+        "long": "Nije počela",
+        "elapsed": null,
         "extra": null
       },
       "league": {
@@ -2403,32 +2071,19 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "halftime": {
-          "home": 2,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 0
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
+        "halftime": null,
+        "fulltime": null,
+        "extratime": null,
+        "penalty": null
       },
       "venue": null,
       "group": "ostalo",
       "analysisStatus": "no_coverage",
-      "source": "open-matchday",
-      "resultSource": "api-football"
+      "source": "open-matchday"
     },
     {
       "id": "af-1593733",

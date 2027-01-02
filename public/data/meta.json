@@ -5,12 +5,12 @@
   "sourceUrl": "https://www.api-football.com/",
   "footballData": {
     "configured": true,
-    "usedToday": 3,
+    "usedToday": 1,
     "dailyBudget": 96
   },
-  "updatedAt": "2027-01-01T21:16:34.351Z",
-  "apiDate": "2027-01-01",
-  "apiUsedToday": 3,
+  "updatedAt": "2027-01-02T02:38:26.394Z",
+  "apiDate": "2027-01-02",
+  "apiUsedToday": 1,
   "apiDailyBudget": 96,
   "apiLimit": 100,
   "analysisDailyCap": 10,
@@ -29,24 +29,26 @@
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
   ],
   "unavailableDates": [],
   "timezone": "Europe/Belgrade",
   "scheduleSource": "open-matchday",
   "scheduleSourceUrl": "https://github.com/oladeeayo/open-matchday",
-  "scheduleUpdatedAt": "2027-01-01T21:16:30.738Z",
+  "scheduleUpdatedAt": "2027-01-02T02:38:25.142Z",
   "apiFootball": {
     "plan": "Free",
     "accessibleDates": [
-      "2027-01-01"
+      "2027-01-02",
+      "2027-01-03"
     ],
-    "usedToday": 7,
+    "usedToday": 3,
     "limit": 100,
     "active": true,
     "requestsLimitDay": 100,
-    "checkedAt": "2027-01-01T21:16:34.351Z",
-    "updatedAt": "2027-01-01T21:16:34.351Z"
+    "checkedAt": "2027-01-02T02:38:26.394Z",
+    "updatedAt": "2027-01-02T02:38:26.394Z"
   },
   "sources": [
     "API-Football",
@@ -54,8 +56,8 @@
     "open-matchday"
   ],
   "results": {
-    "settledNow": 117,
+    "settledNow": 13,
     "unmatchedPastFixtures": 0,
-    "updatedAt": "2027-01-01T21:16:34.351Z"
+    "updatedAt": "2027-01-02T02:38:26.394Z"
   }
 }
